@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
   <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--11--29%2020.30%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--11--30%2008.20%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` |
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` |
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-11-29 20:30 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-11-30 08:20 UTC`.
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, NianHua API `aonj`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
 >
@@ -115,7 +115,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1591 ms
+- API latency: 1645 ms
 
 **Mirrors / alternate entry points**
 
@@ -234,12 +234,12 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 474 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 486 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 304 ms
+- API latency: 314 ms
 
 **Mirrors / alternate entry points**
 
@@ -367,7 +367,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1019 ms
+- API latency: 803 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -480,10 +480,10 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 251 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 263 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
-- API latency: 1136 ms
+- API latency: 961 ms
 
 **Available models**
 
@@ -554,7 +554,7 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1775 ms
+- API latency: 1389 ms
 
 **Available models**
 
@@ -837,7 +837,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1990 ms
+- API latency: 1716 ms
 
 **Mirrors / alternate entry points**
 
@@ -959,7 +959,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1760 ms
+- API latency: 1679 ms
 
 **Available models**
 
@@ -1222,7 +1222,7 @@ curl -s https://us-3.nianhuaapi.com/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 2126 ms
+- API latency: 1929 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1336,7 +1336,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 2091 ms
+- API latency: 2012 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1423,7 +1423,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 3079 ms
+- API latency: 2794 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1490,7 +1490,7 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: GitHub / Telegram / Email + password
-- API latency: 3838 ms
+- API latency: 2294 ms
 
 **Mirrors / alternate entry points**
 
@@ -1588,12 +1588,12 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 326 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 338 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 2632 ms
+- API latency: 2496 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1716,7 +1716,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 4331 ms
+- API latency: 10054 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1825,7 +1825,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 132 samples covering about 68 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 132 samples covering about 68.5 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 
