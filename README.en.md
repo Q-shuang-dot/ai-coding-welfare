@@ -5,8 +5,8 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-12-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-12%2F12-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--01%2002.02%20UTC-informational" alt="Data updated">
 </p>
@@ -18,7 +18,6 @@
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 sign up</b></a> ·
   <a href="https://api520.pro/register?aff=3pox"><b>Panda API sign up</b></a> ·
   <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j"><b>大汉 API sign up</b></a> ·
-  <a href="https://us-3.nianhuaapi.com/sign-up?aff=aonj"><b>NianHua API sign up</b></a> ·
   <a href="https://free.supxh.xin/register?code=MVU8GX"><b>ShawnAI sign up</b></a> ·
   <a href="https://api456.me/register?aff=zmza"><b>api456.me sign up</b></a> ·
   <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix sign up</b></a> ·
@@ -48,7 +47,6 @@
 | **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — |
 | **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — |
-| **NianHua API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://us-3.nianhuaapi.com/sign-up?aff=aonj" target="_blank" rel="noopener">Sign up →</a> | `aonj` |
 | **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` |
 | **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` |
 | **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — |
@@ -58,9 +56,9 @@
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-01 02:02 UTC`.
 >
-> Services with a code in the "Invite code" column (DoCode `1Qof`, NianHua API `aonj`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
+> Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1530** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$1530** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
@@ -234,7 +232,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 503 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 509 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
@@ -480,7 +478,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 281 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 286 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
 - API latency: 2381 ms
@@ -937,267 +935,6 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 ---
 
-<a id="site-nianhua"></a>
-<details><summary><b>🟢 NianHua API</b></summary>
-
-> Custom New API relay · ratios publicly readable (89 models / 16 groups), random check-in rewards, a 0.05-ratio community group and multimodal models at zero per call
-
-<a href="https://us-3.nianhuaapi.com/sign-up?aff=aonj" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-NianHua%20API-brightgreen?style=for-the-badge" alt="Sign up for NianHua API"></a>
-
-**Why sign up**
-
-- All 89 models and 16 group ratios hang off the public API (/api/pricing is readable without login, measured 2026-09-24). Claude side: opus-5 / opus-5-5 / opus-4-8 / sonnet-5 / fable-5-1; GPT side: the gpt-6 and gpt-5.6 families; Grok 4.3–4.6, Gemini 3.x and the kiro group are also on the shelf
-- The "community" group has a 0.05 ratio, the cheapest pricing group on the site (11 models including gpt-5-5 / gpt-5-3 / gpt-5-mini / agnes, described in the panel as "free for svip"), plus 3 MiMo voice models priced at zero (mimo-v2.5-tts / -voiceclone / -voicedesign)
-- Daily check-in is enabled (panel checkin_enabled = true) with random credit rewards — a steady source that keeps free use alive
-- All four endpoints are live: /v1/chat/completions, /v1/messages, /v1/responses and /v1/images/generations return 401 rather than 404 anonymously (measured 2026-09-24). There is also a native Gemini path and /v1/embeddings, so Claude Code / Codex / Gemini CLI all work
-- The docs spell out the three routes: US3 is the only web frontend and the default API entry; US1 and the old master node are API-only fallbacks. "All active nodes share account, token, balance and model permissions", so switching routes needs no re-registration
-- Client setup is tabulated in the official docs: Claude Code uses https://us-3.nianhuaapi.com (Messages path /v1/messages), while Codex / Cherry Studio / Open WebUI use https://us-3.nianhuaapi.com/v1. The panel FAQ also covers one-click CC Switch import (Token page → More → CC Switch)
-
-**Live data** (scraped from public APIs)
-
-- Panel version: `1.0.0-rc.51-nianhua-payguard-invite-sec.20261120`
-- Daily check-in: ✅
-- Open signups: ✅
-- Login methods: Email + password
-- API latency: 3048 ms
-
-**Available models**
-
-| Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
-| :-- | :--: | :--: | :--: | :--: |
-| `agnes-1.5-flash` | per call | **$1 / call** | — | openai |
-| `agnes-2.0-flash` | per call | **$1 / call** | — | openai |
-| `agnes-2.5-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-3.0-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-image-2.0-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-image-2.1-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-image-2.5-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-video-2.5-flash` | 37.5 | $75 | $75 | openai |
-| `bge-m3` | 0 | $0 | $0 | openai |
-| `bge-multilingual-gemma2` | 0 | $0 | $0 | openai |
-| `big-pickle` | 0 | $0 | $0 | openai |
-| `cat-jam-free` | 0 | $0 | $0 | openai |
-| `claude-fable-5` | 5 | $10 | $50 | anthropic / openai |
-| `claude-fable-5-1` | 5 | $10 | $50 | anthropic / openai |
-| `claude-fable-5-2` | 37.5 | $75 | $75 | anthropic / openai |
-| `claude-haiku-4-5` | 0.5 | $1 | $5 | anthropic / openai |
-| `claude-haiku-4-5-20251001` | 0.5 | $1 | $5 | anthropic / openai |
-| `claude-haiku-5-5` | 37.5 | $75 | $75 | anthropic / openai |
-| `claude-opus-4-6` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-4-7` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-4-8` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-5` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-5-5` | 2 | $4 | $20 | anthropic / openai |
-| `claude-sonnet-4-6` | 1.5 | $3 | $15 | anthropic / openai |
-| `claude-sonnet-5` | 1.5 | $3 | $15 | anthropic / openai |
-| `claude-sonnet-5-5` | 37.5 | $75 | $75 | anthropic / openai |
-| `codex-auto-review` | 1.25 | $2.5 | $15 | openai |
-| `codex-gpt-image-2` | per call | **$0.3 / call** | — | image-generation / openai |
-| `cohere/north-mini-code:free` | 0 | $0 | $0 | openai |
-| `DeepSeek-V4-Flash-0731` | 1.5 | $3 | $9 | openai |
-| `deepseek-v4.1-flash-free` | 1 | $2 | $8 | openai |
-| `dots-studio/dots-3-note-preview:free` | 0 | $0 | $0 | openai |
-| `gemini-3-flash` | 0.25 | $0.5 | $3 | gemini / openai |
-| `gemini-3-pro-high` | 2 | $4 | $18 | gemini / openai |
-| `gemini-3.1-pro` | 2 | $4 | $18 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `gemini-3.5-flash` | 0.25 | $0.5 | $3 | gemini / openai |
-| `gemini-3.6-flash` | 37.5 | $75 | $300 | openai / openai-response / openai-response-compact / anthropic / gemini / openai-alpha-search |
-| `gemini-3.7-flash` | 0.75 | $1.5 | $7.5 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `gemini-3.8-flash` | 0.75 | $1.5 | $7.5 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `gemini-4-argon` | 2 | $4 | $20 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `GLM-5.3-Flash` | 0.4 | $0.8 | $2.8 | openai |
-| `gpt-4o-audio-preview` | 1.25 | $2.5 | $10 | openai |
-| `gpt-4o-realtime-preview` | 2.5 | $5 | $20 | openai |
-| `gpt-5.1-codex` | 0.625 | $1.25 | $10 | openai |
-| `gpt-5.2` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.2-2025-12-11` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.2-chat-latest` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.2-pro` | 10.5 | $21 | $168 | openai |
-| `gpt-5.2-pro-2025-12-11` | 10.5 | $21 | $168 | openai |
-| `gpt-5.3-codex` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.3-codex-spark` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.4` | 1.25 | $2.5 | $15 | openai |
-| `gpt-5.4-2026-03-05` | 1.25 | $2.5 | $15 | openai |
-| `gpt-5.4-mini` | 0.375 | $0.75 | $4.5 | openai |
-| `gpt-5.4-openai-compact` | 2.5 | $5 | $30 | openai |
-| `gpt-5.5` | 2.5 | $5 | $30 | openai |
-| `gpt-5.5-openai-compact` | 2.5 | $5 | $30 | openai |
-| `gpt-5.6` | 2 | $4 | $20 | openai |
-| `gpt-5.6-luna` | 37.5 | $75 | $450 | openai |
-| `gpt-5.6-sol` | 2.5 | $5 | $30 | openai |
-| `gpt-5.6-terra` | 37.5 | $75 | $450 | openai |
-| `gpt-6` | 37.5 | $75 | $150 | openai |
-| `gpt-6-astra` | 37.5 | $75 | $150 | openai |
-| `gpt-6-luna` | 37.5 | $75 | $150 | openai |
-| `gpt-6-sol` | 37.5 | $75 | $150 | openai |
-| `gpt-6.1-sol` | 37.5 | $75 | $150 | openai |
-| `gpt-6.1-terra` | 37.5 | $75 | $150 | openai |
-| `gpt-6.2-astra` | 37.5 | $75 | $150 | openai |
-| `gpt-6.2-sol` | 37.5 | $75 | $150 | openai |
-| `gpt-image-1` | 2.5 | $5 | $40 | image-generation / openai |
-| `gpt-image-1.5` | per call | **$0.16 / call** | — | image-generation / openai |
-| `gpt-image-2` | per call | **$0.16 / call** | — | image-generation / openai |
-| `gpt-image-2-4k` | per call | **$0.45 / call** | — | image-generation / openai |
-| `gpt-image-2-max` | per call | **$0.2 / call** | — | image-generation / openai |
-| `gpt-image-2.5` | per call | **$0.16 / call** | — | image-generation / openai |
-| `gpt-image-2.5-flare` | per call | **$0.16 / call** | — | image-generation / openai |
-| `gpt-image-2.5-sunburst` | per call | **$0.16 / call** | — | image-generation / openai |
-| `gpt-image-2.6` | 37.5 | $75 | $150 | image-generation / openai |
-| `gpt-image-2.6-flare` | 37.5 | $75 | $150 | image-generation / openai |
-| `gpt-image-2.6-sunburst` | 37.5 | $75 | $150 | image-generation / openai |
-| `gpt-oss-120b` | 0.075 | $0.15 | $0.6 | openai |
-| `gpt-oss:20b-llm7` | 0.0375 | $0.075 | $0.3 | openai |
-| `gpt-oss:20b-ovh` | 0.0375 | $0.075 | $0.3 | openai |
-| `gpt-oss:20b-pollinations` | 0.0375 | $0.075 | $0.3 | openai |
-| `gpt-reserve` | 37.5 | $75 | $150 | openai |
-| `grok-4.3` | 1.25 | $2.5 | $5 | openai / openai-response |
-| `grok-4.5` | 1 | $2 | $6 | openai / openai-response |
-| `grok-4.6` | 1 | $2 | $6 | openai / openai-response |
-| `grok-build` | 1 | $2 | $6 | openai / openai-response |
-| `grok-build-0.1` | 1 | $2 | $4 | openai / openai-response |
-| `grok-imagine` | per call | **$0.2 / call** | — | openai / openai-response |
-| `grok-imagine-image-quality` | per call | **$0.4 / call** | — | openai / openai-response |
-| `grok-imagine-video` | per call | **$6 / call** | — | openai / openai-response |
-| `grok-imagine-video-1.5` | per call | **$10 / call** | — | openai / openai-response |
-| `grok-imagine-video-1.5-preview` | per call | **$17.5 / call** | — | openai / openai-response |
-| `kilo-auto/free` | 0 | $0 | $0 | openai |
-| `liquid/lfm-2.5-2.6b:free` | 0 | $0 | $0 | openai |
-| `longcat-2.5-preview-free` | 0 | $0 | $0 | openai |
-| `Meta-Llama-3_3-70B-Instruct` | 0.37 | $0.74 | $0.74 | openai |
-| `mimo-v2.5-asr` | 0.14 | $0.28 | $0.56 | openai |
-| `mimo-v2.5-tts` | 0 | $0 | $0 | openai |
-| `mimo-v2.5-tts-voiceclone` | 0 | $0 | $0 | openai |
-| `mimo-v2.5-tts-voicedesign` | 0 | $0 | $0 | openai |
-| `mimo-v2.6-flash-free` | 0.5 | $1 | $2 | openai |
-| `minimax-m2.7` | 0.3 | $0.6 | $2.4 | openai |
-| `Mistral-7B-Instruct-v0.3` | 0.055 | $0.11 | $0.11 | openai |
-| `Mistral-Nemo-Instruct-2407` | 0 | $0 | $0 | openai |
-| `Mistral-Small-3.2-24B-Instruct-2506` | 0.05 | $0.1 | $0.31 | openai |
-| `muse-spark-1.2-contributor-free` | 0 | $0 | $0 | openai |
-| `muse-spark-1.3-contributor-free` | 0 | $0 | $0 | openai |
-| `nano-banana-2` | per call | **$0.3 / call** | — | gemini / openai |
-| `nemotron-3-nano:30b` | 0 | $0 | $0 | openai |
-| `nemotron-3.5-lightning-free-kilo` | 0 | $0 | $0 | openai |
-| `nemotron-3.5-lightning-free-opencode` | 0 | $0 | $0 | openai |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 0 | $0 | $0 | openai |
-| `nvidia/nemotron-3-super-120b-a12b:free` | 0 | $0 | $0 | openai |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 0 | $0 | $0 | openai |
-| `openrouter/free` | 0 | $0 | $0 | openai |
-| `poolside/laguna-s-2.1:free` | 0 | $0 | $0 | openai |
-| `poolside/laguna-xs-2.1:free` | 0 | $0 | $0 | openai |
-| `Qwen2.5-VL-72B-Instruct` | 0 | $0 | $0 | openai |
-| `Qwen3-Embedding-8B` | 0 | $0 | $0 | openai |
-| `Qwen3.5-397B-A17B` | 0.6 | $1.2 | $7.2 | openai |
-| `Qwen3.5-9B` | 0 | $0 | $0 | openai |
-| `Qwen3.6-27B` | 1.5 | $3 | $18 | openai |
-| `Qwen3.8-27B` | 1.5 | $3 | $12 | openai |
-| `space-bunny-free` | 0 | $0 | $0 | openai |
-| `stable-diffusion-xl-base-v10` | 0 | $0 | $0 | openai |
-| `step-5-preview-free-kilo` | 3.5 | $7 | $20 | openai |
-| `step-5-preview-free-opencode` | 3.5 | $7 | $20 | openai |
-| `thinkingmachines/inkling-small:free` | 0 | $0 | $0 | openai |
-| `whisper-large-v3` | 1.3583333333333334 | $2.717 | $0 | openai |
-| `whisper-large-v3-turbo` | 0.425 | $0.85 | $0 | openai |
-
-<sub>Rows marked "per call" are billed per request regardless of token usage; everything else uses ratio 1 ≈ $2 / 1M tokens. Always confirm against in-site pricing.</sub>
-
-**Signup requirements**
-
-- Sign up through this page's invite link (?aff=aonj) so the invite bonus is settled
-- Email + password only: GitHub / LinuxDO / Discord / Telegram / WeChat / OIDC / Passkey are all disabled in the panel, so there is no third-party login (password_register_enabled = true)
-- Registration needs an email verification code (email_verification = true) and passes Cloudflare Turnstile (turnstile_check = true)
-- This is a paid relay; signup does not require payment, but free credit is limited to check-in (random) and the community group — do not treat it as a pure community service
-
-**Client setup**
-
-<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL=https://us-3.nianhuaapi.com
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=claude-haiku-5-5
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://us-3.nianhuaapi.com"
-$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
-$env:ANTHROPIC_MODEL = "claude-haiku-5-5"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
-
-```toml
-model = "gpt-oss-120b"
-model_provider = "nianhua"
-
-[model_providers.nianhua]
-name = "NianHua API"
-base_url = "https://us-3.nianhuaapi.com/v1"
-env_key = "NIANHUA_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="YOUR_API_KEY", base_url="https://us-3.nianhuaapi.com/v1")
-resp = client.chat.completions.create(model="gpt-oss-120b", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Generic clients need two fields: **Base URL** = `https://us-3.nianhuaapi.com/v1`, **API Key** = the key you created in the dashboard.
-
-</details>
-
-<details><summary><b>Connectivity self-test</b></summary>
-
-```bash
-curl -s https://us-3.nianhuaapi.com/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"gpt-oss-120b","messages":[{"role":"user","content":"reply OK only"}]}'
-```
-
-</details>
-
-**How to keep earning credits**
-
-- Daily random check-in (enabled in the panel) — just click it in the dashboard
-- Invite others (the panel ships an Invitation Code / Invitation Quota / Invitee Reward set) — check the dashboard for the amounts
-- The 0.05-ratio community group is almost free and svip users ride free there; 3 zero-price MiMo voice models and the agnes family can be run for nothing too
-- Subscription plans and redemption codes are enabled (enable_task and a promo-code entry exist); announcements post occasional campaign prices
-
-**⚠️ Read before use**
-
-- This is a paid relay, not a community service: online top-ups are on (Stripe at ¥8), the FAQ is mostly about plans and ratios, and the site's own announcements say "removed the max group because costs are too high" and "cancelled the free credit for new users (could not take it)" — free credit is only check-in and the community group
-- The site's "dollar" is not USD: panel price = 1 (about ¥1 ≈ 1 site-dollar), 7× off the ¥7.3 ≈ $1 used by most services, while the FAQ also says "plans 0.05–0.24 CNY per USD of credit" and "normal users 0.8x / plan users 0.6x" — the figures do not reconcile. This page does not fold it into the cross-service USD total; defer to the console's live ratios
-- The community group's GPT models are documented as "supports web search but not tool calling"; to run tool calling there, use the agnes family (the announcement says "kept agnes, supports full tool calling"). Claude Code / Codex need the kiro / CCMax / GPT groups
-- Hyphenated model names are the cut-down versions: the FAQ says gpt-5-5 "only supports text chat, no images or any other calls" while gpt-5.5 is the full model, and image2 only generates at the default resolution with only image2-max doing 4K — do not pick models by how similar the names look
-- The panel's auto_groups does not include "community": it lists GPT / GPTPro / enterprise-Pro / Grok / Gemini / kiro / CCMax / GPT-official / GPT-Image, so new tokens on auto grouping will not land there — select it manually on the token
-- No specific signup / check-in / invite figures are recorded here: the public API exposes neither quota_for_new_user nor quota_for_invitee, the 2026-06-03 announcement cancelled the new-user free credit and moved referral credit to the backup site api.nianhua.store (currently unreachable), and circulating numbers do not match the announcements — so we do not guess. Verify in the dashboard after signing up
-- The site had one data-loss incident: the 2026-05-16 announcement says "the relay's IDC server vendor ran off and data was lost; users after #340 need to re-register, and paying users can recover credit by sending payment records in the QQ group"
-- The other two routes the site publishes (US1 three-network CMI, and the old master newapi.makelove.cloud) are unreachable on the current network, and the docs themselves note "unreachable on some Chinese networks". This page lists only the verified US3; verify backups yourself
-- Both the signup page and the API sit behind Cloudflare, so datacenter IPs may be 403'd on the signup page (home broadband is fine), and registration passes Turnstile. Upstream is multi-channel aggregation (announcements say sub2api scheduling over kiro / anti pools), so actual quality varies by group — do not treat it as a stable production channel
-
-**Official channels**
-
-- QQ group: 1093317048 (the chat group posted in panel announcement id 1)
-- Server monitoring: https://vps.makelove.cloud (listed in the footer)
-- Docs: https://us-3.nianhuaapi.com/docs/
-
-</details>
-
----
-
 <a id="site-supxh"></a>
 <details><summary><b>🟢 ShawnAI</b></summary>
 
@@ -1588,7 +1325,7 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 356 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 361 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
@@ -1818,6 +1555,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 These services are confirmed down or withdrawn. The names and reasons stay on record: they are no longer recommended, no credits are advertised and the probes no longer run. History is in the changelog; a recovered service can be relisted.
 
+- **年华 API** (archived `2026-12-01`) — 站方已停止发放邀请奖励（2026-12-01 由维护者确认），本页邀请链接注册不再到账，按「维护者要求下架」移入历史区；邀请奖励恢复后可重新收录
 - **JustDoWork** (archived `2026-11-24`) — 站方已下架，注册页与 API 均无响应（2026-11-24 复核超时），按维护者确认移入历史区；站点恢复后可重新收录
 - **启源星** (archived `2026-11-02`) — 2026-11-01 22:02 UTC 起注册页与公开接口连续探测不到（首页、注册页、状态接口都没响应），确认停运，移入历史区；站点恢复后可重新收录
 

@@ -5,8 +5,8 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集 · 每日签到领福利</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-13%20%E4%B8%AA-blue" alt="收录福利站">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F13-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-12%20%E4%B8%AA-blue" alt="收录福利站">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-12%2F12-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241300-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--01%2002.02%20UTC-informational" alt="数据更新">
 </p>
@@ -18,7 +18,6 @@
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 注册</b></a> ·
   <a href="https://api520.pro/register?aff=3pox"><b>熊猫API 注册</b></a> ·
   <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j"><b>大汉 API 注册</b></a> ·
-  <a href="https://us-3.nianhuaapi.com/sign-up?aff=aonj"><b>年华 API 注册</b></a> ·
   <a href="https://free.supxh.xin/register?code=MVU8GX"><b>肖恩AI 注册</b></a> ·
   <a href="https://api456.me/register?aff=zmza"><b>api456.me 注册</b></a> ·
   <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix 注册</b></a> ·
@@ -48,7 +47,6 @@
 | **星驰管家** | 🟢 在线 | **$1300** | $300/天 | 仅 gpt-6.1-sol（倍率 0.5） | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">点此注册 →</a> | — |
 | **熊猫API** 💳 | 🟢 在线 | **200 额度** | 无签到 | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a> | — |
 | **大汉 API** | 🟢 在线 | 站内公示 | 支持签到 | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">点此注册 →</a> | — |
-| **年华 API** | 🟢 在线 | 站内公示 | 支持签到 | Anthropic + OpenAI | <a href="https://us-3.nianhuaapi.com/sign-up?aff=aonj" target="_blank" rel="noopener">点此注册 →</a> | `aonj` |
 | **肖恩AI** | 🟢 在线 | **≈14000 积分** | ≈2000 积分/天 | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a> | `MVU8GX` |
 | **api456.me** | 🟢 在线 | **$50** | $10/天 | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a> | `zmza` |
 | **Matrix** | 🟢 在线 | **2600 积分** | — | OpenAI 兼容 | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">点此注册 →</a> | — |
@@ -58,9 +56,9 @@
 
 > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-01 02:02 UTC`。
 >
-> 「邀请码」列写了码的站（DoCode `1Qof`、年华 API `aonj`、肖恩AI `MVU8GX`、api456.me `zmza`、SeekAi `dDJy`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），注册表单里有一栏要**自己填**，漏填就只拿得到注册基础额度、事后补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
+> 「邀请码」列写了码的站（DoCode `1Qof`、肖恩AI `MVU8GX`、api456.me `zmza`、SeekAi `dDJy`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），注册表单里有一栏要**自己填**，漏填就只拿得到注册基础额度、事后补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
-> 7 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1530** 额度可用；DoCode 另发 300 站内刀，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
+> 6 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1530** 额度可用；DoCode 另发 300 站内刀，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 >
 > 🟡 有 3 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 >
@@ -246,7 +244,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 503 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
+- ⚠ 接口已连续 509 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20261016-861e4557`
 - 邀请他人可得：**$50**
@@ -504,7 +502,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 281 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
+- ⚠ 接口已连续 286 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
 - 站点名称：**星驰管家**
 - 每日签到：✅
 - 登录方式：Telegram
@@ -974,278 +972,6 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 ---
 
-<a id="site-nianhua"></a>
-<details><summary><b>🟢 年华 API</b></summary>
-
-> New API 定制版中转站 · 倍率公开可查（89 模型 / 16 分组），签到领随机额度，公益分组 0.05 倍率、另有 0 元一次的多模态模型
-
-> 📝 免费额度只有签到 + 0.05 倍率公益分组
-
-<a href="https://us-3.nianhuaapi.com/sign-up?aff=aonj" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E5%B9%B4%E5%8D%8E%20API-brightgreen?style=for-the-badge" alt="注册 年华 API"></a>
-
-**为什么值得注册**
-
-- 89 个模型、16 个分组的倍率都挂在公开接口上（/api/pricing 免登录可读，2026-09-24 实测），Claude 侧有 opus-5 / opus-5-5 / opus-4-8 / sonnet-5 / fable-5-1，GPT 侧有 gpt-6 系与 gpt-5.6 系，Grok 4.3~4.6、Gemini 3.x、kiro 分组都在架
-- 「公益」分组组倍率 0.05，是站内最便宜的计价分组（11 个模型，含 gpt-5-5 / gpt-5-3 / gpt-5-mini / agnes 系，面板分组说明写「svip 免费」），另有 3 个标价 0 元的 MiMo 语音模型（mimo-v2.5-tts / -voiceclone / -voicedesign）
-- 每日签到已开启（面板 checkin_enabled = true），奖励是随机额度，长期白嫖有续命来源
-- 四套端点都活着：/v1/chat/completions、/v1/messages、/v1/responses、/v1/images/generations 匿名请求返回 401 而不是 404（2026-09-24 实测），另有 Gemini 原生路径与 /v1/embeddings，Claude Code / Codex / Gemini CLI 都能对接
-- 站方文档把三条线路讲清楚了：US3 是唯一 Web 前端与默认 API 入口，US1 与原主节点只作 API 备用线路，「所有活动节点共享账号、令牌、余额和模型权限」，换线路不用重新注册
-- 客户端填法官方文档直接给表：Claude Code 填 https://us-3.nianhuaapi.com（Messages 路径 /v1/messages），Codex / Cherry Studio / Open WebUI 填 https://us-3.nianhuaapi.com/v1；面板 FAQ 还写了 CC Switch 一键导入（令牌管理页「更多 → CC Switch」）
-
-**实时数据**（自动抓取站点公开接口）
-
-- 站点名称：**年华 API 中转站**
-- 面板版本：`1.0.0-rc.51-nianhua-payguard-invite-sec.20261120`
-- 每日签到：✅
-- 开放注册：✅
-- 登录方式：账号密码
-- 接口延迟：3048 ms
-
-**当前可用模型**
-
-| 模型 | 倍率 | 输入 / 1M tokens | 输出 / 1M tokens | 协议 |
-| :-- | :--: | :--: | :--: | :--: |
-| `agnes-1.5-flash` | 按次 | **$1 / 次** | — | openai |
-| `agnes-2.0-flash` | 按次 | **$1 / 次** | — | openai |
-| `agnes-2.5-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-3.0-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-image-2.0-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-image-2.1-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-image-2.5-flash` | 37.5 | $75 | $75 | openai |
-| `agnes-video-2.5-flash` | 37.5 | $75 | $75 | openai |
-| `bge-m3` | 0 | $0 | $0 | openai |
-| `bge-multilingual-gemma2` | 0 | $0 | $0 | openai |
-| `big-pickle` | 0 | $0 | $0 | openai |
-| `cat-jam-free` | 0 | $0 | $0 | openai |
-| `claude-fable-5` | 5 | $10 | $50 | anthropic / openai |
-| `claude-fable-5-1` | 5 | $10 | $50 | anthropic / openai |
-| `claude-fable-5-2` | 37.5 | $75 | $75 | anthropic / openai |
-| `claude-haiku-4-5` | 0.5 | $1 | $5 | anthropic / openai |
-| `claude-haiku-4-5-20251001` | 0.5 | $1 | $5 | anthropic / openai |
-| `claude-haiku-5-5` | 37.5 | $75 | $75 | anthropic / openai |
-| `claude-opus-4-6` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-4-7` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-4-8` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-5` | 2.5 | $5 | $25 | anthropic / openai |
-| `claude-opus-5-5` | 2 | $4 | $20 | anthropic / openai |
-| `claude-sonnet-4-6` | 1.5 | $3 | $15 | anthropic / openai |
-| `claude-sonnet-5` | 1.5 | $3 | $15 | anthropic / openai |
-| `claude-sonnet-5-5` | 37.5 | $75 | $75 | anthropic / openai |
-| `codex-auto-review` | 1.25 | $2.5 | $15 | openai |
-| `codex-gpt-image-2` | 按次 | **$0.3 / 次** | — | image-generation / openai |
-| `cohere/north-mini-code:free` | 0 | $0 | $0 | openai |
-| `DeepSeek-V4-Flash-0731` | 1.5 | $3 | $9 | openai |
-| `deepseek-v4.1-flash-free` | 1 | $2 | $8 | openai |
-| `dots-studio/dots-3-note-preview:free` | 0 | $0 | $0 | openai |
-| `gemini-3-flash` | 0.25 | $0.5 | $3 | gemini / openai |
-| `gemini-3-pro-high` | 2 | $4 | $18 | gemini / openai |
-| `gemini-3.1-pro` | 2 | $4 | $18 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `gemini-3.5-flash` | 0.25 | $0.5 | $3 | gemini / openai |
-| `gemini-3.6-flash` | 37.5 | $75 | $300 | openai / openai-response / openai-response-compact / anthropic / gemini / openai-alpha-search |
-| `gemini-3.7-flash` | 0.75 | $1.5 | $7.5 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `gemini-3.8-flash` | 0.75 | $1.5 | $7.5 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `gemini-4-argon` | 2 | $4 | $20 | gemini / openai / openai-response / openai-response-compact / anthropic / openai-alpha-search |
-| `GLM-5.3-Flash` | 0.4 | $0.8 | $2.8 | openai |
-| `gpt-4o-audio-preview` | 1.25 | $2.5 | $10 | openai |
-| `gpt-4o-realtime-preview` | 2.5 | $5 | $20 | openai |
-| `gpt-5.1-codex` | 0.625 | $1.25 | $10 | openai |
-| `gpt-5.2` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.2-2025-12-11` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.2-chat-latest` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.2-pro` | 10.5 | $21 | $168 | openai |
-| `gpt-5.2-pro-2025-12-11` | 10.5 | $21 | $168 | openai |
-| `gpt-5.3-codex` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.3-codex-spark` | 0.875 | $1.75 | $14 | openai |
-| `gpt-5.4` | 1.25 | $2.5 | $15 | openai |
-| `gpt-5.4-2026-03-05` | 1.25 | $2.5 | $15 | openai |
-| `gpt-5.4-mini` | 0.375 | $0.75 | $4.5 | openai |
-| `gpt-5.4-openai-compact` | 2.5 | $5 | $30 | openai |
-| `gpt-5.5` | 2.5 | $5 | $30 | openai |
-| `gpt-5.5-openai-compact` | 2.5 | $5 | $30 | openai |
-| `gpt-5.6` | 2 | $4 | $20 | openai |
-| `gpt-5.6-luna` | 37.5 | $75 | $450 | openai |
-| `gpt-5.6-sol` | 2.5 | $5 | $30 | openai |
-| `gpt-5.6-terra` | 37.5 | $75 | $450 | openai |
-| `gpt-6` | 37.5 | $75 | $150 | openai |
-| `gpt-6-astra` | 37.5 | $75 | $150 | openai |
-| `gpt-6-luna` | 37.5 | $75 | $150 | openai |
-| `gpt-6-sol` | 37.5 | $75 | $150 | openai |
-| `gpt-6.1-sol` | 37.5 | $75 | $150 | openai |
-| `gpt-6.1-terra` | 37.5 | $75 | $150 | openai |
-| `gpt-6.2-astra` | 37.5 | $75 | $150 | openai |
-| `gpt-6.2-sol` | 37.5 | $75 | $150 | openai |
-| `gpt-image-1` | 2.5 | $5 | $40 | image-generation / openai |
-| `gpt-image-1.5` | 按次 | **$0.16 / 次** | — | image-generation / openai |
-| `gpt-image-2` | 按次 | **$0.16 / 次** | — | image-generation / openai |
-| `gpt-image-2-4k` | 按次 | **$0.45 / 次** | — | image-generation / openai |
-| `gpt-image-2-max` | 按次 | **$0.2 / 次** | — | image-generation / openai |
-| `gpt-image-2.5` | 按次 | **$0.16 / 次** | — | image-generation / openai |
-| `gpt-image-2.5-flare` | 按次 | **$0.16 / 次** | — | image-generation / openai |
-| `gpt-image-2.5-sunburst` | 按次 | **$0.16 / 次** | — | image-generation / openai |
-| `gpt-image-2.6` | 37.5 | $75 | $150 | image-generation / openai |
-| `gpt-image-2.6-flare` | 37.5 | $75 | $150 | image-generation / openai |
-| `gpt-image-2.6-sunburst` | 37.5 | $75 | $150 | image-generation / openai |
-| `gpt-oss-120b` | 0.075 | $0.15 | $0.6 | openai |
-| `gpt-oss:20b-llm7` | 0.0375 | $0.075 | $0.3 | openai |
-| `gpt-oss:20b-ovh` | 0.0375 | $0.075 | $0.3 | openai |
-| `gpt-oss:20b-pollinations` | 0.0375 | $0.075 | $0.3 | openai |
-| `gpt-reserve` | 37.5 | $75 | $150 | openai |
-| `grok-4.3` | 1.25 | $2.5 | $5 | openai / openai-response |
-| `grok-4.5` | 1 | $2 | $6 | openai / openai-response |
-| `grok-4.6` | 1 | $2 | $6 | openai / openai-response |
-| `grok-build` | 1 | $2 | $6 | openai / openai-response |
-| `grok-build-0.1` | 1 | $2 | $4 | openai / openai-response |
-| `grok-imagine` | 按次 | **$0.2 / 次** | — | openai / openai-response |
-| `grok-imagine-image-quality` | 按次 | **$0.4 / 次** | — | openai / openai-response |
-| `grok-imagine-video` | 按次 | **$6 / 次** | — | openai / openai-response |
-| `grok-imagine-video-1.5` | 按次 | **$10 / 次** | — | openai / openai-response |
-| `grok-imagine-video-1.5-preview` | 按次 | **$17.5 / 次** | — | openai / openai-response |
-| `kilo-auto/free` | 0 | $0 | $0 | openai |
-| `liquid/lfm-2.5-2.6b:free` | 0 | $0 | $0 | openai |
-| `longcat-2.5-preview-free` | 0 | $0 | $0 | openai |
-| `Meta-Llama-3_3-70B-Instruct` | 0.37 | $0.74 | $0.74 | openai |
-| `mimo-v2.5-asr` | 0.14 | $0.28 | $0.56 | openai |
-| `mimo-v2.5-tts` | 0 | $0 | $0 | openai |
-| `mimo-v2.5-tts-voiceclone` | 0 | $0 | $0 | openai |
-| `mimo-v2.5-tts-voicedesign` | 0 | $0 | $0 | openai |
-| `mimo-v2.6-flash-free` | 0.5 | $1 | $2 | openai |
-| `minimax-m2.7` | 0.3 | $0.6 | $2.4 | openai |
-| `Mistral-7B-Instruct-v0.3` | 0.055 | $0.11 | $0.11 | openai |
-| `Mistral-Nemo-Instruct-2407` | 0 | $0 | $0 | openai |
-| `Mistral-Small-3.2-24B-Instruct-2506` | 0.05 | $0.1 | $0.31 | openai |
-| `muse-spark-1.2-contributor-free` | 0 | $0 | $0 | openai |
-| `muse-spark-1.3-contributor-free` | 0 | $0 | $0 | openai |
-| `nano-banana-2` | 按次 | **$0.3 / 次** | — | gemini / openai |
-| `nemotron-3-nano:30b` | 0 | $0 | $0 | openai |
-| `nemotron-3.5-lightning-free-kilo` | 0 | $0 | $0 | openai |
-| `nemotron-3.5-lightning-free-opencode` | 0 | $0 | $0 | openai |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 0 | $0 | $0 | openai |
-| `nvidia/nemotron-3-super-120b-a12b:free` | 0 | $0 | $0 | openai |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 0 | $0 | $0 | openai |
-| `openrouter/free` | 0 | $0 | $0 | openai |
-| `poolside/laguna-s-2.1:free` | 0 | $0 | $0 | openai |
-| `poolside/laguna-xs-2.1:free` | 0 | $0 | $0 | openai |
-| `Qwen2.5-VL-72B-Instruct` | 0 | $0 | $0 | openai |
-| `Qwen3-Embedding-8B` | 0 | $0 | $0 | openai |
-| `Qwen3.5-397B-A17B` | 0.6 | $1.2 | $7.2 | openai |
-| `Qwen3.5-9B` | 0 | $0 | $0 | openai |
-| `Qwen3.6-27B` | 1.5 | $3 | $18 | openai |
-| `Qwen3.8-27B` | 1.5 | $3 | $12 | openai |
-| `space-bunny-free` | 0 | $0 | $0 | openai |
-| `stable-diffusion-xl-base-v10` | 0 | $0 | $0 | openai |
-| `step-5-preview-free-kilo` | 3.5 | $7 | $20 | openai |
-| `step-5-preview-free-opencode` | 3.5 | $7 | $20 | openai |
-| `thinkingmachines/inkling-small:free` | 0 | $0 | $0 | openai |
-| `whisper-large-v3` | 1.3583333333333334 | $2.717 | $0 | openai |
-| `whisper-large-v3-turbo` | 0.425 | $0.85 | $0 | openai |
-
-<sub>标「按次」的模型按请求次数计费，与 tokens 用量无关；其余倍率 1 ≈ $2 / 1M tokens。以站内实时价格为准。</sub>
-
-**注册要求**
-
-- 务必从本页邀请链接进入注册（带 ?aff=aonj），邀请额度才会结算
-- 只能用邮箱 + 密码建号：面板里 GitHub / LinuxDO / Discord / Telegram / 微信 / OIDC / Passkey 的开关全是关的，没有第三方登录入口（password_register_enabled = true）
-- 注册要邮箱验证码（email_verification = true），并且开着 Cloudflare Turnstile 人机校验（turnstile_check = true）
-- 站点是付费中转站，注册不强制付费，但免费额度只有签到（随机）与公益分组，别当纯公益站用
-
-**接入配置**
-
-<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL=https://us-3.nianhuaapi.com
-export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
-export ANTHROPIC_MODEL=claude-haiku-5-5
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://us-3.nianhuaapi.com"
-$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"
-$env:ANTHROPIC_MODEL = "claude-haiku-5-5"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
-
-```toml
-model = "gpt-oss-120b"
-model_provider = "nianhua"
-
-[model_providers.nianhua]
-name = "年华 API"
-base_url = "https://us-3.nianhuaapi.com/v1"
-env_key = "NIANHUA_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="你的 Key", base_url="https://us-3.nianhuaapi.com/v1")
-resp = client.chat.completions.create(model="gpt-oss-120b", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-通用客户端只需填两项：**Base URL** = `https://us-3.nianhuaapi.com/v1`，**API Key** = 站点后台创建的 Key。
-
-</details>
-
-<details><summary><b>连通性自测</b></summary>
-
-```bash
-curl -s https://us-3.nianhuaapi.com/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"gpt-oss-120b","messages":[{"role":"user","content":"只回复 OK"}]}'
-```
-
-</details>
-
-**如何继续拿额度**
-
-- 每日签到领随机额度（面板已开启），登录后台点一下就行
-- 邀请他人注册（面板有 Invitation Code / Invitation Quota / Invitee Reward 一整套邀请机制），额度数字进后台核对
-- 公益分组 0.05 倍率几乎不要钱，svip 用户在公益分组免费；另有 3 个 0 元 MiMo 语音模型与 agnes 系可以直接白跑
-- 面板开着订阅套餐与兑换码（enable_task / 促销代码入口都有），公告里不定期放活动价
-
-**⚠️ 使用前必读**
-
-- 这是付费中转站不是公益站：后台开着在线充值（Stripe 单价 ¥8），FAQ 里大半篇幅在讲套餐与倍率，站方公告自己说「因为成本过高移除 max 分组」「取消要求新用户免费送额度机制（遭不住了）」——免费额度只有签到与公益分组
-- 站内「刀」不是美元：面板 price = 1（约 ¥1 ≈ 站内 1 刀），和多数站「¥7.3 ≈ $1」差 7 倍，FAQ 里又写「套餐 0.05~0.24 元一美元额度」、「普通用户 0.8x / 套餐用户 0.6x」，口径互相对不上；本页不把它并进跨站美元合计，一切以控制台实时倍率为准
-- 公益分组的 GPT 系模型站方公告写明「支持联网搜索，但是不支持工具调用」，要在公益分组里跑工具调用得用 agnes 系（公告原话「保留 agnes 模型，支持支持完整工具调用」）；想跑 Claude Code / Codex 得换到 kiro / CCMax / GPT 等分组
-- 带连字符的模型名是简版：FAQ 说 gpt-5-5「只支持文字对话，不支持图片以及任何其他调用」，gpt-5.5 才是完整模型；image2 只支持默认分辨率生图、image2-max 才支持 4K——挑模型时别只看名字像
-- 面板的自动分组（auto_groups）里没有「公益」：默认列的是 GPT / GPTPro / 企业Pro / Grok / Gemini / kiro / CCMax支持外接 / GPT官转 / GPT-Image，新令牌走自动分组不会自动落到公益分组，得在令牌里手动选
-- 本页没有登记注册 / 签到 / 邀请的具体额度数字：公开接口里既没有 quota_for_new_user 也没有 quota_for_invitee，站方 2026-06-03 公告又说取消了新用户免费送额度、把拉新额度挪到备用站 api.nianhua.store（该站当前连不上），网上流传的数字与公告对不上，就不猜了，注册后自己进后台核对
-- 站点有过一次数据丢失事故：2026-05-16 公告原话「中转站因为IDC服务器厂家跑路导致数据丢失，340 后面用户需要重新注册，付费用户可以在QQ群内发送付款记录恢复额度」
-- 站方公示的另外两条线路（US1 三网 CMI、原主节点 newapi.makelove.cloud）在当前网络下连不上，文档自己也标注「部分中国网络不可达」；本页只登记实测可用的 US3，备用线路请自行验证
-- 注册页与 API 都挂在 Cloudflare 后面，机房 IP 打开注册页可能被 403 拦（家用宽带正常），注册还要过 Turnstile 人机校验；站点上游为多渠道聚合（公告说是 sub2api 调度 + kiro / anti 号池），同一模型的实际质量随分组走，别当稳定生产通道用
-
-**官方渠道**
-
-- QQ群: 1093317048（面板公告 id 1 公示的交流群）
-- 服务器监控: https://vps.makelove.cloud（页脚公示）
-- 文档: https://us-3.nianhuaapi.com/docs/
-
-<details><summary><b>站点最新公告</b>（自动同步）</summary>
-
-- `2026-07-05` adobe4k image2更新 k12 活动0.01(svip）gpt分组几乎免费可爽登
-- `2026-06-29` gpt,claude均通过sub2api调度提高稳定性，kiro聚合 原本的anti-claude/gemini改了分组名称，svip免费使用 公益分组不可用模型移除，保留gpt，支持联网搜索，但是不支持工具调用,保留agnes模型，支持支持完整工具调用 更新gemini分组 gpt-image-2生图newapi单独服务器避免高并发生图影响 新增无期限套餐（7.12日结束）
-- `2026-06-19` 添加US-1大带宽优化节点，尽快放弃日本节点
-
-</details>
-
-</details>
-
----
-
 <a id="site-supxh"></a>
 <details><summary><b>🟢 肖恩AI</b></summary>
 
@@ -1655,7 +1381,7 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 356 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
+- ⚠ 接口已连续 361 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
 - 站点名称：**Long的AI**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
@@ -1905,6 +1631,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 这些站已确认不可用，保留名称与归档原因；不再推荐注册、不展示额度、也不再定时探测。历史记录仍可在变动日志里查到，确认恢复后可重新收录。
 
+- **年华 API**（`2026-12-01` 归档） — 站方已停止发放邀请奖励（2026-12-01 由维护者确认），本页邀请链接注册不再到账，按「维护者要求下架」移入历史区；邀请奖励恢复后可重新收录
 - **JustDoWork**（`2026-11-24` 归档） — 站方已下架，注册页与 API 均无响应（2026-11-24 复核超时），按维护者确认移入历史区；站点恢复后可重新收录
 - **启源星**（`2026-11-02` 归档） — 2026-11-01 22:02 UTC 起注册页与公开接口连续探测不到（首页、注册页、状态接口都没响应），确认停运，移入历史区；站点恢复后可重新收录
 
