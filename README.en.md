@@ -42,19 +42,19 @@
 
 | Service | Status | First day | After that | Protocols | Sign up | Invite code | Notes |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
-| **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
-| **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | 额度没到账先退出重登一次 |
-| **Redapi** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | 注册送 $5；模型清单要登录；无签到 |
+| **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
+| **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
+| **Redapi** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $5 |
 | **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | 付费站：200 额度≈¥0.9，无签到 |
-| **哈吉米 API** | 🟢 Online | **$2** | Daily check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | 充值比例 ¥1=$1；注册送 1 刀 + 进群：01531092 送 1 刀 |
-| **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — | 免费额度靠每日签到，注册赠送数字未公开 |
-| **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | 仅 QQ 邮箱；邀请码填 MVU8GX 多 5000 |
-| **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | 只能 GitHub 登录；额度进后台核对 |
-| **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | 无 Anthropic 协议，Claude Code 不能直连 |
-| **SeekAi** | 🟢 Online | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | 站点 526 异常中，先用备用注册 |
-| **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | GitHub 账号需满 120 天 |
-| **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
+| **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
+| **哈吉米 API** | 🟢 Online | **$2** | Daily check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 01531092 |
+| **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — | — |
+| **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | — |
+| **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | — |
+| **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | — |
+| **SeekAi** | 🟢 Online | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | — |
+| **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
+| **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-03 06:14 UTC`.
 >
@@ -347,7 +347,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 > Sub2API AI gateway · $5 signup credit, native OpenAI and Anthropic routes, works with Claude Code and Codex
 
-> 📝 $5 signup credit; model list requires login; no check-in
+> 📝 Join QQ group 894796942 and bind your account for $5
 
 <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Redapi-brightgreen?style=for-the-badge" alt="Sign up for Redapi"></a>
 

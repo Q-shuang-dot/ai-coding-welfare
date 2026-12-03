@@ -81,7 +81,8 @@ function overviewTable(sites, liveById, lang) {
           : ext(t.ctaRegister, s.signupUrl);
     const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : ' — |';
     // 备注列固定在最后：写「怎么领、坑在哪」，比额度数字稳定得多；竖线要转义，否则会把表格拆列
-    const remark = s.remarks ? String(s.remarks).replace(/\|/g, '\\|') : '—';
+    // 走 copy.remarks 而不是 s.remarks：英文版要用 en.remarks，不能把中文明文塞进去
+    const remark = copy.remarks ? String(copy.remarks).replace(/\|/g, '\\|') : '—';
     // 额度构成 / 模型仍在下面的折叠详情里，只把备注提到表上
     return (
       `| **${copy.name}**${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} | ${state} | ${first} | ${checkin} | ${proto} | ${cta} |` +
