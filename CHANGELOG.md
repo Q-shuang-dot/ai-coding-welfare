@@ -6,6 +6,13 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-03
+
+- ➖ 熊猫API 下线模型：熊猫-A-10-gemini-3.1-pro-preview-1000k、熊猫-X-10-官逆-gemini-3.1-pro、熊猫-X-10-官逆-gemini-3.1-pro-联网、熊猫-x-11-gemini-3.1-pro-anti 等 6 个 <sub>06:14 UTC</sub>
+- ➕ 大汉 API 上线模型：deepseek-v4-flash:free、deepseek-v4.1-flash-1017、deepseek-v4.1-flash-1017:free、deepseek-v4.1-flash:free 等 12 个 <sub>06:14 UTC</sub>
+- 🟢 新疆幻城网安 恢复在线 <sub>06:14 UTC</sub>
+- 📢 新疆幻城网安 发了公告：step-5正式版已上线，也就是之前内测模型HungerG限时免费用户可用，质量堪比glm-5.2 <sub>06:14 UTC</sub>
+
 ## 2026-12-02
 
 - 🔴 新疆幻城网安 探测不到了：注册页与公开接口都没响应 <sub>02:27 UTC</sub>

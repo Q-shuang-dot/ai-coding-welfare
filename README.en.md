@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-12%2F13-orange" alt="Online">
+  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--02%2002.27%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--12--03%2006.14%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -54,9 +54,9 @@
 | **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | 无 Anthropic 协议，Claude Code 不能直连 |
 | **SeekAi** | 🟢 Online | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | 站点 526 异常中，先用备用注册 |
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | GitHub 账号需满 120 天 |
-| **Xinjiang Huancheng Security** | 🔴 Unreachable | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
+| **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-02 02:27 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-03 06:14 UTC`.
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
 >
@@ -115,7 +115,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 3820 ms
+- API latency: 1681 ms
 
 **Mirrors / alternate entry points**
 
@@ -239,7 +239,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 315 ms
+- API latency: 305 ms
 
 **Mirrors / alternate entry points**
 
@@ -367,7 +367,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 769 ms
+- API latency: 818 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -483,7 +483,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - ⚠ No fresh API data for 333 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
-- API latency: 830 ms
+- API latency: 845 ms
 
 **Available models**
 
@@ -554,7 +554,7 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1565 ms
+- API latency: 1434 ms
 
 **Available models**
 
@@ -577,7 +577,6 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 | `熊猫-8-deepseek-v4.1-flash` | per call | **8 credit / call** | — | openai |
 | `熊猫-8-glm-5.1` | per call | **8 credit / call** | — | openai |
 | `熊猫-8-qwen3.8-max` | per call | **8 credit / call** | — | openai |
-| `熊猫-A-10-gemini-3.1-pro-preview-1000k` | per call | **10 credit / call** | — | openai |
 | `熊猫-A-10-grok-4.5` | per call | **10 credit / call** | — | openai |
 | `熊猫-A-10-grok-4.6` | per call | **10 credit / call** | — | openai |
 | `熊猫-A-10-grok-4.7` | per call | **10 credit / call** | — | openai |
@@ -610,9 +609,6 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 | `熊猫-K-17-kiro-claude-sonnet-5` | per call | **17 credit / call** | — | openai |
 | `熊猫-W-39-限时官key-claude-sonnet-5` | per call | **39 credit / call** | — | openai |
 | `熊猫-X-10-AS正向-gemini-3.6-flash` | per call | **10 credit / call** | — | openai |
-| `熊猫-X-10-官逆-gemini-3.1-pro` | per call | **10 credit / call** | — | openai |
-| `熊猫-X-10-官逆-gemini-3.1-pro-联网` | per call | **10 credit / call** | — | openai |
-| `熊猫-x-11-gemini-3.1-pro-anti` | per call | **11 credit / call** | — | openai |
 | `熊猫-x-17-ais逆pg-gemini-4-hydrogen` | per call | **17 credit / call** | — | openai |
 | `熊猫-X-19-企业vertex逆-gemini-4-neon` | per call | **19 credit / call** | — | openai |
 | `熊猫-X-23-企业vertex逆-gemini-4-neon-稳一点` | per call | **23 credit / call** | — | openai |
@@ -634,8 +630,6 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 | `熊猫-官逆-12-gemini-4-hydrogen` | per call | **12 credit / call** | — | openai |
 | `熊猫-官逆-14-gemini-4-carbon` | per call | **14 credit / call** | — | openai |
 | `熊猫-官逆-14-gemini-4-pro-argon` | per call | **14 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.1-pro` | per call | **7 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.1-pro-thinking` | per call | **7 credit / call** | — | openai |
 | `熊猫-官逆-7-gemini-3.6-flash` | per call | **7 credit / call** | — | openai |
 | `熊猫-官逆-7-gemini-3.6-flash-thinking` | per call | **7 credit / call** | — | openai |
 | `熊猫-官逆-7-gemini-3.7-flash` | per call | **7 credit / call** | — | openai |
@@ -844,7 +838,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 764 ms
+- API latency: 2897 ms
 
 **Mirrors / alternate entry points**
 
@@ -967,17 +961,34 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- Panel version: `responses-empty-stream-20261201`
+- Panel version: `chat-created-20261203`
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1821 ms
+- API latency: 2412 ms
 
 **Mirrors / alternate entry points**
 
 - Custom domain: <https://www.dahanxingbang.com> · <a href="https://www.dahanxingbang.com/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up via the mirror</a>
 
-> The public APIs give nothing away: /api/pricing and /api/models both answer 401 anonymously, so the model list, ratios and groups are only visible after logging in, on the site's model/pricing page. The protocol support recorded here comes from anonymous probes (/v1/messages and /v1/chat/completions return 401 Invalid token, not 404) plus the panel config, and the model table is intentionally left empty.
+**Available models**
+
+| Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
+| :-- | :--: | :--: | :--: | :--: |
+| `deepseek-v4-flash:free` | per call | **$0.001 / call** | — | openai |
+| `deepseek-v4.1-flash-1017` | 0.5 | $1 | $4 | openai |
+| `deepseek-v4.1-flash-1017:free` | per call | **$0.005 / call** | — | openai |
+| `deepseek-v4.1-flash:free` | per call | **$0.005 / call** | — | openai |
+| `glm-5.3-flash:free` | per call | **$0.005 / call** | — | openai |
+| `gpt-6-astra` | 2.5 | $5 | $25 | openai |
+| `gpt-6-luna` | 0.05 | $0.1 | $0.5 | openai |
+| `gpt-6.1-sol` | 1 | $2 | $10 | openai |
+| `gpt-6.2-astra` | 4 | $8 | $40 | openai |
+| `gpt-6.2-sol` | 1.25 | $2.5 | $20 | openai |
+| `nemotron-3.5-lightning:free` | per call | **$0.0001 / call** | — | openai |
+| `nemotron-3.5-super-vl:free` | per call | **$0.0001 / call** | — | openai |
+
+<sub>Rows marked "per call" are billed per request regardless of token usage; everything else uses ratio 1 ≈ $2 / 1M tokens. Always confirm against in-site pricing.</sub>
 
 **Signup requirements**
 
@@ -1011,7 +1022,7 @@ claude
 <details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
 
 ```toml
-model = "<sign in to see available model names>"
+model = "gpt-6.2-astra"
 model_provider = "dahanxingbang"
 
 [model_providers.dahanxingbang]
@@ -1029,7 +1040,7 @@ wire_api = "chat"
 from openai import OpenAI
 
 client = OpenAI(api_key="YOUR_API_KEY", base_url="https://ai.dahanxingbang.dpdns.org/v1")
-resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
+resp = client.chat.completions.create(model="gpt-6.2-astra", messages=[{"role": "user", "content": "ping"}])
 print(resp.choices[0].message.content)
 ```
 
@@ -1042,7 +1053,7 @@ Generic clients need two fields: **Base URL** = `https://ai.dahanxingbang.dpdns.
 ```bash
 curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
+  -d '{"model":"gpt-6.2-astra","messages":[{"role":"user","content":"reply OK only"}]}'
 ```
 
 </details>
@@ -1095,7 +1106,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1558 ms
+- API latency: 2391 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1209,7 +1220,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1877 ms
+- API latency: 2190 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1296,7 +1307,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 2673 ms
+- API latency: 3244 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1363,7 +1374,7 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: GitHub / Telegram / Email + password
-- API latency: 2215 ms
+- API latency: 2797 ms
 
 **Mirrors / alternate entry points**
 
@@ -1466,7 +1477,7 @@ curl -s https://seekai.cc/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 2439 ms
+- API latency: 2811 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1563,7 +1574,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 ---
 
 <a id="site-hcnsec"></a>
-<details><summary><b>🔴 Xinjiang Huancheng Security</b></summary>
+<details><summary><b>🟢 Xinjiang Huancheng Security</b></summary>
 
 > New API community gateway · system name "Xinjiang Huancheng Network Security Technology Community LLM Security Gateway"; check-in + tasks + invites all earn credit, 30000 site-dollars on signup, and the free group has models priced at zero per call
 
@@ -1589,7 +1600,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 868 ms
+- API latency: 5990 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1699,7 +1710,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 126 samples covering about 70.2 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 112 samples covering about 71.4 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 
