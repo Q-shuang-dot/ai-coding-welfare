@@ -47,7 +47,7 @@
 | **Redapi** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $5 |
 | **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **哈吉米 API** | 🟢 Online | **$2** | Daily check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 01531092 |
+| **哈吉米 API** | 🟢 Online | **$2** | Daily check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 301531092 |
 | **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | — |
 | **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | — |
@@ -814,14 +814,14 @@ curl -s https://api520.pro/v1/chat/completions \
 
 > New API relay · daily check-in plus referral rewards, separate Claude / GPT / domestic model groups, works with both Claude Code and Codex
 
-> 📝 Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 01531092
+> 📝 Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 301531092
 
 <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-%E5%93%88%E5%90%89%E7%B1%B3%20API-brightgreen?style=for-the-badge" alt="Sign up for 哈吉米 API"></a>
 
 **Why sign up**
 
 - Top-up rate ¥1 = $1: balance is priced in USD, so ¥1 buys a full dollar of credit — most relays in this space charge ¥7.3 per $1, so the same money goes roughly 7× further here
-- $1 on signup plus another $1 for joining QQ group 01531092 — $2 on day one with no top-up; after that a once-a-day random check-in credit in the personal centre
+- $1 on signup plus another $1 for joining QQ group 301531092 — $2 on day one with no top-up; after that a once-a-day random check-in credit in the personal centre
 - Billing is transparent: cost = model base price × your key's group ratio, itemised per request (model / tokens / amount) in the usage log
 - Claude and GPT live in separate groups: Claude group (three tiers) for Claude Code, GPT group (three tiers) for Codex, plus a domestic-model group; picking the wrong group yields a 403 or "model not found"
 - Both routes are up (2026-12-03 check: /api/status online, register_enabled=true, checkin_enabled=true). Per the docs: Claude-style tools use https://api.hajimi.men (no /v1), OpenAI-compatible tools use https://api.hajimi.men/v1
@@ -918,7 +918,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 **How to keep earning credits**
 
 - $1 on signup: credited when the account is created
-- Another $1 for joining QQ group 01531092 — message the bot to claim it
+- Another $1 for joining QQ group 301531092 — message the bot to claim it
 - Daily check-in: one random small credit per day in the personal centre (panel checkin_enabled = true)
 - Referral rewards: after an invitee completes signup through your link, both sides receive credit per the site's rules
 - Top-up rate is ¥1 = $1; campaign and group perks arrive as redemption codes entered on the wallet page, and gift credit does not count toward the refundable amount
@@ -935,7 +935,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 
 **Official channels**
 
-- QQ group: 01531092 (join and message the bot for another $1)
+- QQ group: 301531092 (join and message the bot for another $1)
 - Docs: https://docs.hajimi.men
 - Console: https://hajimi.men
 

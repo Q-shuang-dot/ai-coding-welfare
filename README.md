@@ -47,7 +47,7 @@
 | **Redapi** | 🟢 在线 | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> | — | 进群：894796942绑定账号送5$ |
 | **星驰管家** | 🟢 在线 | **$1300** | $300/天 | 仅 gpt-6.1-sol（倍率 0.5） | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">点此注册 →</a> | — | — |
 | **熊猫API** 💳 | 🟢 在线 | **200 额度** | 无签到 | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a> | — | 付费站：200 额度≈¥0.9，无签到 |
-| **哈吉米 API** | 🟢 在线 | **$2** | 支持签到 | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">点此注册 →</a> | — | 充值比例 ¥1=$1；注册送 1 刀 + 进群：01531092 送 1 刀 |
+| **哈吉米 API** | 🟢 在线 | **$2** | 支持签到 | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">点此注册 →</a> | — | 充值比例 ¥1=$1；注册送 1 刀 + 进群：301531092 送 1 刀 |
 | **大汉 API** | 🟢 在线 | 站内公示 | 支持签到 | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">点此注册 →</a> | — | 免费额度靠每日签到，注册赠送数字未公开 |
 | **肖恩AI** | 🟢 在线 | **≈14000 积分** | ≈2000 积分/天 | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a> | `MVU8GX` | 仅 QQ 邮箱；邀请码填 MVU8GX 多 5000 |
 | **api456.me** | 🟢 在线 | **$50** | $10/天 | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a> | `zmza` | 只能 GitHub 登录；额度进后台核对 |
@@ -842,14 +842,14 @@ curl -s https://api520.pro/v1/chat/completions \
 
 > New API 中转站 · 每日签到 + 邀请奖励双通道，Claude / GPT / 国模 分组建 Key，Claude Code 与 Codex 都能直连
 
-> 📝 充值比例 ¥1=$1；注册送 1 刀 + 进群：01531092 送 1 刀
+> 📝 充值比例 ¥1=$1；注册送 1 刀 + 进群：301531092 送 1 刀
 
 <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E5%93%88%E5%90%89%E7%B1%B3%20API-brightgreen?style=for-the-badge" alt="注册 哈吉米 API"></a>
 
 **为什么值得注册**
 
 - 充值比例 ¥1 = $1（1:1），站内余额直接按美元计价——多数中转站是 ¥7.3 换 $1，这一条等于同样的钱多买到 7 倍额度
-- 注册送 1 刀，进群（01531092）再送 1 刀，首日 2 刀不用充值；之后个人中心每日签到每天领一次小额随机额度
+- 注册送 1 刀，进群（301531092）再送 1 刀，首日 2 刀不用充值；之后个人中心每日签到每天领一次小额随机额度
 - 扣费口径清楚：实际扣费 = 模型基础价 × 密钥分组倍率，每笔都能在「使用日志」里按模型 / tokens / 金额逐条对账
 - Claude 与 GPT 两条独立分组：Claude 分组（速刷 / 正价池 / Max 满血三档）给 Claude Code、GPT 分组（小杯 / 中杯 / 大杯）给 Codex，国模另有分组；选错分组会报 403 或「模型不存在」
 - Anthropic 与 OpenAI 两条路由都在（2026-12-03 实测 /api/status 在线、register_enabled=true、checkin_enabled=true），文档给的地址：Claude 类工具填 https://api.hajimi.men（不带 /v1），OpenAI 兼容工具填 https://api.hajimi.men/v1
@@ -947,7 +947,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 **如何继续拿额度**
 
 - 注册送 1 刀：建号即到账
-- 进群 01531092 再送 1 刀：进群后找机器人领
+- 进群 301531092 再送 1 刀：进群后找机器人领
 - 每日签到：个人中心签到，每天一次、金额随机（面板 checkin_enabled = true）
 - 邀请奖励：通过邀请链接注册的新人完成注册后，邀请双方按站内规则各得一笔，具体金额看钱包页或公告
 - 充值比例 ¥1 = $1，站内活动与群福利发的是兑换码，在钱包页输入即可到账；兑换码额度也算赠送，不计入可退金额
@@ -965,7 +965,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 
 **官方渠道**
 
-- QQ 群：01531092（进群找机器人再送 1 刀）
+- QQ 群：301531092（进群找机器人再送 1 刀）
 - 文档：https://docs.hajimi.men
 - 控制台：https://hajimi.men
 
