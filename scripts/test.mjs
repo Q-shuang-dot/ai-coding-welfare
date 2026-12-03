@@ -1150,8 +1150,8 @@ test('邀请码要手填的站才出「邀请码」列，且写清 — 不等于
 
   const coded = { ...SITE, inviteCode: 'zMRe' };
   const md = renderReadme({ meta: META, sites: [coded], live, groups: [], history: HIST });
-  assert.match(md, /\| 注册 \| 邀请码 \|/, '邀请码列排在最后');
-  assert.match(md, /`zMRe` \|$/m);
+  assert.match(md, /\| 注册 \| 邀请码 \| 备注 \|/, '邀请码列在注册之后、备注之前');
+  assert.match(md, /`zMRe` \|/);
   assert.match(md, /注册表单里有一栏要\*\*自己填\*\*/);
   // 表头、分隔行、数据行的列数必须一致，否则 GitHub 上整张表会散架
   const [head, sep, row] = md.split('\n').filter((l) => l.startsWith('| ')).slice(0, 3);
@@ -1159,21 +1159,24 @@ test('邀请码要手填的站才出「邀请码」列，且写清 — 不等于
   assert.equal(cols(head), cols(sep));
   assert.equal(cols(head), cols(row));
 });
-test('备注不再占表格列，进站点折叠块；竖线不会撑散表格', () => {
+test('备注是速查表最后一列，同时正文折叠块里仍有一份；竖线要转义不能撑散表格', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
-  assert.doesNotMatch(plain, /\| 备注 \|/, '备注列已经挪进折叠详情');
+  assert.match(plain, /\| 注册 \| 备注 \|/, '没有邀请码列时，备注接在注册列后面');
+  assert.match(plain, /\| — \|$/m, '站点没写备注也要占一格，不能少一列');
 
   const noted = { ...SITE, remarks: '加群解锁 | 额外福利' };
   const md = renderReadme({ meta: META, sites: [noted], live, groups: [], history: HIST });
-  assert.doesNotMatch(md, /\| 备注 \|/);
-  assert.match(md, /📝 加群解锁 \| 额外福利/, '备注要在详情里原样出现');
+  assert.match(md, /\| 备注 \|/, '备注列在表头最后一格');
+  assert.match(md, /加群解锁 \\\| 额外福利 \|/, '表格里的竖线必须转义，否则整行被拆成多列');
+  assert.match(md, /📝 加群解锁 \| 额外福利/, '备注在详情里仍按原文出现');
   const [head, sep, row] = md.split('\n').filter((l) => l.startsWith('| ')).slice(0, 3);
-  const cols = (l) => l.split('|').length;
+  // 转义过的 \| 属于单元格内容，不算分隔符——先替换掉再数，否则带竖线的备注会被误判多一列
+  const cols = (l) => l.replace(/\\\|/g, '~').split('|').length;
   assert.equal(cols(head), cols(sep));
   assert.equal(cols(head), cols(row));
 });
-test('README 首屏：7 列速查表、站点详情默认折叠', () => {
+test('README 首屏：速查表（含备注列）、站点详情默认折叠', () => {
   const live = {
     generatedAt: iso(0),
     sites: [
@@ -1185,7 +1188,7 @@ test('README 首屏：7 列速查表、站点详情默认折叠', () => {
   const second = { ...SITE, id: 'demo2', name: 'Demo Two', recommended: false, inviteCode: 'def' };
   const md = renderReadme({ meta: META, sites: [first, second], live, groups: [], history: HIST });
   assert.doesNotMatch(md, /30 秒选站/, '选站推荐块已从 README 移除');
-  assert.match(md, /\| 站点 \| 状态 \| 首日可得 \| 之后每天 \| 兼容协议 \| 注册 \| 邀请码 \|/);
+  assert.match(md, /\| 站点 \| 状态 \| 首日可得 \| 之后每天 \| 兼容协议 \| 注册 \| 邀请码 \| 备注 \|/);
   assert.match(md, /<details open><summary><b>🟢 Demo 站/);
   assert.match(md, /<details><summary><b>🟢 Demo Two/);
   assert.doesNotMatch(md, /### 🟢 Demo 站/, '站点标题已改成 summary，避免详情里再重复一遍');

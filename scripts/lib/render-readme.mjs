@@ -80,16 +80,19 @@ function overviewTable(sites, liveById, lang) {
           ? ext(t.ctaOauth(route.oauth[0]), s.signupUrl)
           : ext(t.ctaRegister, s.signupUrl);
     const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : ' — |';
-    // 7 列上限：额度构成 / 模型 / 备注都挪进下面的折叠详情，手机上少 3 列横向滚动
+    // 备注列固定在最后：写「怎么领、坑在哪」，比额度数字稳定得多；竖线要转义，否则会把表格拆列
+    const remark = s.remarks ? String(s.remarks).replace(/\|/g, '\\|') : '—';
+    // 额度构成 / 模型仍在下面的折叠详情里，只把备注提到表上
     return (
       `| **${copy.name}**${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} | ${state} | ${first} | ${checkin} | ${proto} | ${cta} |` +
-      (hasCode ? code : '')
+      (hasCode ? code : '') +
+      ` ${remark} |`
     );
   });
-  const headers = [t.headers[0], t.headers[1], t.headers[2], t.headers[4], t.headers[5], t.headers[7], ...(hasCode ? [t.headers[8]] : [])];
+  const headers = [t.headers[0], t.headers[1], t.headers[2], t.headers[4], t.headers[5], t.headers[7], ...(hasCode ? [t.headers[8]] : []), t.remarks];
   return [
     `| ${headers.join(' | ')} |`,
-    `| :-- | :--: | :--: | :--: | :--: | :--: |${hasCode ? ' :--: |' : ''}`,
+    `| :-- | :--: | :--: | :--: | :--: | :--: |${hasCode ? ' :--: |' : ''} :-- |`,
     ...rows,
   ].join('\n');
 }

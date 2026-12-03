@@ -654,6 +654,151 @@
       "reviewedAt": "2026-11-02"
     },
     {
+      "id": "hajimi",
+      "name": "哈吉米 API",
+      "subtitle": "New API 中转站 · 每日签到 + 邀请奖励双通道，Claude / GPT / 国模 分组建 Key，Claude Code 与 Codex 都能直连",
+      "recommended": false,
+      "credits": {
+        "signup": 2,
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false
+      },
+      "signupUrl": "https://hajimi.men/sign-up?aff=Jyx9",
+      "homeUrl": "https://hajimi.men",
+      "docsUrl": "https://docs.hajimi.men",
+      "statusApi": "https://hajimi.men/api/status",
+      "pricingApi": null,
+      "mirrors": [
+        {
+          "label": "接口域名",
+          "homeUrl": "https://api.hajimi.men",
+          "signupUrl": "https://hajimi.men/sign-up?aff=Jyx9",
+          "labelEn": "API domain"
+        }
+      ],
+      "tags": [
+        "New API",
+        "中转站",
+        "免费额度",
+        "每日签到",
+        "Claude Code",
+        "Codex",
+        "Anthropic 兼容",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "充值比例 ¥1 = $1（1:1），站内余额直接按美元计价——多数中转站是 ¥7.3 换 $1，这一条等于同样的钱多买到 7 倍额度",
+        "注册送 1 刀，进群（01531092）再送 1 刀，首日 2 刀不用充值；之后个人中心每日签到每天领一次小额随机额度",
+        "扣费口径清楚：实际扣费 = 模型基础价 × 密钥分组倍率，每笔都能在「使用日志」里按模型 / tokens / 金额逐条对账",
+        "Claude 与 GPT 两条独立分组：Claude 分组（速刷 / 正价池 / Max 满血三档）给 Claude Code、GPT 分组（小杯 / 中杯 / 大杯）给 Codex，国模另有分组；选错分组会报 403 或「模型不存在」",
+        "Anthropic 与 OpenAI 两条路由都在（2026-12-03 实测 /api/status 在线、register_enabled=true、checkin_enabled=true），文档给的地址：Claude 类工具填 https://api.hajimi.men（不带 /v1），OpenAI 兼容工具填 https://api.hajimi.men/v1",
+        "文档覆盖 15+ 客户端逐篇教程：CC Switch（含 CLI）、OpenCode、AionUI、WorkBuddy、OpenClaw、Chatbox、SillyTavern、Cherry Studio、Kelivo、RikkaHub，密钥页还带「一键导入」",
+        "文档把各家客户端最容易踩的坑写明：Claude 不带 /v1、OpenAI 带 /v1，Gemini 与国模不能选 Responses 类型（否则报 unknown provider for model）"
+      ],
+      "endpoints": {
+        "anthropic": "https://api.hajimi.men",
+        "openai": "https://api.hajimi.men/v1"
+      },
+      "modelsNote": "模型清单要登录后在控制台「模型广场」看：模型卡片里带模型 ID、输入 / 输出 / 缓存读取价格，以及平台实测的吞吐、延迟、成功率（带采样时间）。站内文档提到在售的名字有 gpt-5.6-sol、codex-auto-review（Codex 自动审批模型）等，Claude 分组分速刷 / 正价池 / Max 满血三档、GPT 分组分小杯 / 中杯 / 大杯，模型会随上游调整，以模型广场实时展示为准。文档另注明本站目前没有上架 Gemini 模型。",
+      "register": {
+        "methods": [
+          "邮箱 + 密码"
+        ],
+        "requirements": [
+          "务必从本页邀请链接进入注册（带 ?aff=Jyx9），邀请奖励才会结算到双方",
+          "只能邮箱 + 密码建号：面板公开配置里 github / 微信 / passkey 等第三方登录开关全是 false",
+          "注册要邮箱验证码（email_verification = true）并通过 Cloudflare Turnstile 人机校验（turnstile_check = true）",
+          "建密钥时必须选分组：用 Claude Code 就建 Claude 分组的密钥，用 Codex 就建 GPT 分组的密钥，选错会报 403 或「模型不存在」",
+          "站内文档的「支持的国家和地区」清单共 175 项，里面没有中国大陆（有中国台湾），注册与调用前先确认自己的出口地区"
+        ]
+      },
+      "earnMore": [
+        "注册送 1 刀：建号即到账",
+        "进群 01531092 再送 1 刀：进群后找机器人领",
+        "每日签到：个人中心签到，每天一次、金额随机（面板 checkin_enabled = true）",
+        "邀请奖励：通过邀请链接注册的新人完成注册后，邀请双方按站内规则各得一笔，具体金额看钱包页或公告",
+        "充值比例 ¥1 = $1，站内活动与群福利发的是兑换码，在钱包页输入即可到账；兑换码额度也算赠送，不计入可退金额"
+      ],
+      "caveats": [
+        "注册赠送 / 邀请 / 签到的数字来自站方口径：注册 1 刀 + 进群 1 刀，其余（签到、邀请）站点公开接口没有暴露（/api/status 里既没有 quota_for_new_user 也没有 quota_for_invitee），进后台核对一遍再算账",
+        "「进群送 1 刀」要真的加群找机器人领，不加群就只有注册那 1 刀",
+        "文档「支持的国家和地区」清单里没有中国大陆，只列了中国台湾；注册页与调用都可能按地区拦，别到付款那一步才发现",
+        "这是付费中转站不是公益站：钱包开着支付宝 / 微信充值，文档还写了退款政策（未消费可退、收 5% 手续费、30 天期限；赠送额度不计入可退金额）",
+        "分组决定价格：同一模型在不同分组价不同，便宜档适合跑量、高档适合长任务，别只看最便宜的那档",
+        "Claude-Max 分组文档明令禁止蒸馏与「破甲」用途，违规封号且余额不退；预览（preview）模型随时可能下线",
+        "客户端自动发起的辅助调用（起标题、压缩上下文、代码审查、子任务）同样计费，账单里出现别的便宜模型属正常现象",
+        "缓存命中率取决于调用方式（会话是否连续、系统提示是否稳定），文档明说分组里的缓存比例只是经验参考值，不承诺固定命中率"
+      ],
+      "community": [
+        "QQ 群：01531092（进群找机器人再送 1 刀）",
+        "文档：https://docs.hajimi.men",
+        "控制台：https://hajimi.men"
+      ],
+      "remarks": "充值比例 ¥1=$1；注册送 1 刀 + 进群：01531092 送 1 刀",
+      "faq": [
+        [
+          "哈吉米 API 的额度怎么领？",
+          "注册送 1 刀，建号即到账；进群 01531092 找机器人再送 1 刀，首日合计 2 刀。之后个人中心每日签到每天领一次小额随机额度，邀请链接注册的新人双方另按站内规则各得一笔。充值比例是 ¥1 = $1。"
+        ],
+        [
+          "哈吉米 API 能直接跑 Claude Code 吗？",
+          "能。Claude 类工具的 Base URL 填 https://api.hajimi.men（不带 /v1），并且必须用 Claude 分组的密钥；OpenAI 兼容工具（Codex、Cherry Studio 等）填 https://api.hajimi.men/v1，用 GPT 分组密钥。地址带不带 /v1 搞反是最常见的 404 原因。"
+        ],
+        [
+          "哈吉米 API 支持哪些模型？",
+          "按分组划分：Claude 分组（速刷 / 正价池 / Max 满血）、GPT 分组（小杯 / 中杯 / 大杯）、国模分组，文档里提到的有 gpt-5.6-sol、codex-auto-review 等；完整清单与价格在控制台「模型广场」，文档另注明目前没有上架 Gemini。"
+        ]
+      ],
+      "reviewedAt": "2026-12-03",
+      "en": {
+        "subtitle": "New API relay · daily check-in plus referral rewards, separate Claude / GPT / domestic model groups, works with both Claude Code and Codex",
+        "highlights": [
+          "Top-up rate ¥1 = $1: balance is priced in USD, so ¥1 buys a full dollar of credit — most relays in this space charge ¥7.3 per $1, so the same money goes roughly 7× further here",
+          "$1 on signup plus another $1 for joining QQ group 01531092 — $2 on day one with no top-up; after that a once-a-day random check-in credit in the personal centre",
+          "Billing is transparent: cost = model base price × your key's group ratio, itemised per request (model / tokens / amount) in the usage log",
+          "Claude and GPT live in separate groups: Claude group (three tiers) for Claude Code, GPT group (three tiers) for Codex, plus a domestic-model group; picking the wrong group yields a 403 or \"model not found\"",
+          "Both routes are up (2026-12-03 check: /api/status online, register_enabled=true, checkin_enabled=true). Per the docs: Claude-style tools use https://api.hajimi.men (no /v1), OpenAI-compatible tools use https://api.hajimi.men/v1",
+          "The docs walk through 15+ clients one by one — CC Switch (incl. CLI), OpenCode, AionUI, WorkBuddy, OpenClaw, Chatbox, SillyTavern, Cherry Studio, Kelivo, RikkaHub — and the key page ships one-click import",
+          "The docs call out the usual traps: no /v1 for Claude, /v1 for OpenAI, and never pick a Responses type for Gemini or domestic models (it errors with unknown provider for model)"
+        ],
+        "register": {
+          "methods": [
+            "Email + password"
+          ],
+          "requirements": [
+            "Sign up through this page's invite link (?aff=Jyx9) so the referral reward settles for both sides",
+            "Email + password only: github / WeChat / passkey and the other third-party logins are all false in the public panel config",
+            "Registration needs an email verification code (email_verification = true) and passes Cloudflare Turnstile (turnstile_check = true)",
+            "You must pick a group when creating a key: a Claude-group key for Claude Code, a GPT-group key for Codex — the wrong group gives a 403 or \"model not found\"",
+            "The docs' supported-regions list has 175 entries and does not include mainland China (Taiwan is listed), so check your exit region before signing up"
+          ]
+        },
+        "earnMore": [
+          "$1 on signup: credited when the account is created",
+          "Another $1 for joining QQ group 01531092 — message the bot to claim it",
+          "Daily check-in: one random small credit per day in the personal centre (panel checkin_enabled = true)",
+          "Referral rewards: after an invitee completes signup through your link, both sides receive credit per the site's rules",
+          "Top-up rate is ¥1 = $1; campaign and group perks arrive as redemption codes entered on the wallet page, and gift credit does not count toward the refundable amount"
+        ],
+        "caveats": [
+          "The exact signup / referral / check-in figures are not exposed by the public API (/api/status has neither quota_for_new_user nor quota_for_invitee), so this page records the site's published wording — verify in the dashboard",
+          "The docs' supported-regions list omits mainland China (Taiwan is listed), so signup and calls may be region-gated — find out before you pay",
+          "This is a paid relay rather than a community service: the wallet takes Alipay / WeChat, and the docs spell out refunds (unused balance refundable with a 5% fee within 30 days; gift credit excluded)",
+          "Groups set the price: the same model costs different amounts per group — cheap tiers for volume, high tiers for long or stability-critical runs",
+          "The Claude-Max group explicitly forbids distillation and jailbreak use; violations get the account banned with no refund, and preview models can disappear at any time",
+          "Client-side helper calls (titles, context compaction, code review, subagents) are billed too, so cheaper models showing up in the log is normal",
+          "Cache hit rate depends on how you call (continuous sessions, stable system prompt); the docs say group cache percentages are only a rule of thumb"
+        ],
+        "community": [
+          "QQ group: 01531092 (join and message the bot for another $1)",
+          "Docs: https://docs.hajimi.men",
+          "Console: https://hajimi.men"
+        ],
+        "remarks": "Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 01531092"
+      }
+    },
+    {
       "id": "dahanxingbang",
       "name": "大汉 API",
       "subtitle": "New API 福利站 · 邮箱注册 + 每日签到续命，Anthropic / OpenAI 双协议直连；模型清单与倍率要登录后台才看得到",

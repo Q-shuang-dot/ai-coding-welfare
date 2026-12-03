@@ -5,8 +5,8 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-12-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-11%2F12-orange" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-12%2F13-orange" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--02%2002.27%20UTC-informational" alt="Data updated">
 </p>
@@ -17,6 +17,7 @@
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi sign up</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 sign up</b></a> ·
   <a href="https://api520.pro/register?aff=3pox"><b>Panda API sign up</b></a> ·
+  <a href="https://hajimi.men/sign-up?aff=Jyx9"><b>哈吉米 API sign up</b></a> ·
   <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j"><b>大汉 API sign up</b></a> ·
   <a href="https://free.supxh.xin/register?code=MVU8GX"><b>ShawnAI sign up</b></a> ·
   <a href="https://api456.me/register?aff=zmza"><b>api456.me sign up</b></a> ·
@@ -39,26 +40,27 @@
 
 > The table below points to third-party services. This repo only aggregates information.
 
-| Service | Status | First day | After that | Protocols | Sign up | Invite code |
-| :-- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` |
-| **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — |
-| **Redapi** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — |
-| **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — |
-| **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — |
-| **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — |
-| **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` |
-| **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` |
-| **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — |
-| **SeekAi** | 🟢 Online | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` |
-| **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` |
-| **Xinjiang Huancheng Security** | 🔴 Unreachable | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` |
+| Service | Status | First day | After that | Protocols | Sign up | Invite code | Notes |
+| :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
+| **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
+| **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | 额度没到账先退出重登一次 |
+| **Redapi** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | 注册送 $5；模型清单要登录；无签到 |
+| **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — | — |
+| **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | 付费站：200 额度≈¥0.9，无签到 |
+| **哈吉米 API** | 🟢 Online | **$2** | Daily check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | 充值比例 ¥1=$1；注册送 1 刀 + 进群：01531092 送 1 刀 |
+| **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — | 免费额度靠每日签到，注册赠送数字未公开 |
+| **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | 仅 QQ 邮箱；邀请码填 MVU8GX 多 5000 |
+| **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | 只能 GitHub 登录；额度进后台核对 |
+| **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | 无 Anthropic 协议，Claude Code 不能直连 |
+| **SeekAi** | 🟢 Online | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | 站点 526 异常中，先用备用注册 |
+| **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | GitHub 账号需满 120 天 |
+| **Xinjiang Huancheng Security** | 🔴 Unreachable | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-02 02:27 UTC`.
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$1530** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1532** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
@@ -232,7 +234,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 528 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 555 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
@@ -478,7 +480,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 305 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 333 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
 - API latency: 830 ms
@@ -808,6 +810,140 @@ curl -s https://api520.pro/v1/chat/completions \
 - Purchase: https://s.tb.cn/c.0x5qxf (the Taobao shop "熊猫ai的小店2店" linked from the help doc)
 - Status monitor: https://look.api520.pro (the monitoring site the vendor advertises in a model slot; reachable on 2026-11-02)
 - Alternate domains: https://api521.pro / https://api522.pro (main sites 2 and 3 in the help doc)
+
+</details>
+
+---
+
+<a id="site-hajimi"></a>
+<details><summary><b>🟢 哈吉米 API</b></summary>
+
+> New API relay · daily check-in plus referral rewards, separate Claude / GPT / domestic model groups, works with both Claude Code and Codex
+
+> 📝 Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 01531092
+
+<a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-%E5%93%88%E5%90%89%E7%B1%B3%20API-brightgreen?style=for-the-badge" alt="Sign up for 哈吉米 API"></a>
+
+**Why sign up**
+
+- Top-up rate ¥1 = $1: balance is priced in USD, so ¥1 buys a full dollar of credit — most relays in this space charge ¥7.3 per $1, so the same money goes roughly 7× further here
+- $1 on signup plus another $1 for joining QQ group 01531092 — $2 on day one with no top-up; after that a once-a-day random check-in credit in the personal centre
+- Billing is transparent: cost = model base price × your key's group ratio, itemised per request (model / tokens / amount) in the usage log
+- Claude and GPT live in separate groups: Claude group (three tiers) for Claude Code, GPT group (three tiers) for Codex, plus a domestic-model group; picking the wrong group yields a 403 or "model not found"
+- Both routes are up (2026-12-03 check: /api/status online, register_enabled=true, checkin_enabled=true). Per the docs: Claude-style tools use https://api.hajimi.men (no /v1), OpenAI-compatible tools use https://api.hajimi.men/v1
+- The docs walk through 15+ clients one by one — CC Switch (incl. CLI), OpenCode, AionUI, WorkBuddy, OpenClaw, Chatbox, SillyTavern, Cherry Studio, Kelivo, RikkaHub — and the key page ships one-click import
+- The docs call out the usual traps: no /v1 for Claude, /v1 for OpenAI, and never pick a Responses type for Gemini or domestic models (it errors with unknown provider for model)
+
+**How much you get**
+
+- Signup bonus: **$2**
+- First day total: **$2**
+
+**Live data** (scraped from public APIs)
+
+- Daily check-in: ✅
+- Open signups: ✅
+- Login methods: Email + password
+- API latency: 764 ms
+
+**Mirrors / alternate entry points**
+
+- API domain: <https://api.hajimi.men> · <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up via the mirror</a>
+
+> This service does not publish a model list; sign in to see available models and their pricing.
+
+**Signup requirements**
+
+- Sign up through this page's invite link (?aff=Jyx9) so the referral reward settles for both sides
+- Email + password only: github / WeChat / passkey and the other third-party logins are all false in the public panel config
+- Registration needs an email verification code (email_verification = true) and passes Cloudflare Turnstile (turnstile_check = true)
+- You must pick a group when creating a key: a Claude-group key for Claude Code, a GPT-group key for Codex — the wrong group gives a 403 or "model not found"
+- The docs' supported-regions list has 175 entries and does not include mainland China (Taiwan is listed), so check your exit region before signing up
+
+**Client setup**
+
+<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://api.hajimi.men
+export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
+export ANTHROPIC_MODEL=<sign in to see available model names>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://api.hajimi.men"
+$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
+$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
+
+```toml
+model = "<sign in to see available model names>"
+model_provider = "hajimi"
+
+[model_providers.hajimi]
+name = "哈吉米 API"
+base_url = "https://api.hajimi.men/v1"
+env_key = "HAJIMI_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="YOUR_API_KEY", base_url="https://api.hajimi.men/v1")
+resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Generic clients need two fields: **Base URL** = `https://api.hajimi.men/v1`, **API Key** = the key you created in the dashboard.
+
+</details>
+
+<details><summary><b>Connectivity self-test</b></summary>
+
+```bash
+curl -s https://api.hajimi.men/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
+```
+
+</details>
+
+**How to keep earning credits**
+
+- $1 on signup: credited when the account is created
+- Another $1 for joining QQ group 01531092 — message the bot to claim it
+- Daily check-in: one random small credit per day in the personal centre (panel checkin_enabled = true)
+- Referral rewards: after an invitee completes signup through your link, both sides receive credit per the site's rules
+- Top-up rate is ¥1 = $1; campaign and group perks arrive as redemption codes entered on the wallet page, and gift credit does not count toward the refundable amount
+
+**⚠️ Read before use**
+
+- The exact signup / referral / check-in figures are not exposed by the public API (/api/status has neither quota_for_new_user nor quota_for_invitee), so this page records the site's published wording — verify in the dashboard
+- The docs' supported-regions list omits mainland China (Taiwan is listed), so signup and calls may be region-gated — find out before you pay
+- This is a paid relay rather than a community service: the wallet takes Alipay / WeChat, and the docs spell out refunds (unused balance refundable with a 5% fee within 30 days; gift credit excluded)
+- Groups set the price: the same model costs different amounts per group — cheap tiers for volume, high tiers for long or stability-critical runs
+- The Claude-Max group explicitly forbids distillation and jailbreak use; violations get the account banned with no refund, and preview models can disappear at any time
+- Client-side helper calls (titles, context compaction, code review, subagents) are billed too, so cheaper models showing up in the log is normal
+- Cache hit rate depends on how you call (continuous sessions, stable system prompt); the docs say group cache percentages are only a rule of thumb
+
+**Official channels**
+
+- QQ group: 01531092 (join and message the bot for another $1)
+- Docs: https://docs.hajimi.men
+- Console: https://hajimi.men
 
 </details>
 
@@ -1325,7 +1461,7 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 380 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 408 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
