@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-04
 
+- ➕ 大汉 API 上线模型：hy4-flash:free、minimax-m4 <sub>20:50 UTC</sub>
 - ➕ 熊猫API 上线模型：熊猫-X-11-高智-gemini-4-hydrogen、熊猫-X-11-高智-gemini-4-hydrogen-联网搜素 <sub>07:55 UTC</sub>
 - ➖ 大汉 API 下线模型：nemotron-3.5-lightning:free、nemotron-3.5-super-vl:free <sub>07:55 UTC</sub>
 - 📢 新疆幻城网安 发了公告：MiniMax M4模型发布，免费用户限时可用，由于该模型参数极大，minimax官方算力不足，导致全系模型速度较慢，费用较高，限时给免费用户使用，后期我们将只允许svip使用 <sub>07:55 UTC</sub>
