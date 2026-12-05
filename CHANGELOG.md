@@ -8,6 +8,9 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-05
 
+- ➕ 熊猫API 上线模型：熊猫-K-19-kiro-claude-sonnet-5-5、熊猫-vertex正-21-gemini-3.1-pro-preview-临时特价 <sub>20:29 UTC</sub>
+- ➖ 熊猫API 下线模型：熊猫-特供-官key直连-200额度-claude-opus-4.8、熊猫-特供-官key直连-280额度-claude-opus-4.6、熊猫-特供-官key直连-280额度-claude-opus-4.6-thinking、熊猫-特供-官key直连-280额度-claude-opus-4.7 等 7 个 <sub>20:29 UTC</sub>
+- 🏷️ 大汉 API gpt-6.2-sol 价格 $2.5 入 / $20 出（每 1M） → $2 入 / $10 出（每 1M） <sub>20:29 UTC</sub>
 - ➖ 大汉 API 下线模型：minimax-m4 <sub>07:45 UTC</sub>
 
 ## 2026-12-04
