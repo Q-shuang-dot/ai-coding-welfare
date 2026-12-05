@@ -44,7 +44,7 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Redapi** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $5 |
+| **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **哈吉米 API** | 🟢 Online | **$2** | Daily check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 301531092 |
@@ -60,7 +60,7 @@
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1532** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
@@ -234,7 +234,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 594 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 599 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
@@ -345,15 +345,15 @@ curl -s https://agentrouter.org/v1/chat/completions \
 <a id="site-redapi"></a>
 <details><summary><b>🟢 Redapi</b></summary>
 
-> Sub2API AI gateway · $5 signup credit, native OpenAI and Anthropic routes, works with Claude Code and Codex
+> Sub2API AI gateway · $50 signup credit, native OpenAI and Anthropic routes, works with Claude Code and Codex
 
-> 📝 Join QQ group 894796942 and bind your account for $5
+> 📝 Join QQ group 894796942 and bind your account for $50
 
 <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Redapi-brightgreen?style=for-the-badge" alt="Sign up for Redapi"></a>
 
 **Why sign up**
 
-- $5 signup credit when you register through this page’s invite link (the site’s own promotion; confirm the balance in the console after signup)
+- $50 signup credit when you register through this page’s invite link (the site’s own promotion; confirm the balance in the console after signup)
 - Both native routes are live: anonymous GET /v1/models, POST /v1/chat/completions and POST /v1/messages return 401 rather than 404 (measured 2026-11-24), so Claude Code can use the Base URL and Codex CLI can use /v1
 - Sub2API panel: the public settings endpoint /api/v1/settings/public is readable without login, and the site reports email signup with verification on, Turnstile off and invitation codes off (this page’s aff parameter is applied automatically)
 - Email whitelist: QQ, 163, 126, Gmail, Outlook, iCloud, Proton and *.edu.cn addresses work; other domains are rejected at the signup page
@@ -362,8 +362,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **How much you get**
 
-- Signup bonus: **$5**
-- First day total: **$5**
+- Signup bonus: **$50**
+- First day total: **$50**
 
 **Live data** (scraped from public APIs)
 
@@ -373,7 +373,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Signup requirements**
 
-- Sign up through this page’s invite link (?aff=BJVQ43D9DSFT) so the $5 signup credit is settled
+- Sign up through this page’s invite link (?aff=BJVQ43D9DSFT) so the $50 signup credit is settled
 - Email + password is the only route: GitHub / Google / LinuxDO / Telegram / WeChat / OIDC are all switched off in the panel
 - Registration needs an email verification code (email_verification = true) and only accepts whitelisted domains (QQ, 163, Gmail, Outlook, iCloud, Proton, *.edu.cn and similar)
 - Cloudflare Turnstile is off (turnstile_enabled = false), but the form has a promo-code field (promo_code_enabled = true) that can add extra credit
@@ -448,9 +448,9 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **⚠️ Read before use**
 
-- The $5 signup credit is the site’s promotion; the public API does not expose the amount, so confirm the balance in the console after registering
+- The $50 signup credit is the site’s promotion; the public API does not expose the amount, so confirm the balance in the console after registering
 - Model names and prices are not public: model_plaza_enabled = false and /api/v1/model-plaza returns 404, so the eight families on the homepage are not a complete availability list
-- This is a paid relay (payment and subscriptions are both on); $5 is a taster, not a long-term free supply
+- This is a paid relay (payment and subscriptions are both on); $50 is a taster, not a long-term free supply
 - Upstreams are not disclosed — the homepage only mentions smart routing and channel monitoring — so do not assume Claude or GPT traffic is officially connected, and avoid putting heavy work on it
 - The site is new with no availability history; this page can only probe the 401 liveness signal on /v1/models, and both the signup page and API sit behind Cloudflare
 - The signup email whitelist rejects niche or self-hosted domains; retry with a common mailbox
@@ -480,7 +480,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 371 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 376 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
 - API latency: 972 ms
@@ -1474,7 +1474,7 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 446 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 451 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
