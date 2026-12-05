@@ -6,6 +6,10 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-05
+
+- ➖ 大汉 API 下线模型：minimax-m4 <sub>07:45 UTC</sub>
+
 ## 2026-12-04
 
 - ➕ 大汉 API 上线模型：hy4-flash:free、minimax-m4 <sub>20:50 UTC</sub>
