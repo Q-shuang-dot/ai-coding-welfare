@@ -6,6 +6,11 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-07
+
+- ➕ 大汉 API 上线模型：claude-haiku-5-5、minimax-m3.1-flash:free <sub>08:09 UTC</sub>
+- 📢 api456.me 发了公告：**售后入口升级**：本站已启用独立官方售后邮箱 **kemeng_support@163.com**。如遇充值未到账、账号或接口调用问题，请发邮件并附上你的注册邮箱与订单号/截图，我们会及时处理。 <sub>08:09 UTC</sub>
+
 ## 2026-12-05
 
 - ➕ 熊猫API 上线模型：熊猫-K-19-kiro-claude-sonnet-5-5、熊猫-vertex正-21-gemini-3.1-pro-preview-临时特价 <sub>20:29 UTC</sub>
