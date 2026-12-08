@@ -8,6 +8,9 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-08
 
+- ➖ 大汉 API 下线模型：hy4-flash:free、minimax-m3.1-flash:free <sub>18:24 UTC</sub>
+- 🟢 SeekAi 恢复在线 <sub>18:24 UTC</sub>
+- 📢 新疆幻城网安 发了公告：【计量单位调整通知】接通知，由于合规考虑即日起，本站套餐额度计量单位由“人民币额度”统一调整为“Credits”。您已购买套餐中的原额度将按原数量平移为Credits，不影响正常使用；后续套餐均以Credits标示，具体折算及消耗规则以站内计费说明模型广场模型价格为准。Credi <sub>18:24 UTC</sub>
 - ➕ 熊猫API 上线模型：熊猫-按量-gpt-6.1-terra、熊猫-按量-gpt-6.2-astra、熊猫-按量-gpt-6.2-sol <sub>01:59 UTC</sub>
 - ➖ 熊猫API 下线模型：gpt-5.5、熊猫-vertex正-21-gemini-3.1-pro-preview-临时特价、熊猫-按量-gpt-5.5 <sub>01:59 UTC</sub>
 - ➕ 大汉 API 上线模型：deepseek-v4-flash-0731:free、fl-gpt-6-astra、fl-gpt-6.1-sol <sub>01:59 UTC</sub>
