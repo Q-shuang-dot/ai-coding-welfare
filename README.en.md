@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Online-12%2F13-orange" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--07%2008.09%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--12--08%2001.59%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -52,11 +52,11 @@
 | **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | — |
 | **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | — |
 | **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **SeekAi** | 🟢 Online | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | — |
+| **SeekAi** | 🔴 Unreachable | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | — |
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-07 08:09 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-08 01:59 UTC`.
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
 >
@@ -115,7 +115,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1631 ms
+- API latency: 1487 ms
 
 **Mirrors / alternate entry points**
 
@@ -234,12 +234,12 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 653 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 671 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 341 ms
+- API latency: 239 ms
 
 **Mirrors / alternate entry points**
 
@@ -367,7 +367,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 795 ms
+- API latency: 754 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -480,10 +480,10 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 431 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 449 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
-- API latency: 1006 ms
+- API latency: 1072 ms
 
 **Available models**
 
@@ -554,13 +554,12 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1422 ms
+- API latency: 1363 ms
 
 **Available models**
 
 | Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
 | :-- | :--: | :--: | :--: | :--: |
-| `gpt-5.5` | 0.0006125 | 0.001 credit | 0.01 credit | openai |
 | `gpt-5.6-sol` | 0.0005439 | 0.001 credit | 0.007 credit | openai |
 | `gpt-5.6-terra` | 0.0002156 | 0 credit | 0.003 credit | openai |
 | `gpt-6-astra` | 0.002001 | 0.004 credit | 0.02 credit | openai |
@@ -608,7 +607,6 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 | `熊猫-gemini-3.8-flash-反重力-稳定名` | per call | **9 credit / call** | — | openai |
 | `熊猫-K-17-kiro-claude-sonnet-5` | per call | **17 credit / call** | — | openai |
 | `熊猫-K-19-kiro-claude-sonnet-5-5` | per call | **19 credit / call** | — | openai |
-| `熊猫-vertex正-21-gemini-3.1-pro-preview-临时特价` | per call | **21 credit / call** | — | openai |
 | `熊猫-W-39-限时官key-claude-sonnet-5` | per call | **39 credit / call** | — | openai |
 | `熊猫-X-10-AS正向-gemini-3.6-flash` | per call | **10 credit / call** | — | openai |
 | `熊猫-X-11-高智-gemini-4-hydrogen` | per call | **11 credit / call** | — | openai |
@@ -640,11 +638,13 @@ Console: <https://t.me/xingchi66bot?start=inv_8672125617>
 | `熊猫-官逆-7-gemini-3.7-flash-thinking` | per call | **7 credit / call** | — | openai |
 | `熊猫-官逆-7-gemini-3.8-flash` | per call | **7 credit / call** | — | openai |
 | `熊猫-按量-gpt-5.4` | 0.00036875 | 0.001 credit | 0.006 credit | openai |
-| `熊猫-按量-gpt-5.5` | 0.0006125 | 0.001 credit | 0.01 credit | openai |
 | `熊猫-按量-gpt-5.6-terra` | 0.000245 | 0 credit | 0.003 credit | openai |
 | `熊猫-按量-gpt-6-astra` | 0.002001 | 0.004 credit | 0.02 credit | openai |
 | `熊猫-按量-gpt-6-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
 | `熊猫-按量-gpt-6.1-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
+| `熊猫-按量-gpt-6.1-terra` | 0.0001225 | 0 credit | 0 credit | openai |
+| `熊猫-按量-gpt-6.2-astra` | 0.00098 | 0.002 credit | 0 credit | openai |
+| `熊猫-按量-gpt-6.2-sol` | 0.000245 | 0 credit | 0 credit | openai |
 | `熊猫-按量-vertex官-gemini-2.5-pro` | 0.0010125 | 0.002 credit | 0.016 credit | openai |
 | `熊猫-按量-vertex官-gemini-3.1-pro-preview` | 0.00162 | 0.003 credit | 0.013 credit | openai |
 | `熊猫-按量-vertex官-gemini-4-argon` | 0.00162 | 0.003 credit | 0.016 credit | openai |
@@ -835,7 +835,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 2883 ms
+- API latency: 3083 ms
 
 **Mirrors / alternate entry points**
 
@@ -962,7 +962,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 2175 ms
+- API latency: 2172 ms
 
 **Mirrors / alternate entry points**
 
@@ -973,10 +973,13 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 | Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
 | :-- | :--: | :--: | :--: | :--: |
 | `claude-haiku-5-5` | per call | **$0.1 / call** | — | openai |
+| `deepseek-v4-flash-0731:free` | per call | **$0.001 / call** | — | openai |
 | `deepseek-v4-flash:free` | per call | **$0.001 / call** | — | openai |
 | `deepseek-v4.1-flash-1017` | 0.5 | $1 | $4 | openai |
 | `deepseek-v4.1-flash-1017:free` | per call | **$0.005 / call** | — | openai |
 | `deepseek-v4.1-flash:free` | per call | **$0.005 / call** | — | openai |
+| `fl-gpt-6-astra` | per call | **$0.01 / call** | — | openai |
+| `fl-gpt-6.1-sol` | per call | **$0.005 / call** | — | openai |
 | `glm-5.3-flash:free` | per call | **$0.005 / call** | — | openai |
 | `gpt-6-astra` | 2.5 | $5 | $25 | openai |
 | `gpt-6-luna` | 0.05 | $0.1 | $0.5 | openai |
@@ -1104,7 +1107,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 2112 ms
+- API latency: 2250 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1218,7 +1221,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 2029 ms
+- API latency: 2340 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1305,7 +1308,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 3185 ms
+- API latency: 2840 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1352,7 +1355,7 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 ---
 
 <a id="site-seekai"></a>
-<details><summary><b>🟢 SeekAi</b></summary>
+<details><summary><b>🔴 SeekAi</b></summary>
 
 > New API relay · credit on signup, check-in and invites for ongoing credit, supports Claude Code / Codex / Cursor
 
@@ -1372,7 +1375,7 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: GitHub / Telegram / Email + password
-- API latency: 2594 ms
+- API latency: 40 ms
 
 **Mirrors / alternate entry points**
 
@@ -1470,12 +1473,12 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 506 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 524 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 2719 ms
+- API latency: 2525 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1598,7 +1601,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 6230 ms
+- API latency: 6055 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1708,7 +1711,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 118 samples covering about 75.5 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 117 samples covering about 76.2 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 

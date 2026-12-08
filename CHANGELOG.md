@@ -6,6 +6,14 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-08
+
+- ➕ 熊猫API 上线模型：熊猫-按量-gpt-6.1-terra、熊猫-按量-gpt-6.2-astra、熊猫-按量-gpt-6.2-sol <sub>01:59 UTC</sub>
+- ➖ 熊猫API 下线模型：gpt-5.5、熊猫-vertex正-21-gemini-3.1-pro-preview-临时特价、熊猫-按量-gpt-5.5 <sub>01:59 UTC</sub>
+- ➕ 大汉 API 上线模型：deepseek-v4-flash-0731:free、fl-gpt-6-astra、fl-gpt-6.1-sol <sub>01:59 UTC</sub>
+- 🔴 SeekAi 探测不到了：注册页与公开接口都没响应 <sub>01:59 UTC</sub>
+- 📢 新疆幻城网安 发了公告：qwen4-35b-a3b模型已经上架免费用户可用，速度极快，欢迎体验 <sub>01:59 UTC</sub>
+
 ## 2026-12-07
 
 - ➕ 大汉 API 上线模型：claude-haiku-5-5、minimax-m3.1-flash:free <sub>08:09 UTC</sub>
