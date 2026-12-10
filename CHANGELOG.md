@@ -6,6 +6,12 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-10
+
+- ➕ 熊猫API 上线模型：熊猫-6-gemini-banana-2-lite-生图 <sub>03:00 UTC</sub>
+- 🏷️ 大汉 API fl-gpt-6-astra 价格 $0.01 / 次 → $0.0001 / 次 <sub>03:00 UTC</sub>
+- 🏷️ 大汉 API fl-gpt-6.1-sol 价格 $0.005 / 次 → $0.00001 / 次 <sub>03:00 UTC</sub>
+
 ## 2026-12-08
 
 - ➖ 大汉 API 下线模型：hy4-flash:free、minimax-m3.1-flash:free <sub>18:24 UTC</sub>
