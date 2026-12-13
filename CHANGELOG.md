@@ -6,6 +6,12 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-13
+
+- ➕ 熊猫API 上线模型：gpt-6.3-astra <sub>04:25 UTC</sub>
+- ➕ 大汉 API 上线模型：gpt-6.3-astra <sub>04:25 UTC</sub>
+- ➖ 大汉 API 下线模型：wd-gpt-6.1-sol、wd-gpt-6.2-astra、wd-gpt-6.2-sol <sub>04:25 UTC</sub>
+
 ## 2026-12-12
 
 - 📢 DoCode 发了公告：🚀 **GPT-6.3 Astra 现已正式上线，同步开放至全部 GPT 分组！** 相较于上一代，提速 **25%**，欢迎大家体验。 > ⚠️ ***特别说明*** > > *由于 OpenAI 官方暂未开放 GPT-6.3 Astra 的 Ultrafast模式，因此即使 <sub>09:33 UTC</sub>
@@ -368,10 +374,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 ## 2026-09-27
 
 - 📢 新疆幻城网安 发了公告：应广大用户的呼声，今天本站正式全方面支持codex的/v1/responses接口，接下来codex内接入本站只需要直接填写https://api.hcnsec.cn/v1 不再需要二次使用工具进行转 <sub>16:58 UTC</sub>
-
-## 2026-09-24
-
-- 🟢 AgentRouter 恢复在线 <sub>06:34 UTC</sub>
-- 🟢 肖恩AI 恢复在线 <sub>06:34 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
