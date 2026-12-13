@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-13%20%E4%B8%AA-blue" alt="收录福利站">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F13-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-12%2F13-orange" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241300-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--13%2004.25%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--13%2021.35%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -52,11 +52,11 @@
 | **肖恩AI** | 🟢 在线 | **≈14000 积分** | ≈2000 积分/天 | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a> | `MVU8GX` | 仅 QQ 邮箱；邀请码填 MVU8GX 多 5000 |
 | **api456.me** | 🟢 在线 | **$50** | $10/天 | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a> | `zmza` | 只能 GitHub 登录；额度进后台核对 |
 | **Matrix** | 🟢 在线 | **2600 积分** | — | OpenAI 兼容 | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">点此注册 →</a> | — | 无 Anthropic 协议，Claude Code 不能直连 |
-| **SeekAi** | 🟢 在线 | 站内公示 | 支持签到 | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">点此注册 →</a> | `dDJy` | 站点 526 异常中，先用备用注册 |
+| **SeekAi** | 🔴 异常 | 站内公示 | 支持签到 | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">点此注册 →</a> | `dDJy` | 站点 526 异常中，先用备用注册 |
 | **Long的AI** | 🟢 在线 | 免费 | 无签到 | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a> | `ijFL` | GitHub 账号需满 120 天 |
 | **新疆幻城网安** | 🟢 在线 | **30000 站内刀** | 支持签到 | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">点此注册 →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-13 04:25 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-13 21:35 UTC`。
 >
 > 「邀请码」列写了码的站（DoCode `1Qof`、肖恩AI `MVU8GX`、api456.me `zmza`、SeekAi `dDJy`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），注册表单里有一栏要**自己填**，漏填就只拿得到注册基础额度、事后补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
@@ -117,7 +117,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：926 ms
+- 接口延迟：645 ms
 
 **镜像 / 备用入口**
 
@@ -246,12 +246,12 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 794 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
+- ⚠ 接口已连续 811 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20261016-861e4557`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：312 ms
+- 接口延迟：316 ms
 
 **镜像 / 备用入口**
 
@@ -387,7 +387,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1299 ms
+- 接口延迟：1160 ms
 
 > 模型清单要登录后才拿得到：公开的 /api/v1/model-plaza 返回 404（面板 model_plaza_enabled = false），/v1/models 匿名请求只回 401。首页自报接入 OpenAI、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 八个家族，具体模型名、倍率与分组价以登录后的控制台为准。
 
@@ -504,11 +504,11 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 571 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
+- ⚠ 接口已连续 588 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
 - 站点名称：**星驰管家**
 - 每日签到：✅
 - 登录方式：Telegram
-- 接口延迟：1432 ms
+- 接口延迟：1237 ms
 
 **当前可用模型**
 
@@ -582,7 +582,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2038 ms
+- 接口延迟：1733 ms
 
 **当前可用模型**
 
@@ -627,7 +627,6 @@ curl -s https://redapi.vip/v1/chat/completions \
 | `熊猫-A-29-gemini-4-argon-ais` | 按次 | **29 额度 / 次** | — | openai |
 | `熊猫-A-3-gemini-3-flash-preview` | 按次 | **3 额度 / 次** | — | openai |
 | `熊猫-A-3-gemini-3.1-flash-lite` | 按次 | **3 额度 / 次** | — | openai |
-| `熊猫-A-39-gemini-4-argon-high-反重力ultra` | 按次 | **39 额度 / 次** | — | openai |
 | `熊猫-A-5-gemini-3.6-flash-高质量-特价` | 按次 | **5 额度 / 次** | — | openai |
 | `熊猫-A-8-kimi-k2.6` | 按次 | **8 额度 / 次** | — | openai |
 | `熊猫-A-9-gemini-3.8-flash-search` | 按次 | **9 额度 / 次** | — | openai |
@@ -635,6 +634,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 | `熊猫-ais-1-gemini-3.8-flash-tts-音频` | 按次 | **1 额度 / 次** | — | openai |
 | `熊猫-ais-10-gemini-4-hydrogen` | 按次 | **5 额度 / 次** | — | openai |
 | `熊猫-ais-20-gemini-4-neon` | 按次 | **20 额度 / 次** | — | openai |
+| `熊猫-ais-29-gemini-4-neon` | 按次 | **29 额度 / 次** | — | openai |
 | `熊猫-ais-9-gemini-3.8-flash` | 按次 | **4 额度 / 次** | — | openai |
 | `熊猫-ais-9-gemini-3.8-flash-联网` | 按次 | **9 额度 / 次** | — | openai |
 | `熊猫-aiStudio官-X-20-gemini-3.1-pro-preview` | 按次 | **20 额度 / 次** | — | openai |
@@ -644,12 +644,10 @@ curl -s https://redapi.vip/v1/chat/completions \
 | `熊猫-gemini-3.8-flash-反重力-稳定名` | 按次 | **9 额度 / 次** | — | openai |
 | `熊猫-K-17-kiro-claude-sonnet-5` | 按次 | **17 额度 / 次** | — | openai |
 | `熊猫-K-19-kiro-claude-sonnet-5-5` | 按次 | **19 额度 / 次** | — | openai |
-| `熊猫-W-39-限时官key-claude-sonnet-5` | 按次 | **39 额度 / 次** | — | openai |
 | `熊猫-X-10-AS正向-gemini-3.6-flash` | 按次 | **10 额度 / 次** | — | openai |
 | `熊猫-X-11-高智-gemini-4-hydrogen` | 按次 | **11 额度 / 次** | — | openai |
 | `熊猫-X-11-高智-gemini-4-hydrogen-联网搜素` | 按次 | **11 额度 / 次** | — | openai |
 | `熊猫-x-17-ais逆pg-gemini-4-hydrogen` | 按次 | **17 额度 / 次** | — | openai |
-| `熊猫-X-19-企业vertex逆-gemini-4-neon` | 按次 | **19 额度 / 次** | — | openai |
 | `熊猫-X-23-企业vertex逆-gemini-4-neon-稳一点` | 按次 | **23 额度 / 次** | — | openai |
 | `熊猫-X-24-kiro-claude-opus-4.5` | 按次 | **24 额度 / 次** | — | openai |
 | `熊猫-X-24-kiro-claude-opus-4.6` | 按次 | **24 额度 / 次** | — | openai |
@@ -874,7 +872,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：3308 ms
+- 接口延迟：3276 ms
 
 **镜像 / 备用入口**
 
@@ -1001,11 +999,11 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**大汉 API**
-- 面板版本：`catalog-key-scope-20261212`
+- 面板版本：`catalog-pricing-20261213`
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2662 ms
+- 接口延迟：2870 ms
 
 **镜像 / 备用入口**
 
@@ -1015,14 +1013,14 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 
 | 模型 | 倍率 | 输入 / 1M tokens | 输出 / 1M tokens | 协议 |
 | :-- | :--: | :--: | :--: | :--: |
+| `Apex Atlas` | 按次 | **$100 / 次** | — | openai |
 | `claude-haiku-5-5` | 按次 | **$0.1 / 次** | — | openai |
 | `deepseek-v4-flash-0731:free` | 按次 | **$0.001 / 次** | — | openai |
 | `deepseek-v4-flash:free` | 按次 | **$0.001 / 次** | — | openai |
 | `deepseek-v4.1-flash-1017` | 0.5 | $1 | $4 | openai |
 | `deepseek-v4.1-flash-1017:free` | 按次 | **$0.005 / 次** | — | openai |
 | `deepseek-v4.1-flash:free` | 按次 | **$0.005 / 次** | — | openai |
-| `fl-gpt-6-astra` | 按次 | **$0.0001 / 次** | — | openai |
-| `fl-gpt-6.1-sol` | 按次 | **$0.00001 / 次** | — | openai |
+| `fl-gpt-6.3-astra` | 按次 | **$0.001 / 次** | — | openai |
 | `glm-5.3-flash:free` | 按次 | **$0.005 / 次** | — | openai |
 | `gpt-6-astra` | 2.5 | $5 | $25 | openai |
 | `gpt-6-luna` | 0.05 | $0.1 | $0.5 | openai |
@@ -1159,7 +1157,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2447 ms
+- 接口延迟：2779 ms
 
 > 2026-09-20 公开定价页返回 191 个模型，含 stepfun、deepseek-v4.1-flash、gpt-5.5、gemini-2.5-flash、claude-sonnet-4-6、kimi-k2.5 等。注意返回里同时混有大量免费与付费条目，模型可用性与倍率以控制台为准。
 
@@ -1276,7 +1274,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：2546 ms
+- 接口延迟：2690 ms
 
 > 模型清单与价格需登录后在控制台查看（/api/pricing 匿名请求需登录），本页不列模型表。
 
@@ -1372,7 +1370,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：3154 ms
+- 接口延迟：3659 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1419,7 +1417,7 @@ curl -s https://api456.me/v1/chat/completions \
 ---
 
 <a id="site-seekai"></a>
-<details><summary><b>🟢 SeekAi</b></summary>
+<details><summary><b>🔴 SeekAi</b></summary>
 
 > New API 中转站 · 注册送额度，签到与邀请持续续命，支持 Claude Code / Codex / Cursor
 
@@ -1441,7 +1439,7 @@ curl -s https://api456.me/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：GitHub / Telegram / 账号密码
-- 接口延迟：2897 ms
+- 接口延迟：19584 ms
 
 **镜像 / 备用入口**
 
@@ -1541,13 +1539,13 @@ curl -s https://seekai.cc/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 646 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
+- ⚠ 接口已连续 663 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
 - 站点名称：**Long的AI**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
 - 开放注册：✅（站点关掉了邮箱密码注册，得用 GitHub 登录建号（防批量注册的常规做法）。）
 - 登录方式：GitHub
-- 接口延迟：2906 ms
+- 接口延迟：3197 ms
 
 > 站点的模型价格接口不公开（/api/pricing 匿名请求返回 401，要登录管理页才看得到），白嫖分组的模型来源公示在 https://aaawinn.xyz/public-pool；站方公告提到白嫖分组的 GPT 系模型只支持 Anthropic 协议对接，OpenAI 协议有兼容问题。
 
@@ -1681,7 +1679,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：Passkey / 账号密码
-- 接口延迟：8754 ms
+- 接口延迟：5008 ms
 
 > 模型价格页需要登录（/api/pricing 匿名请求返回 401），不过站内公告里的名字可以直接抄：Qwen3.8-Flash-Next（0 元一次）、DeepSeek-V4.1-Flash 系（付费分组约 2 元一次，vision-exp 版本免费用户可用）、longcat-2.0（一次 1 元）、glm-5.3-flash、qwen3.8-27b、step 系、spark-x2.5、Qwen3.6-35B-A3B，站方还开源了 SparkMuse-4B 与 Qing-Sec-20B，均可在 ModelScope 搜到（hcnote/SparkMuse-4B）。
 
@@ -1799,18 +1797,18 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 116 个样本、覆盖约 81.3 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 116 个样本、覆盖约 82 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 
 最近几条：
 
+- `2026-12-13` ➕ 熊猫API 上线模型：熊猫-ais-29-gemini-4-neon
+- `2026-12-13` ➖ 熊猫API 下线模型：熊猫-A-39-gemini-4-argon-high-反重力ultra、熊猫-W-39-限时官key-claude-sonnet-5、熊猫-X-19-企业vertex逆-gemini-4-neon
+- `2026-12-13` ➕ 大汉 API 上线模型：Apex Atlas、fl-gpt-6.3-astra
+- `2026-12-13` ➖ 大汉 API 下线模型：fl-gpt-6-astra、fl-gpt-6.1-sol
+- `2026-12-13` 🔴 SeekAi 探测不到了：注册页与公开接口都没响应
 - `2026-12-13` ➕ 熊猫API 上线模型：gpt-6.3-astra
-- `2026-12-13` ➕ 大汉 API 上线模型：gpt-6.3-astra
-- `2026-12-13` ➖ 大汉 API 下线模型：wd-gpt-6.1-sol、wd-gpt-6.2-astra、wd-gpt-6.2-sol
-- `2026-12-12` 📢 DoCode 发了公告：🚀 **GPT-6.3 Astra 现已正式上线，同步开放至全部 GPT 分组！** 相较于上一代，提速 **25%**，欢迎大家体验。 > ⚠️ ***特别说明*** > > *由于 OpenAI 官方暂未开放 GPT-6.3 Astra 的 Ultrafast模式，因此即使
-- `2026-12-12` ➕ 熊猫API 上线模型：熊猫-ais-1-gemini-3.8-flash-tts-音频、熊猫-ais-20-gemini-4-neon、熊猫-ais-9-gemini-3.8-flash、熊猫-ais-9-gemini-3.8-flash-联网
-- `2026-12-12` 🏷️ 熊猫API 熊猫-9-gemini-3.8-flash-反重力联调 价格 $9 / 次 → $3 / 次
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 

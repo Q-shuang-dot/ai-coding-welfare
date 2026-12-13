@@ -8,6 +8,11 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-13
 
+- ➕ 熊猫API 上线模型：熊猫-ais-29-gemini-4-neon <sub>21:35 UTC</sub>
+- ➖ 熊猫API 下线模型：熊猫-A-39-gemini-4-argon-high-反重力ultra、熊猫-W-39-限时官key-claude-sonnet-5、熊猫-X-19-企业vertex逆-gemini-4-neon <sub>21:35 UTC</sub>
+- ➕ 大汉 API 上线模型：Apex Atlas、fl-gpt-6.3-astra <sub>21:35 UTC</sub>
+- ➖ 大汉 API 下线模型：fl-gpt-6-astra、fl-gpt-6.1-sol <sub>21:35 UTC</sub>
+- 🔴 SeekAi 探测不到了：注册页与公开接口都没响应 <sub>21:35 UTC</sub>
 - ➕ 熊猫API 上线模型：gpt-6.3-astra <sub>04:25 UTC</sub>
 - ➕ 大汉 API 上线模型：gpt-6.3-astra <sub>04:25 UTC</sub>
 - ➖ 大汉 API 下线模型：wd-gpt-6.1-sol、wd-gpt-6.2-astra、wd-gpt-6.2-sol <sub>04:25 UTC</sub>
