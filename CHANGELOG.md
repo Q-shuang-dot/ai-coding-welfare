@@ -6,6 +6,18 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-14
+
+- 🏷️ 熊猫API gpt-6.3-astra 价格 $0.017 入 / $0.009 出（每 1M） → $0.002 入 / $0.009 出（每 1M） <sub>14:04 UTC</sub>
+- 🏷️ 熊猫API 熊猫-9-gemini-3.8-flash-反重力联调 价格 $3 / 次 → $9 / 次 <sub>14:04 UTC</sub>
+- 🏷️ 熊猫API 熊猫-9-gemini-4-hydrogen-反重力联调 价格 $3 / 次 → $9 / 次 <sub>14:04 UTC</sub>
+- 🏷️ 熊猫API 熊猫-ais-10-gemini-4-hydrogen 价格 $5 / 次 → $10 / 次 <sub>14:04 UTC</sub>
+- 🏷️ 熊猫API 熊猫-ais-9-gemini-3.8-flash 价格 $4 / 次 → $9 / 次 <sub>14:04 UTC</sub>
+- 🏷️ 熊猫API 熊猫-按量-gpt-6.2-astra 价格 $0.002 入 / $0 出（每 1M） → $0.002 入 / $0.01 出（每 1M） <sub>14:04 UTC</sub>
+- ➕ 大汉 API 上线模型：gpt-6.3-astra:free <sub>14:04 UTC</sub>
+- ➖ 大汉 API 下线模型：fl-gpt-6.3-astra <sub>14:04 UTC</sub>
+- 📢 Long的AI 发了公告：目前vip和Svip付费用户有免费的生图image2.6耍起 <sub>14:04 UTC</sub>
+
 ## 2026-12-13
 
 - ➕ 熊猫API 上线模型：熊猫-ais-29-gemini-4-neon <sub>21:35 UTC</sub>
@@ -375,9 +387,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 ## 2026-09-30
 
 - 📢 新疆幻城网安 发了公告：近期大量一人多号集群调用已占满本站带宽，严重影响其他用户使用。我们已批量封禁违规账号。 即日起，同一主体控制多个账号以规避限额的行为，一经发现将直接封禁全部关联账号。团队或企业有真实多账号需求的，请走工单申请企业配额；误封可申诉复核。感谢配合。 <sub>12:34 UTC</sub>
-
-## 2026-09-27
-
-- 📢 新疆幻城网安 发了公告：应广大用户的呼声，今天本站正式全方面支持codex的/v1/responses接口，接下来codex内接入本站只需要直接填写https://api.hcnsec.cn/v1 不再需要二次使用工具进行转 <sub>16:58 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
