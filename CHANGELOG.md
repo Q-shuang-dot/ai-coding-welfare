@@ -8,6 +8,8 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-16
 
+- 📢 DoCode 发了公告：deepseek-v4.1-flash-1214 在国模之光分组 已上架 <sub>21:03 UTC</sub>
+- ➕ 熊猫API 上线模型：熊猫-A-39-gemini-4-argon-high-反重力ultra <sub>21:03 UTC</sub>
 - ➕ 熊猫API 上线模型：熊猫-8-deepseek-v4.1-flash-1214、熊猫-awsq-12-claude-sonnet-5-5、熊猫-awsq-13-claude-opus-5-5、熊猫-按量-gpt-6.3-astra <sub>08:33 UTC</sub>
 - ➖ 熊猫API 下线模型：熊猫-ais-20-gemini-4-neon、熊猫-顶级-21-vertex逆-gemini-3.1-pro-preview <sub>08:33 UTC</sub>
 
