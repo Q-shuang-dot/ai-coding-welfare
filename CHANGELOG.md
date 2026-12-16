@@ -6,6 +6,11 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-16
+
+- ➕ 熊猫API 上线模型：熊猫-8-deepseek-v4.1-flash-1214、熊猫-awsq-12-claude-sonnet-5-5、熊猫-awsq-13-claude-opus-5-5、熊猫-按量-gpt-6.3-astra <sub>08:33 UTC</sub>
+- ➖ 熊猫API 下线模型：熊猫-ais-20-gemini-4-neon、熊猫-顶级-21-vertex逆-gemini-3.1-pro-preview <sub>08:33 UTC</sub>
+
 ## 2026-12-15
 
 - 📢 哈吉米 API 发了公告：🎁 新人福利：注册后加官方 QQ 群，私聊机器人领 $1 体验额度。 点击链接加入群聊：https://qm.qq.com/q/teMl8TtLWK <sub>13:56 UTC</sub>
@@ -385,9 +390,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 - 📢 新疆幻城网安 发了公告：MiniMax-M3.1-Flash模型已上架，免费用户限时支持调用，后期将只允许付费用户调用 <sub>22:14 UTC</sub>
 - 📢 新疆幻城网安 发了公告：longcat-2.5支持多模态，能力比肩glm-5.2，内测期间0元调用欢迎体验 <sub>12:34 UTC</sub>
-
-## 2026-10-01
-
-- ➕ 年华 API 上线模型：claude-sonnet-5-5、gpt-6.1-sol <sub>22:41 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
