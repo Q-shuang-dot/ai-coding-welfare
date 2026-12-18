@@ -8,6 +8,8 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-18
 
+- ➕ 熊猫API 上线模型：ais-8-gemini-helium、ais-8-gemini-helium-联网 <sub>21:58 UTC</sub>
+- ➕ 大汉 API 上线模型：qwen4-35b-a3b:free <sub>21:58 UTC</sub>
 - ➖ 大汉 API 下线模型：claude-haiku-5-5 <sub>12:44 UTC</sub>
 
 ## 2026-12-17
