@@ -6,6 +6,10 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-19
+
+- ➖ 大汉 API 下线模型：subq-savant-1.4-free <sub>05:11 UTC</sub>
+
 ## 2026-12-18
 
 - ➕ 熊猫API 上线模型：ais-8-gemini-helium、ais-8-gemini-helium-联网 <sub>21:58 UTC</sub>
@@ -387,9 +391,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 ## 2026-10-06
 
 - 📅 量界智算 关闭了每日签到 <sub>00:03 UTC</sub>
-
-## 2026-10-04
-
-- 📢 DoCode 发了公告：最近上线模型：gpt-6.1-sol、claude-opus-5-5、claude-sonnet-5-5 <sub>05:52 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
