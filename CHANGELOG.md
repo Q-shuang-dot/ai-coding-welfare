@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-21
 
+- 🟢 大汉 API 恢复在线 <sub>15:19 UTC</sub>
 - ➕ 熊猫API 上线模型：测试-kimi-k3.1-pro <sub>07:53 UTC</sub>
 - ➖ 熊猫API 下线模型：熊猫-A-29-gemini-4-argon-ais、熊猫-A-39-gemini-4-argon-high-反重力ultra <sub>07:53 UTC</sub>
 - 🔴 大汉 API 探测不到了：注册页与公开接口都没响应 <sub>07:53 UTC</sub>
