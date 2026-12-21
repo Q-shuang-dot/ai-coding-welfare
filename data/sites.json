@@ -172,6 +172,150 @@
       "reviewedAt": "2026-11-02"
     },
     {
+      "id": "dtmaas",
+      "name": "蚂蚁数科 MaaS",
+      "subtitle": "蚂蚁数科官方大模型平台（DTMaaS）· 新用户免费领 1000 Credits，邀请双方各得 2000 Credits；OpenAI / Anthropic 双协议可接 Claude Code / Codex，模型以国产为主",
+      "recommended": false,
+      "paid": true,
+      "credits": {
+        "signup": 1000,
+        "invite": 2000,
+        "dailyCheckin": null,
+        "approx": false,
+        "unit": "point"
+      },
+      "signupUrl": "https://maas.antdigital.com/invite/QMYCGMZK",
+      "inviteCode": "QMYCGMZK",
+      "homeUrl": "https://maas.antdigital.com",
+      "docsUrl": "https://maas.antdigital.com/docs/token-plan-agent",
+      "statusApi": "https://maas.antdigital.com/api/v1/model-service/public/page-list?page=1&pageSize=1",
+      "pricingApi": null,
+      "panel": "relay",
+      "mirrors": [],
+      "tags": [
+        "官方平台",
+        "蚂蚁数科",
+        "Token Plan for Agent",
+        "免费额度",
+        "邀请奖励",
+        "Claude Code",
+        "Codex",
+        "Anthropic 兼容",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "蚂蚁数科官方大模型服务平台（DTMaaS），不是第三方中转：支付宝授权登录，模型清单与按量价格由官网公开接口直接提供",
+        "新用户可免费领取 1,000 Credits（Token Plan for Agent 免费版，¥0/月）；通过本页邀请链接注册并绑定后，双方再各得 2,000 Credits，首日最高合计 3,000 Credits，领取资格与到账以控制台为准",
+        "邀请规则：受邀人须在注册成功后 24 小时内绑定；每位推荐人每日限 10 名有效邀请；奖励有效期 30 天；活动截至 2026-12-31 23:59:59",
+        "OpenAI 与 Anthropic 两条兼容路由都在（2026-12-21 实测无 Key 调 /v1/chat/completions、/v1/messages、/v1/responses 都回 401）：Claude Code 填 https://maas-api.antdigital.com（不带 /v1），Codex CLI / SDK 填 https://maas-api.antdigital.com/v1",
+        "公开模型列表实测 141 个，以国产模型为主：Qwen3.8 / Qwen3.7、DeepSeek V4 / V4.1、Kimi K3 / K2.7 Code、GLM-5.4、MiniMax M4、Ling-3.2 等；其中 44 个同时标注 Anthropic Messages 与 OpenAI Chat Completions 兼容",
+        "平台没有上架 Claude 或 GPT：Claude Code / Codex 只是兼容协议入口，实际调用的是平台上的国产模型；API Key 分 Token Plan for Agent（扣套餐 Credits）和按量付费（需充值）两类，建 Key 时别选错"
+      ],
+      "endpoints": {
+        "anthropic": "https://maas-api.antdigital.com",
+        "openai": "https://maas-api.antdigital.com/v1"
+      },
+      "modelsNote": "平台公开模型列表 2026-12-21 实测 141 个，覆盖 Qwen、DeepSeek、Kimi、GLM、MiniMax、Ling、Step、MiMo 等国产系列，另有图像、视频、语音和向量模型；没有 Claude / GPT。44 个模型同时支持 Anthropic Messages 与 OpenAI Chat Completions，Claude Code / Codex 可直接接，但实际使用的是这些国产模型。模型范围、上下文和价格会随平台上新调整，完整清单与实时价格以官网模型页 / 控制台为准。",
+      "register": {
+        "methods": [
+          "支付宝授权登录"
+        ],
+        "requirements": [
+          "从本页邀请链接进入注册，或在注册成功后 24 小时内补录推荐码 QMYCGMZK；超过 24 小时无法绑定",
+          "仅限邀请新用户参与；同一被邀请人只能绑定一位推荐人，以首次成功绑定为准",
+          "登录走支付宝授权（站点 authUrl 接口实测跳转 auth.cloud.alipay.com），不是邮箱 + 密码或 GitHub OAuth",
+          "先领取 Token Plan for Agent 免费版（1,000 Credits），再到控制台创建 Token Plan for Agent 类型的 API Key；按量付费 Key 不扣套餐额度",
+          "邀请奖励每人每天最多 10 个有效邀请，奖励 30 天内有效，活动到 2026-12-31 23:59:59 结束"
+        ]
+      },
+      "earnMore": [
+        "新用户免费版 Token Plan for Agent：1,000 Credits，¥0/月，需在站内领取",
+        "邀请新用户：完成注册并有效绑定后双方各得 2,000 Credits，奖励有效期 30 天",
+        "付费套餐（公开规格接口，2026-12-21）：Go 3,750 Credits ¥29/月、Build 27,500 Credits ¥189/月、Advance 100,000 Credits ¥689/月、Scale 200,000 Credits ¥1,289/月",
+        "Token Plan for Agent 一个 API Key 可调用套餐支持的文本、代码、图像、视频、语音及向量模型",
+        "没有每日签到；免费额度用完后需购买套餐或开通按量后付费"
+      ],
+      "caveats": [
+        "Credits 是站内统一计量单位，不是美元；公开页没有给出 Credits 与人民币的固定换算，本页按积分单列、不并入美元合计。按量价格以人民币 / 百万 tokens 标注，套餐按模型倍率扣 Credits",
+        "1,000 免费版与 2,000 邀请奖励能否叠加、领取资格与到账时间以注册后的控制台 / 活动页为准；邀请奖励自绑定成功起 30 天内有效，过期作废",
+        "邀请活动 2026-12-31 23:59:59 截止，仅限新用户，每天限 10 个有效邀请；被邀请人须在注册后 24 小时内绑定，超时不能补",
+        "平台没有 Claude / GPT：兼容 Anthropic / OpenAI 协议不等于提供 Claude / GPT 模型，冲着 Claude 或 GPT 去会失望",
+        "这是蚂蚁数科官方付费平台，不是公益站：付费套餐和按量后付费都在售，免费 Credits 属于体验额度；套餐到期未用完的 Credits 会失效",
+        "API Key 分两类：用套餐额度必须创建 Token Plan for Agent 类型的 Key，其他类型不会扣套餐包；按量 Key 需先充值并开通后付费",
+        "模型很多（含视频、图片、语音），调用前确认模型 Code 与控制台完全一致；部分模型只支持 OpenAI Chat 或 DashScope 协议，不能直接用于 Claude Code",
+        "计费以实际账单为准：文档说明单次 Credits 消耗受模型、输入输出、缓存、思考模式和工具调用影响，示例倍率只是同类任务估算"
+      ],
+      "community": [],
+      "remarks": "邀请链接 / 推荐码 QMYCGMZK；新用户 24 小时内绑定，双方各得 2000 Credits",
+      "faq": [
+        [
+          "蚂蚁数科 MaaS 邀请能拿多少 Credits？",
+          "新用户免费版 Token Plan for Agent 标价 ¥0、含 1,000 Credits；通过本页邀请链接注册并完成绑定，双方各得 2,000 Credits，首日最高合计 3,000 Credits。邀请奖励 30 天内有效，领取资格与叠加结果以控制台为准。"
+        ],
+        [
+          "推荐码 QMYCGMZK 怎么用？",
+          "从本页邀请链接进入注册会自动携带推荐关系；已注册的新用户须在注册成功后 24 小时内补录 QMYCGMZK，超时无法绑定。仅限新用户，同一被邀请人只能绑定一位推荐人，每位推荐人每日上限 10 人。"
+        ],
+        [
+          "蚂蚁数科 MaaS 能接 Claude Code 和 Codex 吗？",
+          "能接，但跑的是国产模型。Anthropic 端点 https://maas-api.antdigital.com（不带 /v1），OpenAI 端点 https://maas-api.antdigital.com/v1；需创建 Token Plan for Agent 类型的 API Key，并从 44 个同时兼容两协议的模型里选一个，平台没有 Claude / GPT。"
+        ],
+        [
+          "蚂蚁数科 MaaS 有哪些模型？",
+          "2026-12-21 公开列表共 141 个：Qwen、DeepSeek、Kimi、GLM、MiniMax、Ling、Step、MiMo 等，另有图像、视频、语音与向量模型；没有 Claude / GPT。完整清单、上下文与实时价格以官网模型页为准。"
+        ],
+        [
+          "免费额度怎么用？",
+          "先在站内领取免费版 Token Plan for Agent（1,000 Credits），再到控制台创建 Token Plan for Agent 类型的 API Key；套餐额度按 Credits 扣减，按量付费 Key 走充值余额，两类 Key 不混用。"
+        ]
+      ],
+      "reviewedAt": "2026-12-21",
+      "en": {
+        "name": "Ant Digital MaaS (DTMaaS)",
+        "subtitle": "Ant Digital's official model platform (DTMaaS) · 1,000 free Credits for new users, 2,000 more each when a referral binds; OpenAI and Anthropic-compatible routes for Claude Code / Codex, with domestic models",
+        "highlights": [
+          "Official Ant Digital model platform (DTMaaS), not a third-party relay: Alipay sign-in, with the public model list and pay-as-you-go prices served by its own public API",
+          "New users can claim 1,000 free Credits (Token Plan for Agent Free, ¥0/month); sign up through this page’s referral link and bind the referral and both sides get another 2,000 Credits — up to 3,000 Credits on day one. Eligibility and crediting are subject to the console",
+          "Referral rules: the invited user must bind within 24 hours of registering; each referrer is limited to 10 valid referrals per day; rewards stay valid for 30 days; the campaign ends 2026-12-31 23:59:59",
+          "Both OpenAI- and Anthropic-compatible routes are live (2026-12-21: keyless calls to /v1/chat/completions, /v1/messages and /v1/responses all return 401): Claude Code uses https://maas-api.antdigital.com (no /v1), Codex CLI / SDK uses https://maas-api.antdigital.com/v1",
+          "The public list has 141 models, mostly domestic: Qwen3.8 / Qwen3.7, DeepSeek V4 / V4.1, Kimi K3 / K2.7 Code, GLM-5.4, MiniMax M4, Ling-3.2 and more; 44 are marked compatible with both Anthropic Messages and OpenAI Chat Completions",
+          "There is no Claude or GPT on the platform: Claude Code / Codex are only protocol entry points and actually call the domestic models listed here. API keys come in two types — Token Plan for Agent (deducts package Credits) and pay-as-you-go (requires top-up); pick the right one"
+        ],
+        "modelsNote": "The public model list had 141 entries on 2026-12-21, covering domestic families such as Qwen, DeepSeek, Kimi, GLM, MiniMax, Ling, Step and MiMo, plus image, video, speech and embedding models; there is no Claude or GPT. 44 models support both Anthropic Messages and OpenAI Chat Completions, so Claude Code / Codex can connect, but they will be calling these domestic models. Model availability, context and pricing change over time — check the official model page / console for the live list.",
+        "register": {
+          "methods": [
+            "Alipay OAuth"
+          ],
+          "requirements": [
+            "Enter through this page’s referral link, or add referral code QMYCGMZK within 24 hours of registering; the binding window closes after 24 hours",
+            "New users only; each invited user can bind to one referrer, based on the first successful binding",
+            "Sign-in goes through Alipay OAuth (the site’s authUrl endpoint redirects to auth.cloud.alipay.com); there is no email + password or GitHub OAuth route",
+            "Claim the Token Plan for Agent Free plan (1,000 Credits) first, then create a Token Plan for Agent API key in the console; pay-as-you-go keys do not draw on package credit",
+            "Each referrer can earn rewards for up to 10 valid referrals per day; rewards are valid for 30 days; the campaign ends 2026-12-31 23:59:59"
+          ]
+        },
+        "earnMore": [
+          "Token Plan for Agent Free for new users: 1,000 Credits at ¥0/month, claimed in the console",
+          "Refer a new user: once registration and binding succeed, both sides get 2,000 Credits, valid for 30 days",
+          "Paid plans (public specs API, 2026-12-21): Go 3,750 Credits ¥29/month, Build 27,500 Credits ¥189/month, Advance 100,000 Credits ¥689/month, Scale 200,000 Credits ¥1,289/month",
+          "A single Token Plan for Agent API key covers the package’s text, code, image, video, speech and embedding models",
+          "No daily check-in; once free credit runs out, buy a plan or enable pay-as-you-go"
+        ],
+        "caveats": [
+          "Credits are the platform’s internal billing unit, not USD; no fixed Credits-to-CNY conversion is published, so this page lists them separately and excludes them from USD totals. Pay-as-you-go prices are quoted in CNY per million tokens, while packages deduct Credits by model multiplier",
+          "Whether the 1,000 free-plan Credits and the 2,000 referral reward stack, who qualifies and when credit lands are subject to the console / campaign page; referral rewards expire 30 days after binding",
+          "The referral campaign closes 2026-12-31 23:59:59, is for new users only and allows 10 valid referrals per referrer per day; the invited user must bind within 24 hours of registering or cannot add the code later",
+          "There is no Claude or GPT here: Anthropic / OpenAI protocol compatibility does not mean Claude or GPT models. Do not sign up expecting either",
+          "This is an official paid platform from Ant Digital, not a community free service: paid plans and pay-as-you-go are both sold, and free Credits are trial credit; unused package Credits expire",
+          "Two kinds of API key: a Token Plan for Agent key is required to spend package credit; other key types will not draw on the package. Pay-as-you-go keys require a top-up and enabling postpaid billing",
+          "The catalogue is broad (video, image and speech included): copy the exact model code from the console; some models only support OpenAI Chat or DashScope and cannot be used directly from Claude Code",
+          "Billing follows the actual statement: the docs note that per-call Credits depend on model, input/output, cache, reasoning mode and tool calls, and the published multipliers are only estimates for similar tasks"
+        ],
+        "community": [],
+        "remarks": "Referral link / code QMYCGMZK; bind within 24 hours of signing up, both sides get 2000 Credits"
+      }
+    },
+    {
       "id": "agentrouter",
       "name": "AgentRouter",
       "subtitle": "AI Coding 公益站 · 注册即送额度，签到每日续命",

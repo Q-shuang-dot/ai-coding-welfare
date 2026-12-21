@@ -58,7 +58,7 @@ const en = {
 
   hero: {
     quickTitle: '🚀 Get started in a minute',
-    note: '> The table below points to third-party services. This repo only aggregates information.',
+    note: '> The table below lists third-party relays, community services and official platforms offering free credit. This repo only aggregates information.',
   },
 
   table: {
@@ -85,7 +85,7 @@ const en = {
     firstDay: (time) =>
       `> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: \`${time}\`.`,
     inviteCode: (list) =>
-      `> Services with a code in the "Invite code" column (${list}) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.`,
+      `> Services with a code in the "Invite code" column (${list}) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.`,
     totals: (scope, total, resetting, extra) =>
       `> Signing up for ${scope} gets you roughly **$${total}** on day one${
         resetting ? ' (daily reset pools refill the next day but never accumulate)' : ''
@@ -100,13 +100,13 @@ const en = {
       `> 🟡 ${names} report \`register_enabled=false\` — new accounts can no longer sign up there. Their credits are struck through and excluded from the total above. The services themselves are still running and existing users are unaffected; any reopening shows up in the [changelog](${pages}changelog/).`,
     stale: (n) =>
       `> 🟡 ${n} services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.`,
-    paid: '💳 = paid relay: it does publish a clear signup credit, but once that runs out you top up at the site\'s own rates — not a long-term free ride.',
+    paid: '💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site\'s own rates — not a long-term free ride.',
   },
 
   quickstart: {
     lead: '**Just want to use Claude Code right now?** Three steps:',
     steps: [
-      'Open a signup link from the table above and log in however that service allows (GitHub / email). Credits are attached to the invite link — stripping it usually costs you the bonus.',
+      'Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Credits are attached to the invite link — stripping it usually costs you the bonus.',
       'In the dashboard, create a key under "Tokens / API Keys".',
       "Run the helper script below, or copy the environment variables from that service's section.",
     ],
@@ -352,7 +352,7 @@ const zh = {
 
   hero: {
     quickTitle: '🚀 一分钟上车（福利站）',
-    note: '> 下表都是第三方站点，本仓库只做信息聚合。',
+    note: '> 下表以第三方中转 / 公益站为主，也收录官方平台的免费额度；本仓库只做信息聚合。',
   },
 
   table: {
@@ -379,7 +379,7 @@ const zh = {
     firstDay: (time) =>
       `> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：\`${time}\`。`,
     inviteCode: (list) =>
-      `> 「邀请码」列写了码的站（${list}），注册表单里有一栏要**自己填**，漏填就只拿得到注册基础额度、事后补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。`,
+      `> 「邀请码」列写了码的站（${list}），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。`,
     totals: (scope, total, resetting, extra) =>
       `> ${scope}全注册一遍，第一天手上大约有 **$${total}** 额度可用${
         resetting ? '（其中每日重置的额度池次日会回满，但不累积）' : ''
@@ -390,13 +390,13 @@ const zh = {
       `> 🟡 ${names} 的接口自报已关闭新用户注册（\`register_enabled=false\`），表里额度已划掉、也没算进上面的合计；站点本身还在跑，老用户不受影响，重新开放会记进[变动日志](${pages}changelog/)。`,
     stale: (n) =>
       `> 🟡 有 ${n} 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。`,
-    paid: '💳 = 付费中转站：有明确赠送额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。',
+    paid: '💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。',
   },
 
   quickstart: {
     lead: '**只想快点用上 Claude Code？** 三步：',
     steps: [
-      '点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱），额度是按邀请链接发放的，别走裸链',
+      '点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等），额度是按邀请链接发放的，别走裸链',
       '后台「令牌 / API Keys」新建一个 Key',
       '跑一键脚本，或手抄下面对应站点的环境变量',
     ],

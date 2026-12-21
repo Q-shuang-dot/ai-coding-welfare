@@ -5,14 +5,15 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-12%2F13-orange" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-13%2F14-orange" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--21%2005.40%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode sign up</b></a> ·
+  <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>Ant Digital MaaS (DTMaaS) sign up</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter sign up</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi sign up</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 sign up</b></a> ·
@@ -38,11 +39,12 @@
 
 ## 🚀 Get started in a minute
 
-> The table below points to third-party services. This repo only aggregates information.
+> The table below lists third-party relays, community services and official platforms offering free credit. This repo only aggregates information.
 
 | Service | Status | First day | After that | Protocols | Sign up | Invite code | Notes |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
+| **Ant Digital MaaS (DTMaaS)** 💳 | 🟢 Online | **3000 pts** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">Sign up →</a> | `QMYCGMZK` | Referral link / code QMYCGMZK; bind within 24 hours of signing up, both sides get 2000 Credits |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -58,17 +60,17 @@
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-21 05:40 UTC`.
 >
-> Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **typing the code yourself** in the signup form. Miss it and you only get the base signup bonus — it cannot be added afterwards. A dash means the invite bonus travels inside the link and needs no typing.
+> Services with a code in the "Invite code" column (DoCode `1Qof`, Ant Digital MaaS (DTMaaS) `QMYCGMZK`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Ant Digital MaaS (DTMaaS) separately credits 3000 pts, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 5 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
-💳 = paid relay: it does publish a clear signup credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
+💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
 
 **Just want to use Claude Code right now?** Three steps:
 
-1. Open a signup link from the table above and log in however that service allows (GitHub / email). Credits are attached to the invite link — stripping it usually costs you the bonus.
+1. Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Credits are attached to the invite link — stripping it usually costs you the bonus.
 2. In the dashboard, create a key under "Tokens / API Keys".
 3. Run the helper script below, or copy the environment variables from that service's section.
 
@@ -206,6 +208,128 @@ curl -s https://docode.cc/v1/chat/completions \
 - This is a paid relay, not a community service: online top-ups are enabled (Stripe at ¥8) and most announcements are about top-up bonuses and ratio swings. Exhausted free credit means paying to continue
 - The FAQ's alternate domains ai.docode.pro / ai.docode.life and the announced hk.docode.cc all fail HTTPS (the first two have certificates issued only for docode.cc and therefore mismatch; hk fails the TLS handshake outright). This page lists only the verified api.docode.cc
 - Upstream instability is documented in the announcements: GPT plus "wiped out" then "temporarily revived", gpt-5.4 fully delisted, and on Sept 10 they were still saying "openai blew up, all of gpt is bad". Do not treat it as a stable production channel
+
+</details>
+
+---
+
+<a id="site-dtmaas"></a>
+<details><summary><b>🟢 Ant Digital MaaS (DTMaaS) 💳</b></summary>
+
+> Ant Digital's official model platform (DTMaaS) · 1,000 free Credits for new users, 2,000 more each when a referral binds; OpenAI and Anthropic-compatible routes for Claude Code / Codex, with domestic models
+
+> 📝 Referral link / code QMYCGMZK; bind within 24 hours of signing up, both sides get 2000 Credits
+
+<a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Ant%20Digital%20MaaS%20(DTMaaS)-brightgreen?style=for-the-badge" alt="Sign up for Ant Digital MaaS (DTMaaS)"></a>
+
+**Why sign up**
+
+- Official Ant Digital model platform (DTMaaS), not a third-party relay: Alipay sign-in, with the public model list and pay-as-you-go prices served by its own public API
+- New users can claim 1,000 free Credits (Token Plan for Agent Free, ¥0/month); sign up through this page’s referral link and bind the referral and both sides get another 2,000 Credits — up to 3,000 Credits on day one. Eligibility and crediting are subject to the console
+- Referral rules: the invited user must bind within 24 hours of registering; each referrer is limited to 10 valid referrals per day; rewards stay valid for 30 days; the campaign ends 2026-12-31 23:59:59
+- Both OpenAI- and Anthropic-compatible routes are live (2026-12-21: keyless calls to /v1/chat/completions, /v1/messages and /v1/responses all return 401): Claude Code uses https://maas-api.antdigital.com (no /v1), Codex CLI / SDK uses https://maas-api.antdigital.com/v1
+- The public list has 141 models, mostly domestic: Qwen3.8 / Qwen3.7, DeepSeek V4 / V4.1, Kimi K3 / K2.7 Code, GLM-5.4, MiniMax M4, Ling-3.2 and more; 44 are marked compatible with both Anthropic Messages and OpenAI Chat Completions
+- There is no Claude or GPT on the platform: Claude Code / Codex are only protocol entry points and actually call the domestic models listed here. API keys come in two types — Token Plan for Agent (deducts package Credits) and pay-as-you-go (requires top-up); pick the right one
+
+**How much you get**
+
+- Signup bonus: **1000 pts**
+- Extra via this page's invite link: **2000 pts**
+- First day total: **3000 pts** (signup 1000 pts + this page's invite 2000 pts)
+
+**Live data** (scraped from public APIs)
+
+- API latency: 349 ms
+
+> The public model list had 141 entries on 2026-12-21, covering domestic families such as Qwen, DeepSeek, Kimi, GLM, MiniMax, Ling, Step and MiMo, plus image, video, speech and embedding models; there is no Claude or GPT. 44 models support both Anthropic Messages and OpenAI Chat Completions, so Claude Code / Codex can connect, but they will be calling these domestic models. Model availability, context and pricing change over time — check the official model page / console for the live list.
+
+**Signup requirements**
+
+- Enter through this page’s referral link, or add referral code QMYCGMZK within 24 hours of registering; the binding window closes after 24 hours
+- New users only; each invited user can bind to one referrer, based on the first successful binding
+- Sign-in goes through Alipay OAuth (the site’s authUrl endpoint redirects to auth.cloud.alipay.com); there is no email + password or GitHub OAuth route
+- Claim the Token Plan for Agent Free plan (1,000 Credits) first, then create a Token Plan for Agent API key in the console; pay-as-you-go keys do not draw on package credit
+- Each referrer can earn rewards for up to 10 valid referrals per day; rewards are valid for 30 days; the campaign ends 2026-12-31 23:59:59
+
+**Client setup**
+
+<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://maas-api.antdigital.com
+export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
+export ANTHROPIC_MODEL=<sign in to see available model names>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://maas-api.antdigital.com"
+$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
+$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
+
+```toml
+model = "<sign in to see available model names>"
+model_provider = "dtmaas"
+
+[model_providers.dtmaas]
+name = "Ant Digital MaaS (DTMaaS)"
+base_url = "https://maas-api.antdigital.com/v1"
+env_key = "DTMAAS_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="YOUR_API_KEY", base_url="https://maas-api.antdigital.com/v1")
+resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Generic clients need two fields: **Base URL** = `https://maas-api.antdigital.com/v1`, **API Key** = the key you created in the dashboard.
+
+</details>
+
+<details><summary><b>Connectivity self-test</b></summary>
+
+```bash
+curl -s https://maas-api.antdigital.com/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
+```
+
+</details>
+
+**How to keep earning credits**
+
+- Token Plan for Agent Free for new users: 1,000 Credits at ¥0/month, claimed in the console
+- Refer a new user: once registration and binding succeed, both sides get 2,000 Credits, valid for 30 days
+- Paid plans (public specs API, 2026-12-21): Go 3,750 Credits ¥29/month, Build 27,500 Credits ¥189/month, Advance 100,000 Credits ¥689/month, Scale 200,000 Credits ¥1,289/month
+- A single Token Plan for Agent API key covers the package’s text, code, image, video, speech and embedding models
+- No daily check-in; once free credit runs out, buy a plan or enable pay-as-you-go
+
+**⚠️ Read before use**
+
+- Credits are the platform’s internal billing unit, not USD; no fixed Credits-to-CNY conversion is published, so this page lists them separately and excludes them from USD totals. Pay-as-you-go prices are quoted in CNY per million tokens, while packages deduct Credits by model multiplier
+- Whether the 1,000 free-plan Credits and the 2,000 referral reward stack, who qualifies and when credit lands are subject to the console / campaign page; referral rewards expire 30 days after binding
+- The referral campaign closes 2026-12-31 23:59:59, is for new users only and allows 10 valid referrals per referrer per day; the invited user must bind within 24 hours of registering or cannot add the code later
+- There is no Claude or GPT here: Anthropic / OpenAI protocol compatibility does not mean Claude or GPT models. Do not sign up expecting either
+- This is an official paid platform from Ant Digital, not a community free service: paid plans and pay-as-you-go are both sold, and free Credits are trial credit; unused package Credits expire
+- Two kinds of API key: a Token Plan for Agent key is required to spend package credit; other key types will not draw on the package. Pay-as-you-go keys require a top-up and enabling postpaid billing
+- The catalogue is broad (video, image and speech included): copy the exact model code from the console; some models only support OpenAI Chat or DashScope and cannot be used directly from Claude Code
+- Billing follows the actual statement: the docs note that per-call Credits depend on model, input/output, cache, reasoning mode and tool calls, and the published multipliers are only estimates for similar tasks
 
 </details>
 
@@ -480,7 +604,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 764 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 765 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
 - API latency: 2729 ms
@@ -1389,7 +1513,7 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 193 hours; the info below is a snapshot from `2026-12-13 04:25 UTC`
+- ⚠ No fresh API data for 194 hours; the info below is a snapshot from `2026-12-13 04:25 UTC`
 - Panel name: **SeekAi**
 - Panel version: `v1.0.0-rc.52`
 - Daily check-in: ✅

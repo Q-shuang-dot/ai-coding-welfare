@@ -5,14 +5,15 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集 · 每日签到领福利</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-13%20%E4%B8%AA-blue" alt="收录福利站">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-12%2F13-orange" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F14-orange" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241300-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--21%2005.40%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode 注册</b></a> ·
+  <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>蚂蚁数科 MaaS 注册</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi 注册</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 注册</b></a> ·
@@ -38,11 +39,12 @@
 
 ## 🚀 一分钟上车（福利站）
 
-> 下表都是第三方站点，本仓库只做信息聚合。
+> 下表以第三方中转 / 公益站为主，也收录官方平台的免费额度；本仓库只做信息聚合。
 
 | 站点 | 状态 | 首日可得 | 之后每天 | 兼容协议 | 注册 | 邀请码 | 备注 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
+| **蚂蚁数科 MaaS** 💳 | 🟢 在线 | **3000 积分** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">点此注册 →</a> | `QMYCGMZK` | 邀请链接 / 推荐码 QMYCGMZK；新用户 24 小时内绑定，双方各得 2000 Credits |
 | **AgentRouter** 🔥 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> | — | 额度没到账先退出重登一次 |
 | **Redapi** | 🟢 在线 | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> | — | 进群：894796942绑定账号送50$ |
 | **星驰管家** | 🟢 在线 | **$1300** | $300/天 | 仅 gpt-6.1-sol（倍率 0.5） | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">点此注册 →</a> | — | — |
@@ -58,17 +60,17 @@
 
 > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-21 05:40 UTC`。
 >
-> 「邀请码」列写了码的站（DoCode `1Qof`、肖恩AI `MVU8GX`、api456.me `zmza`、SeekAi `dDJy`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），注册表单里有一栏要**自己填**，漏填就只拿得到注册基础额度、事后补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
+> 「邀请码」列写了码的站（DoCode `1Qof`、蚂蚁数科 MaaS `QMYCGMZK`、肖恩AI `MVU8GX`、api456.me `zmza`、SeekAi `dDJy`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
-> 7 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
+> 7 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 >
 > 🟡 有 5 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 >
-💳 = 付费中转站：有明确赠送额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。
+💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。
 
 **只想快点用上 Claude Code？** 三步：
 
-1. 点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱），额度是按邀请链接发放的，别走裸链
+1. 点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等），额度是按邀请链接发放的，别走裸链
 2. 后台「令牌 / API Keys」新建一个 Key
 3. 跑一键脚本，或手抄下面对应站点的环境变量
 
@@ -216,6 +218,128 @@ curl -s https://docode.cc/v1/chat/completions \
 - `2026-11-22` 新上架GPT【ultrafast】分组，极致体验。
 
 </details>
+
+</details>
+
+---
+
+<a id="site-dtmaas"></a>
+<details><summary><b>🟢 蚂蚁数科 MaaS 💳</b></summary>
+
+> 蚂蚁数科官方大模型平台（DTMaaS）· 新用户免费领 1000 Credits，邀请双方各得 2000 Credits；OpenAI / Anthropic 双协议可接 Claude Code / Codex，模型以国产为主
+
+> 📝 邀请链接 / 推荐码 QMYCGMZK；新用户 24 小时内绑定，双方各得 2000 Credits
+
+<a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-%E8%9A%82%E8%9A%81%E6%95%B0%E7%A7%91%20MaaS-brightgreen?style=for-the-badge" alt="注册 蚂蚁数科 MaaS"></a>
+
+**为什么值得注册**
+
+- 蚂蚁数科官方大模型服务平台（DTMaaS），不是第三方中转：支付宝授权登录，模型清单与按量价格由官网公开接口直接提供
+- 新用户可免费领取 1,000 Credits（Token Plan for Agent 免费版，¥0/月）；通过本页邀请链接注册并绑定后，双方再各得 2,000 Credits，首日最高合计 3,000 Credits，领取资格与到账以控制台为准
+- 邀请规则：受邀人须在注册成功后 24 小时内绑定；每位推荐人每日限 10 名有效邀请；奖励有效期 30 天；活动截至 2026-12-31 23:59:59
+- OpenAI 与 Anthropic 两条兼容路由都在（2026-12-21 实测无 Key 调 /v1/chat/completions、/v1/messages、/v1/responses 都回 401）：Claude Code 填 https://maas-api.antdigital.com（不带 /v1），Codex CLI / SDK 填 https://maas-api.antdigital.com/v1
+- 公开模型列表实测 141 个，以国产模型为主：Qwen3.8 / Qwen3.7、DeepSeek V4 / V4.1、Kimi K3 / K2.7 Code、GLM-5.4、MiniMax M4、Ling-3.2 等；其中 44 个同时标注 Anthropic Messages 与 OpenAI Chat Completions 兼容
+- 平台没有上架 Claude 或 GPT：Claude Code / Codex 只是兼容协议入口，实际调用的是平台上的国产模型；API Key 分 Token Plan for Agent（扣套餐 Credits）和按量付费（需充值）两类，建 Key 时别选错
+
+**能拿多少额度**
+
+- 注册即送：**1000 积分**
+- 从本页邀请链接注册额外：**2000 积分**
+- 首日合计：**3000 积分**　（注册 1000 积分 + 本页邀请 2000 积分）
+
+**实时数据**（自动抓取站点公开接口）
+
+- 接口延迟：349 ms
+
+> 平台公开模型列表 2026-12-21 实测 141 个，覆盖 Qwen、DeepSeek、Kimi、GLM、MiniMax、Ling、Step、MiMo 等国产系列，另有图像、视频、语音和向量模型；没有 Claude / GPT。44 个模型同时支持 Anthropic Messages 与 OpenAI Chat Completions，Claude Code / Codex 可直接接，但实际使用的是这些国产模型。模型范围、上下文和价格会随平台上新调整，完整清单与实时价格以官网模型页 / 控制台为准。
+
+**注册要求**
+
+- 从本页邀请链接进入注册，或在注册成功后 24 小时内补录推荐码 QMYCGMZK；超过 24 小时无法绑定
+- 仅限邀请新用户参与；同一被邀请人只能绑定一位推荐人，以首次成功绑定为准
+- 登录走支付宝授权（站点 authUrl 接口实测跳转 auth.cloud.alipay.com），不是邮箱 + 密码或 GitHub OAuth
+- 先领取 Token Plan for Agent 免费版（1,000 Credits），再到控制台创建 Token Plan for Agent 类型的 API Key；按量付费 Key 不扣套餐额度
+- 邀请奖励每人每天最多 10 个有效邀请，奖励 30 天内有效，活动到 2026-12-31 23:59:59 结束
+
+**接入配置**
+
+<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://maas-api.antdigital.com
+export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
+export ANTHROPIC_MODEL=<登录后台查看可用模型名>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://maas-api.antdigital.com"
+$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"
+$env:ANTHROPIC_MODEL = "<登录后台查看可用模型名>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+
+```toml
+model = "<登录后台查看可用模型名>"
+model_provider = "dtmaas"
+
+[model_providers.dtmaas]
+name = "蚂蚁数科 MaaS"
+base_url = "https://maas-api.antdigital.com/v1"
+env_key = "DTMAAS_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="你的 Key", base_url="https://maas-api.antdigital.com/v1")
+resp = client.chat.completions.create(model="<登录后台查看可用模型名>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+通用客户端只需填两项：**Base URL** = `https://maas-api.antdigital.com/v1`，**API Key** = 站点后台创建的 Key。
+
+</details>
+
+<details><summary><b>连通性自测</b></summary>
+
+```bash
+curl -s https://maas-api.antdigital.com/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<登录后台查看可用模型名>","messages":[{"role":"user","content":"只回复 OK"}]}'
+```
+
+</details>
+
+**如何继续拿额度**
+
+- 新用户免费版 Token Plan for Agent：1,000 Credits，¥0/月，需在站内领取
+- 邀请新用户：完成注册并有效绑定后双方各得 2,000 Credits，奖励有效期 30 天
+- 付费套餐（公开规格接口，2026-12-21）：Go 3,750 Credits ¥29/月、Build 27,500 Credits ¥189/月、Advance 100,000 Credits ¥689/月、Scale 200,000 Credits ¥1,289/月
+- Token Plan for Agent 一个 API Key 可调用套餐支持的文本、代码、图像、视频、语音及向量模型
+- 没有每日签到；免费额度用完后需购买套餐或开通按量后付费
+
+**⚠️ 使用前必读**
+
+- Credits 是站内统一计量单位，不是美元；公开页没有给出 Credits 与人民币的固定换算，本页按积分单列、不并入美元合计。按量价格以人民币 / 百万 tokens 标注，套餐按模型倍率扣 Credits
+- 1,000 免费版与 2,000 邀请奖励能否叠加、领取资格与到账时间以注册后的控制台 / 活动页为准；邀请奖励自绑定成功起 30 天内有效，过期作废
+- 邀请活动 2026-12-31 23:59:59 截止，仅限新用户，每天限 10 个有效邀请；被邀请人须在注册后 24 小时内绑定，超时不能补
+- 平台没有 Claude / GPT：兼容 Anthropic / OpenAI 协议不等于提供 Claude / GPT 模型，冲着 Claude 或 GPT 去会失望
+- 这是蚂蚁数科官方付费平台，不是公益站：付费套餐和按量后付费都在售，免费 Credits 属于体验额度；套餐到期未用完的 Credits 会失效
+- API Key 分两类：用套餐额度必须创建 Token Plan for Agent 类型的 Key，其他类型不会扣套餐包；按量 Key 需先充值并开通后付费
+- 模型很多（含视频、图片、语音），调用前确认模型 Code 与控制台完全一致；部分模型只支持 OpenAI Chat 或 DashScope 协议，不能直接用于 Claude Code
+- 计费以实际账单为准：文档说明单次 Credits 消耗受模型、输入输出、缓存、思考模式和工具调用影响，示例倍率只是同类任务估算
 
 </details>
 
@@ -504,7 +628,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 764 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
+- ⚠ 接口已连续 765 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
 - 站点名称：**星驰管家**
 - 每日签到：✅
 - 登录方式：Telegram
@@ -1450,7 +1574,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 193 小时没抓到新数据，下列信息为 `2026-12-13 04:25 UTC` 的快照
+- ⚠ 接口已连续 194 小时没抓到新数据，下列信息为 `2026-12-13 04:25 UTC` 的快照
 - 站点名称：**SeekAi**
 - 面板版本：`v1.0.0-rc.52`
 - 每日签到：✅
