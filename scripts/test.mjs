@@ -329,6 +329,16 @@ test('未登记的单位原样后缀显示，并告警提醒补 UNITS', () => {
   assert.equal(usd(5, false, 'ticket'), '5 ticket');
   assert.match(auditCredits([odd], { sites: [] }).join(''), /不在已知单位/);
 });
+test('Momo Token 以 M 为单位显示，不并进美元合计', () => {
+  const momo = { id: 'heymomo', name: 'Hey Momo', credits: { signup: 50, invite: 50, approx: true, unit: 'm-token' } };
+  const p = creditPlan(momo, null);
+  assert.equal(p.firstDay, 100);
+  assert.equal(usd(p.firstDay, p.approx, p.unit), '≈100M Momo Token');
+  assert.equal(usd(100, false, p.unit, 'en'), '100M Momo Tokens');
+  const totals = usdTotals([p]);
+  assert.equal(totals.count, 0);
+  assert.equal(othersNote(totals.others), 'Hey Momo 另发 ≈100M Momo Token');
+});
 /** 熊猫API 的「额度」是自定义货币（🍚、quota_display_type = CUSTOM），和美元没有公开换算 */
 const PANDA = { id: 'api520', name: '熊猫API', credits: { signup: 100, invite: 100, dailyCheckin: null, approx: false, unit: 'credit' } };
 
@@ -1085,6 +1095,18 @@ test('站点详情页给得出可复制的两套配置，Anthropic 的 Base URL 
   assert.match(html, /base_url = &quot;https:\/\/demo\.test\/v1&quot;/);
   assert.match(html, /wire_api = &quot;chat&quot;/);
   assert.equal(html.match(/<button class="copy"/g).length, 2);
+});
+test('没有 API 端点的助手页不冒充 Claude Code 配置页', () => {
+  const site = {
+    ...SITE,
+    endpoints: undefined,
+    setup: { client: 'Web / App (no API)', note: 'No public API.', steps: ['Open the web app.'] },
+  };
+  const html = renderSitePage({ meta: META, site, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST, siblings: [] });
+  assert.match(html, /直接看使用说明/);
+  assert.doesNotMatch(html, /直接看接入配置/);
+  assert.match(html, /<h2>使用方式<\/h2>/);
+  assert.doesNotMatch(html, /<title>[^<]*Claude Code 配置/);
 });
 test('状态页把「没样本」和「掉线」画成两种格子', () => {
   const sparse = appendSample(EMPTY_HISTORY, liveAt(2 * DAY, { id: 'demo' })).history;

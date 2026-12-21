@@ -76,6 +76,7 @@ function modelsTable(site, snap) {
 function configBlocks(site, snap) {
   const anth = site.endpoints?.anthropic;
   const oai = site.endpoints?.openai;
+  const hasApi = Boolean(anth || oai);
   const cm = snap?.defaults?.claude ?? '<登录后台查看可用模型名>';
   const om = snap?.defaults?.openai ?? '<登录后台查看可用模型名>';
   const out = [];
@@ -113,10 +114,10 @@ function configBlocks(site, snap) {
     out.push(
       `<p class="hint">${esc(s.note ?? '注册登录后在站内后台查看接入方式。')}</p>`,
       s.steps?.length ? `<ol class="hl">${s.steps.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>` : '',
-      s.dashboardUrl ? `<p><a class="btn btn-ghost" href="${esc(s.dashboardUrl)}" target="_blank" rel="noopener">打开控制台</a></p>` : '',
+      s.dashboardUrl ? `<p><a class="btn btn-ghost" href="${esc(s.dashboardUrl)}" target="_blank" rel="noopener">${hasApi ? '打开控制台' : '打开入口'}</a></p>` : '',
     );
   }
-  return `<section id="config"><h2>接入配置</h2>${out.join('\n')}</section>`;
+  return `<section id="config"><h2>${hasApi ? '接入配置' : '使用方式'}</h2>${out.join('\n')}</section>`;
 }
 
 function uptimeBlock(site, history) {
@@ -206,10 +207,11 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
   const reviewed = site.reviewedAt ? String(site.reviewedAt) : null;
   const reviewStale = reviewed ? Date.now() - new Date(reviewed).getTime() > 90 * 86_400_000 : false;
   const url = `${meta.pagesUrl}sites/${site.id}/`;
-  const title = `${site.name} 免费额度 / 邀请链接 / Claude Code 配置 — ${meta.title}`;
+  const hasApi = Boolean(site.endpoints?.anthropic || site.endpoints?.openai);
+  const title = `${site.name} 免费额度 / 邀请链接${hasApi ? ' / Claude Code 配置' : ' / 使用说明'} — ${meta.title}`;
   const desc = `${site.name}：${site.subtitle}${
     shut ? '。⚠ 站点接口自报已暂停新用户注册' : p.unit === 'free' ? '。首日可得 免费' : p.firstDay != null ? `。首日可得 ${usd(p.firstDay, p.approx, p.unit)}${breakdown(p) ? `（${breakdown(p)}）` : ''}` : ''
-  }。含实时在线状态、模型价格、Claude Code / Codex 接入配置与踩坑清单，数据快照 ${fmt(snap?.checkedAt)}。`;
+  }。含实时在线状态${hasApi ? '、模型价格、Claude Code / Codex 接入配置' : '、注册与使用说明'}、踩坑清单，数据快照 ${fmt(snap?.checkedAt)}。`;
 
   // 站点自己写了的问答优先：能答「这家多少钱 / 支持 Claude Code 吗」这类长尾问题，
   // 通用那三条只在没写 faq 时兜底。
@@ -235,7 +237,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
       <a class="btn ${shut ? 'btn-ghost' : 'btn-primary'}" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${
         shut ? `打开 ${esc(site.name)}（已停注）→` : `免费注册 ${esc(site.name)} →`
       }</a>
-      <a class="btn btn-ghost" href="#config">直接看接入配置</a>
+      <a class="btn btn-ghost" href="#config">${hasApi ? '直接看接入配置' : '直接看使用说明'}</a>
     </div>
     ${route.note ? `<p class="notice">${esc(route.note)}${shut ? '　可以先看下面「同类站点」里还在收人的。' : ''}</p>` : ''}
     ${

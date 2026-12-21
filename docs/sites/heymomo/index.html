@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hey Momo 免费额度 / 邀请链接 / 使用说明 — AI 福利站 · Claude Code / Codex 免费额度白嫖导航</title>
+<meta name="description" content="Hey Momo：个人 / 群聊 AI 助手（网页 + iPhone / iPad / Mac）· 每周 5000 万 Momo Token，邀请双方各得 5000 万；维护者实测 opus-5.5，无公开 API。首日可得 ≈100M Momo Token（注册 50M Momo Token + 本页邀请 50M Momo Token）。含实时在线状态、注册与使用说明、踩坑清单，数据快照 2026-12-21 07:46 UTC。">
+
+<meta name="keywords" content="AI 福利站,白嫖 Claude Code,免费 Codex,Claude Code 免费,Claude Code 中转,Codex 免费额度,Codex 中转,Codex 公益站,AI API 中转站,公益站,免费 API 额度,每日免费额度,AI 福利,白嫖 API,免费 AI 工具,claude-opus-5 API,New API,AgentRouter,GPT-5.6 Sol 中转,claude-opus-5 按次计费">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hey Momo 免费额度 / 邀请链接 / 使用说明 — AI 福利站 · Claude Code / Codex 免费额度白嫖导航">
+<meta property="og:description" content="Hey Momo：个人 / 群聊 AI 助手（网页 + iPhone / iPad / Mac）· 每周 5000 万 Momo Token，邀请双方各得 5000 万；维护者实测 opus-5.5，无公开 API。首日可得 ≈100M Momo Token（注册 50M Momo Token + 本页邀请 50M Momo Token）。含实时在线状态、注册与使用说明、踩坑清单，数据快照 2026-12-21 07:46 UTC。">
+<meta property="og:url" content="https://q-shuang-dot.github.io/ai-coding-welfare/sites/heymomo/">
+<meta property="og:image" content="https://q-shuang-dot.github.io/ai-coding-welfare/assets/social-preview.png">
+<meta property="og:image:alt" content="Hey Momo 免费额度 / 邀请链接 / 使用说明 — AI 福利站 · Claude Code / Codex 免费额度白嫖导航">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://q-shuang-dot.github.io/ai-coding-welfare/assets/social-preview.png">
+<link rel="canonical" href="https://q-shuang-dot.github.io/ai-coding-welfare/sites/heymomo/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2563eb">
+<link rel="alternate" type="application/atom+xml" title="变动日志" href="https://q-shuang-dot.github.io/ai-coding-welfare/feed.xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI 福利站 · Claude Code / Codex 免费额度白嫖导航","item":"https://q-shuang-dot.github.io/ai-coding-welfare/"},{"@type":"ListItem","position":2,"name":"Hey Momo","item":"https://q-shuang-dot.github.io/ai-coding-welfare/sites/heymomo/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hey Momo 能接 Claude Code 或 Codex 吗？","acceptedAnswer":{"@type":"Answer","text":"不能直接接。它是网页 / App 里的个人 AI 助手，没有公开 API Key、Base URL 或 OpenAI / Anthropic 兼容端点；本页只把它作为 AI 助手类免费额度收录。"}},{"@type":"Question","name":"Momo Token 怎么算？","acceptedAnswer":{"@type":"Answer","text":"每周一 00:00（本地时区）刷新 5000 万 Token，未用完不累积；邀请朋友加入并开始聊天后双方各得 5000 万（每周最多 20 位）；点赞或点踩并写说明每次可得 500 万；默契每升一级每周永久 +1000 万。邀请 / 反馈奖励不过期，先用每周额度。"}},{"@type":"Question","name":"Momo 用的是什么模型？","acceptedAnswer":{"@type":"Answer","text":"站方未公开模型列表；隐私政策写明使用 Anthropic（Claude）和 Microsoft（Azure OpenAI），电话语音用 OpenAI、图片用 Google Gemini。维护者实测为 opus-5.5，后续可能调整。"}},{"@type":"Question","name":"必须用邀请链接注册吗？","acceptedAnswer":{"@type":"Answer","text":"不必须。16 岁以上可在网页或 iPhone / iPad / Mac 用 Apple、Google 或邮箱验证码注册；但通过本页邀请链接加入并开始聊天，双方各得 5000 万 Token。本页链接当前有效期至 2027-01-20。"}}]}]</script>
+<style>
+/* AI 福利站 — 落地页样式（手写，非生成物） */
+:root {
+  --bg: #f7f9fc;
+  --bg-soft: #eef2f7;
+  --card: #ffffff;
+  --line: #e3e8ef;
+  --fg: #0f172a;
+  --fg-dim: #475569;
+  --accent: #3b82f6;
+  --accent-2: #7c3aed;
+  --accent-3: #14b8a6;
+  --ok: #16a34a;
+  --bad: #ef4444;
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 500px at 15% -10%, rgba(59, 130, 246, 0.18), transparent 60%),
+    radial-gradient(800px 460px at 95% 0%, rgba(124, 58, 237, 0.14), transparent 55%),
+    var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+/* ---------- hero ---------- */
+header.hero { padding: 70px 0 44px; text-align: center; }
+.hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 5.4vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  background: linear-gradient(96deg, var(--accent-2) 20%, var(--accent) 70%, var(--accent-3) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero p.sub { margin: 0 auto 24px; max-width: 620px; color: var(--fg-dim); font-size: clamp(15px, 2vw, 18px); }
+
+.pills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 28px; }
+.pill {
+  padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6); color: var(--fg-dim); font-size: 13px;
+}
+.pill b { color: var(--fg); }
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 22px; border-radius: 12px; text-decoration: none;
+  font-weight: 650; font-size: 15px; transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-primary {
+  color: #ffffff; background: linear-gradient(96deg, var(--accent-2), var(--accent));
+  box-shadow: 0 8px 26px rgba(124, 58, 237, 0.28);
+}
+.btn-ghost { color: var(--fg); border: 1px solid var(--line); background: rgba(255,255,255,0.6); }
+.btn:hover { transform: translateY(-2px); }
+
+/* ---------- sections ---------- */
+section { padding: 28px 0; }
+section + section { border-top: 1px solid var(--line); }
+h2 { font-size: clamp(18px, 2.4vw, 22px); margin: 0 0 10px; letter-spacing: -0.01em; }
+h2 + .hint { margin: 0 0 18px; color: var(--fg-dim); font-size: 13px; }
+
+/* ---------- 首页：站点行列表 ---------- */
+.rows { display: flex; flex-direction: column; gap: 12px; }
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.2fr) minmax(140px, 1fr) minmax(160px, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  padding: 18px 20px;
+}
+.row.two {
+  grid-template-columns: auto 1fr;
+}
+.row.head {
+  padding: 10px 20px;
+  background: rgba(239, 242, 247, 0.9);
+  color: var(--fg-dim);
+  font-weight: 600;
+  font-size: 13px;
+}
+.row .status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.row .meta { color: var(--fg-dim); font-size: 14px; }
+.row .actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.row .actions .btn { padding: 9px 14px; font-size: 13px; border-radius: 10px; }
+.row.featured { border-color: rgba(59, 130, 246, 0.45); box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.12) inset; }
+.row.shut { border-color: rgba(251, 191, 36, 0.4); }
+.row .struck { text-decoration: line-through; color: var(--fg-dim); }
+.row .tag { font-size: 12px; padding: 3px 9px; border-radius: 6px; background: rgba(59, 130, 246, 0.12); color: var(--accent-2); }
+.row .tag.warn { background: rgba(251, 191, 36, 0.18); color: #b45309; }
+.row .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.dot.up { background: var(--ok); box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.18); }
+.dot.down { background: var(--bad); box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.18); }
+
+/* ---------- 详情页：更紧凑的段落 ---------- */
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 14px; margin: 0; }
+.kv dt { color: var(--fg-dim); }
+.kv dd { margin: 0; }
+.kv dd b { color: var(--ok); }
+.kv dd small { color: var(--fg-dim); font-size: 12px; display: block; }
+
+ul.hl, ol.hl { margin: 0; padding-left: 18px; font-size: 14px; color: var(--fg-dim); }
+ul.hl li, ol.hl li { margin-bottom: 5px; }
+ul.hl li::marker, ol.hl li::marker { color: var(--accent); }
+
+pre {
+  margin: 0; padding: 14px 16px; overflow-x: auto; font-size: 13px; line-height: 1.65;
+  background: #0c0e15; border: 1px solid var(--line); border-radius: 10px;
+  font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace;
+}
+pre code { color: #cbd5e1; }
+.copy {
+  align-self: flex-start; margin-top: 8px; padding: 5px 11px; font-size: 12px; cursor: pointer;
+  color: var(--fg-dim); background: transparent; border: 1px solid var(--line); border-radius: 7px;
+}
+.copy:hover { color: var(--fg); border-color: var(--accent); }
+
+details { border: 1px solid var(--line); border-radius: 10px; background: var(--bg-soft); padding: 14px 16px; margin-bottom: 10px; }
+details summary { cursor: pointer; font-weight: 600; }
+details p { color: var(--fg-dim); margin: 10px 0 0; font-size: 14px; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 560px; }
+table th, table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+table th { color: var(--fg-dim); font-weight: 600; }
+table code { color: var(--accent-2); }
+
+footer { padding: 36px 0 56px; border-top: 1px solid var(--line); color: var(--fg-dim); font-size: 13px; }
+footer ul { padding-left: 18px; }
+footer a { color: var(--accent-2); }
+
+/* ---------- 站内导航 ---------- */
+.topbar-stripe { height: 3px; background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent-3)); }
+.nav { border-bottom: 1px solid var(--line); background: rgba(255,255,255,0.72); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 20; }
+.navrow { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 10px 20px; }
+.navlink {
+  padding: 7px 12px; border-radius: 9px; text-decoration: none;
+  color: var(--fg-dim); font-size: 14px; white-space: nowrap;
+}
+.navlink:hover { color: var(--fg); background: rgba(59, 130, 246, 0.08); }
+.navlink.active { color: var(--fg); background: rgba(59, 130, 246, 0.14); }
+.navspace { flex: 1 1 auto; }
+
+.crumb { margin: 0 0 10px; font-size: 13px; color: var(--fg-dim); }
+.crumb a { color: var(--accent-2); text-decoration: none; }
+
+/* ---------- 可用性色条 ---------- */
+.bars { display: flex; gap: 3px; align-items: flex-end; min-width: 120px; }
+.bar { display: block; width: 9px; height: 22px; border-radius: 3px; background: var(--line); }
+.bar.ok { background: var(--ok); }
+.bar.part { background: linear-gradient(to top, var(--bad) 50%, var(--ok) 50%); }
+.bar.bad { background: var(--bad); }
+.bar.nodata { background: repeating-linear-gradient(45deg, #e5e7eb, #e5e7eb 2px, #dde2e9 2px, #dde2e9 4px); }
+
+/* ---------- 变动日志 ---------- */
+section.day { padding: 22px 0; border-top: 1px solid var(--line); }
+section.day h2 { font-size: 18px; }
+section.day h2 a { color: var(--fg); text-decoration: none; }
+ul.events { list-style: none; margin: 12px 0 0; padding: 0; font-size: 14px; }
+ul.events li { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; color: var(--fg-dim); flex-wrap: wrap; }
+.ev-ico { flex: none; width: 18px; text-align: center; }
+.ev-site { color: var(--accent-2); text-decoration: none; font-size: 12px; }
+.muted { color: #64748b; font-size: 12px; font-weight: 400; }
+
+.mt-auto { margin-top: auto; }
+
+/* ---------- 停注 ---------- */
+.tag.warn { background: rgba(251, 191, 36, 0.18); color: #b45309; }
+.pill.warn { border-color: rgba(251, 191, 36, 0.55); color: #b45309; }
+.kv b.struck,
+.row .struck { text-decoration: line-through; color: var(--fg-dim); }
+tr.shut td { color: var(--fg-dim); }
+.notice {
+  margin: 0;
+  padding: 9px 12px;
+  border-left: 3px solid #f59e0b;
+  border-radius: 0 8px 8px 0;
+  background: rgba(251, 191, 36, 0.10);
+  color: #92400e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .row { grid-template-columns: 1fr; gap: 10px; padding: 16px; }
+  .row .actions { justify-content: flex-start; }
+}
+@media (max-width: 640px) {
+  header.hero { padding: 40px 0 32px; }
+  .navrow { padding: 8px 12px; gap: 2px; }
+  .navlink { padding: 6px 9px; font-size: 13px; }
+}
+
+/* 交流群横幅：首屏就能看到群号和二维码，不用滚到底部 */
+.community-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 20px 0 0;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  text-align: left;
+}
+.community-title { margin: 0; color: var(--fg); font-size: 15px; font-weight: 700; line-height: 1.4; }
+.community-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 4px 0 0; }
+.community-group { color: var(--fg-dim); font-size: 12px; }
+.community-group strong { color: var(--accent-2); font: 700 20px/1.2 ui-monospace, monospace; letter-spacing: 0.02em; user-select: all; }
+.community-hint { color: var(--fg-dim); font-size: 12px; }
+.community-join { color: var(--accent-2); font-size: 12px; font-weight: 600; }
+.community-qr { display: block; flex: none; padding: 3px; border-radius: 8px; background: #fff; line-height: 0; }
+.community-qr img { display: block; width: 96px; height: 96px; object-fit: contain; }
+
+@media (max-width: 640px) {
+  .community-banner { gap: 10px; padding: 10px 12px; }
+  .community-qr img { width: 80px; height: 80px; }
+  .community-hint { display: none; }
+}
+
+/* 首页筛选：纯前端过滤，卡片本身不变 */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 2px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter-chip {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--fg-dim);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.filter-chip:hover { border-color: var(--accent); color: var(--accent-2); }
+.filter-chip.active { border-color: var(--accent); background: var(--accent); color: #fff; }
+.filter-chip .n { font-size: 12px; opacity: 0.75; }
+.site-search {
+  flex: 1 1 170px;
+  min-width: 130px;
+  max-width: 260px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--fg);
+  font: inherit;
+  font-size: 13px;
+}
+.site-search:focus { outline: 2px solid rgba(59, 130, 246, 0.3); border-color: var(--accent); }
+.filter-count { margin-left: auto; color: var(--fg-dim); font-size: 12px; }
+.row.hide { display: none; }
+.filter-empty { margin: 8px 0 0; }
+
+@media (max-width: 640px) {
+  .site-search { flex-basis: 100%; max-width: none; }
+  .filter-count { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+<div class="topbar-stripe"></div>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
+<div class="wrap">
+  <header class="hero">
+    <p class="crumb"><a href="../../">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</a> › Hey Momo</p>
+    <h1>Hey Momo</h1>
+    <p class="sub">个人 / 群聊 AI 助手（网页 + iPhone / iPad / Mac）· 每周 5000 万 Momo Token，邀请双方各得 5000 万；维护者实测 opus-5.5，无公开 API</p>
+    
+    <div class="pills">
+      <span class="pill"><span class="dot up"></span> 在线</span>
+      
+      <span class="pill">首日可得 <b>≈100M Momo Token</b></span>
+      
+      <span class="pill">数据更新 <b>2026-12-21 07:46 UTC</b></span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw" target="_blank" rel="noopener">免费注册 Hey Momo →</a>
+      <a class="btn btn-ghost" href="#config">直接看使用说明</a>
+    </div>
+    
+    
+  </header>
+
+  <section><h2>能拿多少额度</h2>
+    <div class="rows"><div class="row head"><div>项目</div><div>数值</div></div><div class="row"><div>首日可得</div><div><b>≈100M Momo Token</b></div></div><div class="row"><div>额度构成</div><div>注册 50M Momo Token + 本页邀请 50M Momo Token</div></div><div class="row"><div>接口延迟</div><div>3798 ms</div></div><div class="row"><div>数据快照</div><div>2026-12-21 07:46 UTC</div></div></div>
+    <p class="hint">来源：额度为站方公示 + 人工登记（邀请额度由接口核对）；模型与价格为接口实测；可用性为自动探测。手工字段最后核对 <b>2026-12-21</b>。</p>
+  </section>
+
+  <section><h2>为什么值得注册</h2><ul class="hl"><li>个人 + 群聊 AI 助手：聊天、行程规划、分摊账单、记忆/日记、共享计划；发信、预订、支付等动作默认先弹卡片等你确认</li><li>网页 + iPhone / iPad / Mac 多端可用（App 上架状态以官网为准）；可连接 Gmail、Calendar、Outlook、Slack 等账号，电话功能目前限美国 / 加拿大号码</li><li>站方条款明确免费：没有内购和广告；Momo Token 是每周赠送的站内额度，不能购买、出售或兑换，站方可能调整额度和奖励</li><li>每周一 00:00（你所在时区）刷新 5000 万 Token，未用完不累积；聊天、定时任务、群聊和小镇都会消耗 Token</li><li>邀请朋友：对方通过你的链接加入并开始聊天后，双方各得 5000 万 Token，每周最多 20 位；邀请和反馈得到的 Token 不过期，先用每周额度再用奖励余额</li><li>维护者实测底层模型为 opus-5.5；站方隐私政策写明回复由 Anthropic（Claude）与 Microsoft（Azure OpenAI）处理，没有公开具体版本</li><li>没有公开 API Key 或 OpenAI / Anthropic 兼容端点，不能直接接 Claude Code / Codex；入口是邀请链接，16 岁以上可用 Apple / Google / 邮箱验证码注册</li></ul></section>
+  
+  <section><h2>注册要求</h2><ul class="hl"><li>年满 16 岁；注册需同意服务条款和隐私政策，并同意由 Anthropic 和 Microsoft 处理你发给 Momo 的内容</li><li>网页或 iPhone / iPad / Mac 都能注册；可用 Apple、Google 或邮箱验证码登录，不强制走邀请链接</li><li>本页邀请链接由邀请接口核验，当前有效期至 2027-01-20；通过它加入并开始聊天后，双方各得 5000 万 Token（每周最多 20 位）</li><li>走邀请链接加入时，站方会显示一次性登录链接，请保存好；后续用同一方式登录</li><li>Momo 仍是 beta 产品，官网有候补名单入口；若注册页显示名额限制，以站方实际放量为准</li></ul></section>
+  <section id="config"><h2>使用方式</h2><p class="hint">Hey Momo 是网页 / 客户端里的个人 AI 助手，没有公开的 API Key、Base URL 或 OpenAI / Anthropic 兼容端点，不能直接接 Claude Code / Codex；本页只把它作为 AI 助手类免费额度收录。</p>
+<ol class="hl"><li>打开本页邀请链接（或直接到 hey-momo.com 注册），确认已满 16 岁；加入时可填姓名和邮箱，普通注册支持 Apple / Google / 邮箱验证码</li><li>邀请链接不是必需，但通过它加入并开始聊天，双方各得 5000 万 Momo Token；每周最多 20 位朋友</li><li>在网页或 iPhone / iPad / Mac 客户端直接聊天使用，无需也不能填 API Key；模型由站方调度</li><li>官网未公开模型版本；维护者实测为 opus-5.5，实际以回答为准</li></ol>
+<p><a class="btn btn-ghost" href="https://hey-momo.com/" target="_blank" rel="noopener">打开入口</a></p></section>
+  <section><h2>如何继续拿额度</h2><ul class="hl"><li>每周额度：每周一 00:00（本地时区）刷新 5000 万 Token，未用完不累积</li><li>邀请：朋友通过你的链接加入并开始聊天后，双方各得 5000 万 Token，每周最多 20 位；邀请奖励不过期，先用每周额度</li><li>反馈：给回答点赞或点踩并写下说明，每次可得 500 万 Token（站方审核；重复或无效反馈可能被收回）</li><li>默契：每升一级，每周 Token 永久 +1000 万；等级进度在站内「默契」页查看</li><li>条款写明 Momo Token 不能购买、出售或兑换，站方可以调整额度和奖励规则</li></ul></section>
+  <section><h2>⚠️ 使用前必读</h2><ul class="hl"><li>不是编程 API / 中转：没有公开 API Key，也没有 OpenAI / Anthropic 兼容端点，不能填进 Claude Code / Codex；只能在 Momo 网页 / 客户端里用</li><li>Token 是站内额度，与美元没有换算关系，本页按 M Momo Token 单列并排除在跨站美元合计之外；50M 是每周额度，不能当成 API 美元额度</li><li>周额度周一 00:00 本地时区刷新且不累积；邀请 / 反馈奖励不过期，先用周额度；邀请到账条件是朋友加入并开始聊天，且有每周 20 人上限</li><li>官网没有公开模型清单 / 版本，只写明 Anthropic（Claude）与 Microsoft（Azure OpenAI）；opus-5.5 是维护者实测，不是官方承诺，模型可能随时切换</li><li>beta 产品，额度、奖励和功能可能调整；条款明确 Momo Token 不能买卖或兑换</li><li>Momo 可连接 Gmail、Calendar、Outlook、Slack 等第三方账号并在授权后执行操作，使用前自行确认授权范围；不要把敏感信息交给 AI</li><li>邀请 / 反馈奖励有自动审核与收回机制，刷奖励会被站方审核并收回</li></ul></section>
+  
+  
+  <section><h2>官方渠道</h2><ul class="hl"><li>支持邮箱：support@hey-momo.com</li><li>支持页：https://hey-momo.com/support.html</li><li>官网：https://hey-momo.com</li></ul></section>
+
+  
+
+  <section><h2>常见问题</h2>
+    <details><summary>Hey Momo 能接 Claude Code 或 Codex 吗？</summary><p>不能直接接。它是网页 / App 里的个人 AI 助手，没有公开 API Key、Base URL 或 OpenAI / Anthropic 兼容端点；本页只把它作为 AI 助手类免费额度收录。</p></details>
+    <details><summary>Momo Token 怎么算？</summary><p>每周一 00:00（本地时区）刷新 5000 万 Token，未用完不累积；邀请朋友加入并开始聊天后双方各得 5000 万（每周最多 20 位）；点赞或点踩并写说明每次可得 500 万；默契每升一级每周永久 +1000 万。邀请 / 反馈奖励不过期，先用每周额度。</p></details>
+    <details><summary>Momo 用的是什么模型？</summary><p>站方未公开模型列表；隐私政策写明使用 Anthropic（Claude）和 Microsoft（Azure OpenAI），电话语音用 OpenAI、图片用 Google Gemini。维护者实测为 opus-5.5，后续可能调整。</p></details>
+    <details><summary>必须用邀请链接注册吗？</summary><p>不必须。16 岁以上可在网页或 iPhone / iPad / Mac 用 Apple、Google 或邮箱验证码注册；但通过本页邀请链接加入并开始聊天，双方各得 5000 万 Token。本页链接当前有效期至 2027-01-20。</p></details>
+  </section>
+
+  <section><h2>其它福利站</h2>
+    <p class="hint">额度用完了就换一家，各站额度互不影响。</p>
+    <ul class="hl"><li><a href="../docode/">DoCode</a> — New API 中转站 · 注册送 50 站内刀，注册时填邀请码 1Qof 再加 250，首日 300 刀，Claude 与 GPT 都在架上</li><li><a href="../dtmaas/">蚂蚁数科 MaaS</a> — 蚂蚁数科官方大模型平台（DTMaaS）· 新用户免费领 1000 Credits，邀请双方各得 2000 Credits；OpenAI / Anthropic 双协议可接 Claude Code / Codex，模型以国产为主</li><li><a href="../agentrouter/">AgentRouter</a> — AI Coding 公益站 · 注册即送额度，签到每日续命</li><li><a href="../redapi/">Redapi</a> — Sub2API 统一 AI 网关 · 注册送 $50，OpenAI / Anthropic 双协议，Claude Code、Codex 可直接接入</li><li><a href="../xingchi/">星驰管家</a> — Telegram AI Coding 福利站 · 注册送 $1,000，首签 $300，首日合计 $1,300</li><li><a href="../api520/">熊猫API</a> — New API 付费中转站 · 注册送 100 额度、本页邀请再送 100，151 个模型（Claude Opus 4.6~5 / GPT-6 / Gemini 3.x）按量按次混排</li><li><a href="../hajimi/">哈吉米 API</a> — New API 中转站 · 每日签到 + 邀请奖励双通道，Claude / GPT / 国模 分组建 Key，Claude Code 与 Codex 都能直连</li><li><a href="../dahanxingbang/">大汉 API</a> — New API 福利站 · 邮箱注册 + 每日签到续命，Anthropic / OpenAI 双协议直连；模型清单与倍率要登录后台才看得到</li><li><a href="../supxh/">肖恩AI</a> — 免费大模型API · 注册送5000额度，每日签到1000~3000，邀请双方各得2000</li><li><a href="../api456/">api456.me</a> — New API 中转站 · 注册送$20，每日签到，支持 OpenAI 协议</li><li><a href="../matrix/">Matrix</a> — 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000</li><li><a href="../aaawinn/">Long的AI</a> — New API 中转站 · 白嫖分组全部免费、费用 0 元，GitHub 账号满 120 天可注册，GPT 系模型走 Anthropic 协议</li><li><a href="../hcnsec/">新疆幻城网安</a> — New API 公益网关 · 系统名「新疆幻城网安科技公益大模型安全网关」，签到 + 任务 + 邀请都能拿额度，注册即送 30000 站内$，免费分组里有标价 0 元一次的模型</li></ul>
+  </section>
+<script>
+document.querySelectorAll('.copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    navigator.clipboard.writeText(btn.previousElementSibling.innerText).then(function () {
+      btn.textContent = '已复制 ✓';
+      setTimeout(function () { btn.textContent = '复制配置'; }, 1800);
+    });
+  });
+});
+</script>
+  <footer>
+    <ul>
+      <li>本页注册链接为<strong>邀请链接</strong>，通过它注册双方都会获得站点发放的额度，不影响你的注册流程。</li>
+      <li>本站只做信息聚合，与各站点无隶属关系，不代收费用、不承诺可用性；公益站可能随时改规则或关站。</li>
+      <li>请勿把生产密钥、隐私数据、企业代码交给来源不明的中转服务；重要项目请使用官方 API。</li>
+      <li>请遵守各站点与上游服务商条款，禁止批量注册、刷量、转售额度。</li>
+    </ul>
+    <p class="hint"><a href="../../api/">开放 API</a> · 站点与状态数据，脚本 / 其他导航站可直接读取</p>
+    <p>数据快照时间：2026-12-21 06:04 UTC · 由 <a href="https://github.com/Q-shuang-dot/ai-coding-welfare">github.com/Q-shuang-dot/ai-coding-welfare</a> 自动生成</p>
+  </footer>
+</div>
+</body>
+</html>

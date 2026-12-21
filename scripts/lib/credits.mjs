@@ -24,7 +24,7 @@ const num = (v) => (Number.isFinite(Number(v)) && Number(v) > 0 ? Number(v) : nu
 
 export const DEFAULT_UNIT = 'usd';
 
-export const KNOWN_UNITS = ['usd', 'point', 'site-usd', 'credit', 'free'];
+export const KNOWN_UNITS = ['usd', 'point', 'site-usd', 'credit', 'm-token', 'free'];
 
 export function creditPlan(site, snap) {
   const c = site?.credits ?? {};

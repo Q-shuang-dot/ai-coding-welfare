@@ -5,8 +5,8 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集 · 每日签到领福利</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-13%20%E4%B8%AA-blue" alt="收录福利站">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F13-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241300-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--21%2006.04%20UTC-informational" alt="数据更新">
 </p>
@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode 注册</b></a> ·
   <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>蚂蚁数科 MaaS 注册</b></a> ·
+  <a href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw"><b>Hey Momo 注册</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi 注册</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 注册</b></a> ·
@@ -38,12 +39,13 @@
 
 ## 🚀 一分钟上车（福利站）
 
-> 下表以第三方中转 / 公益站为主，也收录官方平台的免费额度；本仓库只做信息聚合。
+> 下表以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。
 
 | 站点 | 状态 | 首日可得 | 之后每天 | 兼容协议 | 注册 | 邀请码 | 备注 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
 | **蚂蚁数科 MaaS** 💳 | 🟢 在线 | **3000 积分** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">点此注册 →</a> | `QMYCGMZK` | 邀请链接 / 推荐码 QMYCGMZK；新用户 24 小时内绑定，双方各得 2000 Credits |
+| **Hey Momo** | 🟢 在线 | **≈100M Momo Token** | — | Momo 网页 / App（无 API） | <a href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw" target="_blank" rel="noopener">点此注册 →</a> | — | 个人 AI 助手 / 无 API；每周 5000 万 Token，邀请双方各 5000 万，实测 opus-5.5 |
 | **AgentRouter** 🔥 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> | — | 额度没到账先退出重登一次 |
 | **Redapi** | 🟢 在线 | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> | — | 进群：894796942绑定账号送50$ |
 | **星驰管家** | 🟢 在线 | **$1300** | $300/天 | 仅 gpt-6.1-sol（倍率 0.5） | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">点此注册 →</a> | — | — |
@@ -60,7 +62,7 @@
 >
 > 「邀请码」列写了码的站（DoCode `1Qof`、蚂蚁数科 MaaS `QMYCGMZK`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
-> 6 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
+> 6 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，Hey Momo 另发 ≈100M Momo Token，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 >
 > 🟡 有 4 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 >
@@ -343,6 +345,84 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 
 ---
 
+<a id="site-heymomo"></a>
+<details><summary><b>🟢 Hey Momo</b></summary>
+
+> 个人 / 群聊 AI 助手（网页 + iPhone / iPad / Mac）· 每周 5000 万 Momo Token，邀请双方各得 5000 万；维护者实测 opus-5.5，无公开 API
+
+> 📝 个人 AI 助手 / 无 API；每周 5000 万 Token，邀请双方各 5000 万，实测 opus-5.5
+
+<a href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-Hey%20Momo-brightgreen?style=for-the-badge" alt="注册 Hey Momo"></a>
+
+**为什么值得注册**
+
+- 个人 + 群聊 AI 助手：聊天、行程规划、分摊账单、记忆/日记、共享计划；发信、预订、支付等动作默认先弹卡片等你确认
+- 网页 + iPhone / iPad / Mac 多端可用（App 上架状态以官网为准）；可连接 Gmail、Calendar、Outlook、Slack 等账号，电话功能目前限美国 / 加拿大号码
+- 站方条款明确免费：没有内购和广告；Momo Token 是每周赠送的站内额度，不能购买、出售或兑换，站方可能调整额度和奖励
+- 每周一 00:00（你所在时区）刷新 5000 万 Token，未用完不累积；聊天、定时任务、群聊和小镇都会消耗 Token
+- 邀请朋友：对方通过你的链接加入并开始聊天后，双方各得 5000 万 Token，每周最多 20 位；邀请和反馈得到的 Token 不过期，先用每周额度再用奖励余额
+- 维护者实测底层模型为 opus-5.5；站方隐私政策写明回复由 Anthropic（Claude）与 Microsoft（Azure OpenAI）处理，没有公开具体版本
+- 没有公开 API Key 或 OpenAI / Anthropic 兼容端点，不能直接接 Claude Code / Codex；入口是邀请链接，16 岁以上可用 Apple / Google / 邮箱验证码注册
+
+**能拿多少额度**
+
+- 注册即送：**50M Momo Token**
+- 从本页邀请链接注册额外：**50M Momo Token**
+- 首日合计：**≈100M Momo Token**　（注册 50M Momo Token + 本页邀请 50M Momo Token）
+
+**实时数据**（自动抓取站点公开接口）
+
+- 接口延迟：3798 ms
+
+> 站方隐私政策写明，回复由 Anthropic（Claude）和 Microsoft（Azure OpenAI）的模型生成；电话语音使用 OpenAI，图片使用 Google Gemini。官网没有公开具体模型版本或可选模型列表。维护者实测底层模型为 opus-5.5（2026-12-21），仅代表当时体验，站方可能随时调整，不能视为官方承诺。
+
+**注册要求**
+
+- 年满 16 岁；注册需同意服务条款和隐私政策，并同意由 Anthropic 和 Microsoft 处理你发给 Momo 的内容
+- 网页或 iPhone / iPad / Mac 都能注册；可用 Apple、Google 或邮箱验证码登录，不强制走邀请链接
+- 本页邀请链接由邀请接口核验，当前有效期至 2027-01-20；通过它加入并开始聊天后，双方各得 5000 万 Token（每周最多 20 位）
+- 走邀请链接加入时，站方会显示一次性登录链接，请保存好；后续用同一方式登录
+- Momo 仍是 beta 产品，官网有候补名单入口；若注册页显示名额限制，以站方实际放量为准
+
+**使用方式**
+
+> Hey Momo 是网页 / 客户端里的个人 AI 助手，没有公开的 API Key、Base URL 或 OpenAI / Anthropic 兼容端点，不能直接接 Claude Code / Codex；本页只把它作为 AI 助手类免费额度收录。
+
+1. 打开本页邀请链接（或直接到 hey-momo.com 注册），确认已满 16 岁；加入时可填姓名和邮箱，普通注册支持 Apple / Google / 邮箱验证码
+2. 邀请链接不是必需，但通过它加入并开始聊天，双方各得 5000 万 Momo Token；每周最多 20 位朋友
+3. 在网页或 iPhone / iPad / Mac 客户端直接聊天使用，无需也不能填 API Key；模型由站方调度
+4. 官网未公开模型版本；维护者实测为 opus-5.5，实际以回答为准
+
+入口：<https://hey-momo.com/>
+
+**如何继续拿额度**
+
+- 每周额度：每周一 00:00（本地时区）刷新 5000 万 Token，未用完不累积
+- 邀请：朋友通过你的链接加入并开始聊天后，双方各得 5000 万 Token，每周最多 20 位；邀请奖励不过期，先用每周额度
+- 反馈：给回答点赞或点踩并写下说明，每次可得 500 万 Token（站方审核；重复或无效反馈可能被收回）
+- 默契：每升一级，每周 Token 永久 +1000 万；等级进度在站内「默契」页查看
+- 条款写明 Momo Token 不能购买、出售或兑换，站方可以调整额度和奖励规则
+
+**⚠️ 使用前必读**
+
+- 不是编程 API / 中转：没有公开 API Key，也没有 OpenAI / Anthropic 兼容端点，不能填进 Claude Code / Codex；只能在 Momo 网页 / 客户端里用
+- Token 是站内额度，与美元没有换算关系，本页按 M Momo Token 单列并排除在跨站美元合计之外；50M 是每周额度，不能当成 API 美元额度
+- 周额度周一 00:00 本地时区刷新且不累积；邀请 / 反馈奖励不过期，先用周额度；邀请到账条件是朋友加入并开始聊天，且有每周 20 人上限
+- 官网没有公开模型清单 / 版本，只写明 Anthropic（Claude）与 Microsoft（Azure OpenAI）；opus-5.5 是维护者实测，不是官方承诺，模型可能随时切换
+- beta 产品，额度、奖励和功能可能调整；条款明确 Momo Token 不能买卖或兑换
+- Momo 可连接 Gmail、Calendar、Outlook、Slack 等第三方账号并在授权后执行操作，使用前自行确认授权范围；不要把敏感信息交给 AI
+- 邀请 / 反馈奖励有自动审核与收回机制，刷奖励会被站方审核并收回
+
+**官方渠道**
+
+- 支持邮箱：support@hey-momo.com
+- 支持页：https://hey-momo.com/support.html
+- 官网：https://hey-momo.com
+
+</details>
+
+---
+
 <a id="site-agentrouter"></a>
 <details open><summary><b>🟢 AgentRouter 🔥</b></summary>
 
@@ -368,7 +448,7 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 987 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
+- ⚠ 接口已连续 989 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20261016-861e4557`
 - 邀请他人可得：**$50**
@@ -626,7 +706,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 765 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
+- ⚠ 接口已连续 766 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
 - 站点名称：**星驰管家**
 - 每日签到：✅
 - 登录方式：Telegram
@@ -645,7 +725,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - 通过本页 Telegram 邀请链接启动 @xingchi66bot。
 - 注册送 $1,000；每日签到额度按站内规则领取。
 
-**接入配置**
+**使用方式**
 
 > 在 Telegram 机器人内完成注册并查看 API Base URL、Key 与客户端配置；此处不预设未公开的接入地址。
 
@@ -653,7 +733,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 2. 在机器人内按提示注册，核对赠送额度并完成每日签到。
 3. 从机器人内获取 API Base URL 和 Key；模型选择 gpt-6.1-sol。
 
-控制台入口：<https://t.me/xingchi66bot?start=inv_8672125617>
+入口：<https://t.me/xingchi66bot?start=inv_8672125617>
 
 **如何继续拿额度**
 
@@ -999,7 +1079,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 177 小时没抓到新数据，下列信息为 `2026-12-13 21:34 UTC` 的快照
+- ⚠ 接口已连续 178 小时没抓到新数据，下列信息为 `2026-12-13 21:34 UTC` 的快照
 - 站点名称：**哈吉米 API**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
@@ -1518,7 +1598,7 @@ curl -s https://api456.me/v1/chat/completions \
 - 被邀请者注册即得 600 获赠积分，不要求先实名；2,000 积分的实名奖励要自己去钱包页领取
 - 同一用户 / 同一实名主体只能领一次实名奖励；异常注册、重复绑定邀请关系不发奖
 
-**接入配置**
+**使用方式**
 
 > 官方文档把网关地址写成占位符「<Matrix 网关地址>/v1」，并注明当前地址只显示在登录后的 API Key 详情页，本页不做猜测。
 
@@ -1526,7 +1606,7 @@ curl -s https://api456.me/v1/chat/completions \
 2. 进入控制台「API Key」新建一把 Key：Token 以 mat- 开头且只显示一次，复制好；同一页面能看到当前网关地址
 3. 客户端里填 Base URL = 网关地址 + /v1、API Key = 刚复制的 mat- Key，模型名到控制台「模型列表」页确认
 
-控制台入口：<https://matrix.mzsjai.com/app/apikey>
+入口：<https://matrix.mzsjai.com/app/apikey>
 
 **如何继续拿额度**
 
@@ -1576,7 +1656,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 840 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
+- ⚠ 接口已连续 841 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
 - 站点名称：**Long的AI**
 - 面板版本：`v0.0.0`
 - 每日签到：❌

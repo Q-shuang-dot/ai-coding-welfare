@@ -5,8 +5,8 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--21%2006.04%20UTC-informational" alt="Data updated">
 </p>
@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode sign up</b></a> ·
   <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>Ant Digital MaaS (DTMaaS) sign up</b></a> ·
+  <a href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw"><b>Hey Momo sign up</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter sign up</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi sign up</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 sign up</b></a> ·
@@ -38,12 +39,13 @@
 
 ## 🚀 Get started in a minute
 
-> The table below lists third-party relays, community services and official platforms offering free credit. This repo only aggregates information.
+> The table below lists third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.
 
 | Service | Status | First day | After that | Protocols | Sign up | Invite code | Notes |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **Ant Digital MaaS (DTMaaS)** 💳 | 🟢 Online | **3000 pts** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">Sign up →</a> | `QMYCGMZK` | Referral link / code QMYCGMZK; bind within 24 hours of signing up, both sides get 2000 Credits |
+| **Hey Momo** | 🟢 Online | **≈100M Momo Tokens** | — | Momo web / app (no API) | <a href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw" target="_blank" rel="noopener">Sign up →</a> | — | Personal AI assistant with no API; 50M Tokens weekly, 50M each via invite, measured on opus-5.5 |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **星驰管家** | 🟢 Online | **$1300** | $300/day | gpt-6.1-sol only (ratio 0.5) | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -60,7 +62,7 @@
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, Ant Digital MaaS (DTMaaS) `QMYCGMZK`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Ant Digital MaaS (DTMaaS) separately credits 3000 pts, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Ant Digital MaaS (DTMaaS) separately credits 3000 pts, Hey Momo separately credits ≈100M Momo Tokens, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 4 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
@@ -333,6 +335,84 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 
 ---
 
+<a id="site-heymomo"></a>
+<details><summary><b>🟢 Hey Momo</b></summary>
+
+> Personal and group-chat AI assistant (web + iPhone / iPad / Mac) · 50M Momo Tokens every week, 50M each when a friend joins via your link; maintainer-tested on opus-5.5, with no public API
+
+> 📝 Personal AI assistant with no API; 50M Tokens weekly, 50M each via invite, measured on opus-5.5
+
+<a href="https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Hey%20Momo-brightgreen?style=for-the-badge" alt="Sign up for Hey Momo"></a>
+
+**Why sign up**
+
+- A personal and group-chat AI assistant: chat, trip planning, bill splitting, memory/diary and shared plans; emails, bookings and payments wait for your approval card by default
+- Available on the web and iPhone / iPad / Mac (app availability subject to the official site); can connect Gmail, Calendar, Outlook, Slack and more; phone calls currently cover US / Canada numbers
+- Explicitly free in the terms: no in-app purchases and no ads; Momo Tokens are a free weekly in-app allowance that cannot be bought, sold or exchanged, and the site may change allowances or rewards
+- 50M Tokens refresh every Monday at 00:00 in your local time zone and unused weekly Tokens do not roll over; chat, scheduled tasks, group chats and Momo Town all consume Tokens
+- Invite friends: after they join through your link and start chatting, you both get 50M Tokens, up to 20 friends per week. Invite and feedback Tokens never expire and are used after the weekly allowance
+- The maintainer measured the underlying model as opus-5.5; the privacy policy says replies are processed by Anthropic (Claude) and Microsoft (Azure OpenAI), without publishing a specific version
+- No public API key or OpenAI / Anthropic-compatible endpoint, so it cannot be plugged into Claude Code / Codex; entry is an invite link, and anyone 16+ can sign up with Apple, Google or an email code
+
+**How much you get**
+
+- Signup bonus: **50M Momo Tokens**
+- Extra via this page's invite link: **50M Momo Tokens**
+- First day total: **≈100M Momo Tokens** (signup 50M Momo Tokens + this page's invite 50M Momo Tokens)
+
+**Live data** (scraped from public APIs)
+
+- API latency: 3798 ms
+
+> The privacy policy says replies are generated by models from Anthropic (Claude) and Microsoft (Azure OpenAI); phone voice uses OpenAI and images use Google Gemini. The official site publishes no specific model version or selectable model list. The maintainer measured the underlying model as opus-5.5 on 2026-12-21; this reflects that point in time, may change at any time, and is not an official commitment.
+
+**Signup requirements**
+
+- You must be 16 or older; signup requires accepting the Terms and Privacy Policy and allowing Anthropic and Microsoft to process what you send Momo
+- You can sign up on the web or iPhone / iPad / Mac with Apple, Google or an email code; an invite link is not required
+- This page's invite link is verified by the invite API and currently expires on 2027-01-20; joining through it and starting to chat gives both sides 50M Tokens, up to 20 friends per week
+- When joining through an invite link, the site shows a one-time sign-in link; save it and use the same method on other devices
+- Momo is still a beta product and the official site has a waitlist entry; if the signup page shows a capacity limit, follow the site's actual availability
+
+**How to use**
+
+> Hey Momo is a personal AI assistant inside its web and native apps. It exposes no public API key, Base URL or OpenAI / Anthropic-compatible endpoint, so it cannot connect directly to Claude Code / Codex; this page lists it only as a free AI-assistant allowance.
+
+1. Open this page's invite link (or sign up at hey-momo.com) and confirm you are 16+; the invite flow asks for a name and email, while regular signup supports Apple, Google or an email code
+2. The invite link is optional; once a friend joins through it and starts chatting, you both get 50M Momo Tokens, up to 20 friends per week
+3. Use it directly in the web app or the iPhone / iPad / Mac app; no API key is needed or accepted, and the site routes the model
+4. The site does not publish a model version; the maintainer measured opus-5.5, and actual responses may change
+
+Entry: <https://hey-momo.com/>
+
+**How to keep earning credits**
+
+- Weekly allowance: 50M Tokens refresh every Monday at 00:00 in your local time zone; unused weekly Tokens do not roll over
+- Referrals: after a friend joins through your link and starts chatting, both sides get 50M Tokens, up to 20 friends per week; referral Tokens never expire and are used after the weekly allowance
+- Feedback: like or dislike an answer with a written explanation for 5M Tokens each time (subject to site review; repeated or invalid feedback may be revoked)
+- Rapport: each level permanently adds 10M Tokens per week; progress is shown on the site's Rapport page
+- The Terms state that Momo Tokens cannot be bought, sold or exchanged, and the site may change allowances and reward rules
+
+**⚠️ Read before use**
+
+- Not a coding API or relay: there is no public API key and no OpenAI / Anthropic-compatible endpoint, so it cannot be entered into Claude Code / Codex; it is used only inside Momo's web or native apps
+- Tokens are an in-app allowance with no USD conversion; this page lists them as M Momo Tokens and excludes them from the cross-site USD total. 50M is a weekly allowance, not an API dollar balance
+- Weekly Tokens refresh every Monday at 00:00 local time and do not roll over; invite and feedback Tokens never expire and are used after the weekly allowance; invite rewards require the friend to join and start chatting, with a 20-friend weekly cap
+- The official site publishes no model list or version and only names Anthropic (Claude) and Microsoft (Azure OpenAI); opus-5.5 is a maintainer measurement, not an official commitment, and the model may change at any time
+- A beta product: allowances, rewards and features may change; the Terms explicitly say Momo Tokens cannot be bought, sold or exchanged
+- Momo can connect Gmail, Calendar, Outlook, Slack and other third-party accounts and act after authorization; check the granted scope yourself and do not hand sensitive information to an AI
+- Invite and feedback rewards are subject to automatic review and clawback; farming rewards will be reviewed and revoked by the site
+
+**Official channels**
+
+- Support email: support@hey-momo.com
+- Support page: https://hey-momo.com/support.html
+- Official site: https://hey-momo.com
+
+</details>
+
+---
+
 <a id="site-agentrouter"></a>
 <details open><summary><b>🟢 AgentRouter 🔥</b></summary>
 
@@ -356,7 +436,7 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 987 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 989 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261016-861e4557`
 - Referral bonus: **$50**
@@ -602,7 +682,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 765 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 766 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
 - API latency: 1443 ms
@@ -620,7 +700,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - Start @xingchi66bot through this Telegram invite link.
 - $1,000 signup credit; claim the daily check-in credit under the service's rules.
 
-**Client setup**
+**How to use**
 
 > Complete signup in the Telegram bot and retrieve the API Base URL, key and client configuration there; no unpublished endpoint is assumed.
 
@@ -628,7 +708,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 2. Follow the bot's signup steps, verify the credit and claim the daily check-in.
 3. Retrieve the API Base URL and key from the bot; select gpt-6.1-sol.
 
-Console: <https://t.me/xingchi66bot?start=inv_8672125617>
+Entry: <https://t.me/xingchi66bot?start=inv_8672125617>
 
 **How to keep earning credits**
 
@@ -971,7 +1051,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 177 hours; the info below is a snapshot from `2026-12-13 21:34 UTC`
+- ⚠ No fresh API data for 178 hours; the info below is a snapshot from `2026-12-13 21:34 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅
@@ -1459,7 +1539,7 @@ curl -s https://api456.me/v1/chat/completions \
 - The invitee gets 600 gift credit on registration without ID verification; the 2,000 ID-verification reward must be claimed on the wallet page
 - The same user / verified identity can claim the ID reward only once; abnormal registrations and duplicate referral bindings are not rewarded
 
-**Client setup**
+**How to use**
 
 > The official docs write the gateway address as the placeholder "<Matrix gateway address>/v1" and note that the current address is shown only on the API Key detail page after login, so this page does not guess it.
 
@@ -1467,7 +1547,7 @@ curl -s https://api456.me/v1/chat/completions \
 2. In the console's "API Key" section create a key: the token starts with mat- and is shown only once, so copy it; the same page shows the current gateway address
 3. In your client set Base URL = gateway address + /v1 and API Key = the mat- key you just copied; confirm the model name on the console's "Model list" page
 
-Console: <https://matrix.mzsjai.com/app/apikey>
+Entry: <https://matrix.mzsjai.com/app/apikey>
 
 **How to keep earning credits**
 
@@ -1515,7 +1595,7 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 840 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 841 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)

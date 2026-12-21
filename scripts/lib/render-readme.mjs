@@ -220,7 +220,7 @@ function siteSection(site, snap, lang, meta) {
     '',
     [...(copy.register?.requirements ?? []).map((r) => `- ${r}`)].join('\n') || t.requirementsNone,
     '',
-    t.setup,
+    (site.endpoints?.anthropic || site.endpoints?.openai) ? t.setup : t.usage,
     '',
     accessBlock(site, cm, om, lang, copy),
   );
@@ -261,7 +261,7 @@ function accessBlock(site, claude, openai, lang, copy) {
   const out = [];
   if (s.note) out.push(`> ${s.note}`, '');
   if (s.steps?.length) out.push(s.steps.map((x, i) => `${i + 1}. ${x}`).join('\n'));
-  if (s.dashboardUrl) out.push('', t.consoleLink(s.dashboardUrl));
+  if (s.dashboardUrl) out.push('', t.entryLink(s.dashboardUrl));
   return out.join('\n') || t.setupFallback;
 }
 

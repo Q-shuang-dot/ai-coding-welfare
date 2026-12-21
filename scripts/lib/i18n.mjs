@@ -23,6 +23,7 @@ const UNITS = {
     point: { prefix: '', suffix: ' 积分' },
     'site-usd': { prefix: '', suffix: ' 站内刀' },
     credit: { prefix: '', suffix: ' 额度' },
+    'm-token': { prefix: '', suffix: 'M Momo Token' },
     free: { prefix: '', suffix: '' },
   },
   en: {
@@ -30,6 +31,7 @@ const UNITS = {
     point: { prefix: '', suffix: ' pts' },
     'site-usd': { prefix: '', suffix: ' site-USD' },
     credit: { prefix: '', suffix: ' credit' },
+    'm-token': { prefix: '', suffix: 'M Momo Tokens' },
     free: { prefix: '', suffix: '' },
   },
 };
@@ -58,7 +60,7 @@ const en = {
 
   hero: {
     quickTitle: '🚀 Get started in a minute',
-    note: '> The table below lists third-party relays, community services and official platforms offering free credit. This repo only aggregates information.',
+    note: '> The table below lists third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.',
   },
 
   table: {
@@ -128,8 +130,10 @@ const en = {
     requirements: '**Signup requirements**',
     requirementsNone: '- No special requirements',
     setup: '**Client setup**',
+    usage: '**How to use**',
     setupFallback: '> Sign in to your dashboard to find the connection details.',
     consoleLink: (url) => `Console: <${url}>`,
+    entryLink: (url) => `Entry: <${url}>`,
     signupBadge: 'Sign up',
     signupAlt: (name) => `Sign up for ${name}`,
     earnMore: '**How to keep earning credits**',
@@ -352,7 +356,7 @@ const zh = {
 
   hero: {
     quickTitle: '🚀 一分钟上车（福利站）',
-    note: '> 下表以第三方中转 / 公益站为主，也收录官方平台的免费额度；本仓库只做信息聚合。',
+    note: '> 下表以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。',
   },
 
   table: {
@@ -418,8 +422,10 @@ const zh = {
     requirements: '**注册要求**',
     requirementsNone: '- 无特殊限制',
     setup: '**接入配置**',
+    usage: '**使用方式**',
     setupFallback: '> 注册登录后在站内后台查看接入方式。',
     consoleLink: (url) => `控制台入口：<${url}>`,
+    entryLink: (url) => `入口：<${url}>`,
     signupBadge: '立即注册',
     signupAlt: (name) => `注册 ${name}`,
     earnMore: '**如何继续拿额度**',

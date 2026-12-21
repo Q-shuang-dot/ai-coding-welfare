@@ -316,6 +316,174 @@
       }
     },
     {
+      "id": "heymomo",
+      "name": "Hey Momo",
+      "subtitle": "个人 / 群聊 AI 助手（网页 + iPhone / iPad / Mac）· 每周 5000 万 Momo Token，邀请双方各得 5000 万；维护者实测 opus-5.5，无公开 API",
+      "recommended": false,
+      "credits": {
+        "signup": 50,
+        "invite": 50,
+        "dailyCheckin": null,
+        "approx": true,
+        "unit": "m-token"
+      },
+      "signupUrl": "https://hey-momo.com/join/2cAm-Fih68656wK9x20cRtOC8TRYQQ7FTjzTDAMtXcw",
+      "homeUrl": "https://hey-momo.com",
+      "docsUrl": "https://hey-momo.com/support.html",
+      "statusApi": "https://hey-momo.com/robots.txt",
+      "pricingApi": null,
+      "panel": "relay",
+      "mirrors": [],
+      "tags": [
+        "AI 助手",
+        "个人 Agent",
+        "网页 / App",
+        "免费额度",
+        "邀请奖励",
+        "非 API 中转",
+        "opus-5.5（实测）"
+      ],
+      "highlights": [
+        "个人 + 群聊 AI 助手：聊天、行程规划、分摊账单、记忆/日记、共享计划；发信、预订、支付等动作默认先弹卡片等你确认",
+        "网页 + iPhone / iPad / Mac 多端可用（App 上架状态以官网为准）；可连接 Gmail、Calendar、Outlook、Slack 等账号，电话功能目前限美国 / 加拿大号码",
+        "站方条款明确免费：没有内购和广告；Momo Token 是每周赠送的站内额度，不能购买、出售或兑换，站方可能调整额度和奖励",
+        "每周一 00:00（你所在时区）刷新 5000 万 Token，未用完不累积；聊天、定时任务、群聊和小镇都会消耗 Token",
+        "邀请朋友：对方通过你的链接加入并开始聊天后，双方各得 5000 万 Token，每周最多 20 位；邀请和反馈得到的 Token 不过期，先用每周额度再用奖励余额",
+        "维护者实测底层模型为 opus-5.5；站方隐私政策写明回复由 Anthropic（Claude）与 Microsoft（Azure OpenAI）处理，没有公开具体版本",
+        "没有公开 API Key 或 OpenAI / Anthropic 兼容端点，不能直接接 Claude Code / Codex；入口是邀请链接，16 岁以上可用 Apple / Google / 邮箱验证码注册"
+      ],
+      "setup": {
+        "client": "Momo 网页 / App（无 API）",
+        "note": "Hey Momo 是网页 / 客户端里的个人 AI 助手，没有公开的 API Key、Base URL 或 OpenAI / Anthropic 兼容端点，不能直接接 Claude Code / Codex；本页只把它作为 AI 助手类免费额度收录。",
+        "steps": [
+          "打开本页邀请链接（或直接到 hey-momo.com 注册），确认已满 16 岁；加入时可填姓名和邮箱，普通注册支持 Apple / Google / 邮箱验证码",
+          "邀请链接不是必需，但通过它加入并开始聊天，双方各得 5000 万 Momo Token；每周最多 20 位朋友",
+          "在网页或 iPhone / iPad / Mac 客户端直接聊天使用，无需也不能填 API Key；模型由站方调度",
+          "官网未公开模型版本；维护者实测为 opus-5.5，实际以回答为准"
+        ],
+        "dashboardUrl": "https://hey-momo.com/"
+      },
+      "modelsNote": "站方隐私政策写明，回复由 Anthropic（Claude）和 Microsoft（Azure OpenAI）的模型生成；电话语音使用 OpenAI，图片使用 Google Gemini。官网没有公开具体模型版本或可选模型列表。维护者实测底层模型为 opus-5.5（2026-12-21），仅代表当时体验，站方可能随时调整，不能视为官方承诺。",
+      "register": {
+        "methods": [
+          "邀请链接（姓名 + 邮箱）",
+          "Apple 登录",
+          "Google 登录",
+          "邮箱验证码"
+        ],
+        "requirements": [
+          "年满 16 岁；注册需同意服务条款和隐私政策，并同意由 Anthropic 和 Microsoft 处理你发给 Momo 的内容",
+          "网页或 iPhone / iPad / Mac 都能注册；可用 Apple、Google 或邮箱验证码登录，不强制走邀请链接",
+          "本页邀请链接由邀请接口核验，当前有效期至 2027-01-20；通过它加入并开始聊天后，双方各得 5000 万 Token（每周最多 20 位）",
+          "走邀请链接加入时，站方会显示一次性登录链接，请保存好；后续用同一方式登录",
+          "Momo 仍是 beta 产品，官网有候补名单入口；若注册页显示名额限制，以站方实际放量为准"
+        ]
+      },
+      "earnMore": [
+        "每周额度：每周一 00:00（本地时区）刷新 5000 万 Token，未用完不累积",
+        "邀请：朋友通过你的链接加入并开始聊天后，双方各得 5000 万 Token，每周最多 20 位；邀请奖励不过期，先用每周额度",
+        "反馈：给回答点赞或点踩并写下说明，每次可得 500 万 Token（站方审核；重复或无效反馈可能被收回）",
+        "默契：每升一级，每周 Token 永久 +1000 万；等级进度在站内「默契」页查看",
+        "条款写明 Momo Token 不能购买、出售或兑换，站方可以调整额度和奖励规则"
+      ],
+      "caveats": [
+        "不是编程 API / 中转：没有公开 API Key，也没有 OpenAI / Anthropic 兼容端点，不能填进 Claude Code / Codex；只能在 Momo 网页 / 客户端里用",
+        "Token 是站内额度，与美元没有换算关系，本页按 M Momo Token 单列并排除在跨站美元合计之外；50M 是每周额度，不能当成 API 美元额度",
+        "周额度周一 00:00 本地时区刷新且不累积；邀请 / 反馈奖励不过期，先用周额度；邀请到账条件是朋友加入并开始聊天，且有每周 20 人上限",
+        "官网没有公开模型清单 / 版本，只写明 Anthropic（Claude）与 Microsoft（Azure OpenAI）；opus-5.5 是维护者实测，不是官方承诺，模型可能随时切换",
+        "beta 产品，额度、奖励和功能可能调整；条款明确 Momo Token 不能买卖或兑换",
+        "Momo 可连接 Gmail、Calendar、Outlook、Slack 等第三方账号并在授权后执行操作，使用前自行确认授权范围；不要把敏感信息交给 AI",
+        "邀请 / 反馈奖励有自动审核与收回机制，刷奖励会被站方审核并收回"
+      ],
+      "community": [
+        "支持邮箱：support@hey-momo.com",
+        "支持页：https://hey-momo.com/support.html",
+        "官网：https://hey-momo.com"
+      ],
+      "remarks": "个人 AI 助手 / 无 API；每周 5000 万 Token，邀请双方各 5000 万，实测 opus-5.5",
+      "faq": [
+        [
+          "Hey Momo 能接 Claude Code 或 Codex 吗？",
+          "不能直接接。它是网页 / App 里的个人 AI 助手，没有公开 API Key、Base URL 或 OpenAI / Anthropic 兼容端点；本页只把它作为 AI 助手类免费额度收录。"
+        ],
+        [
+          "Momo Token 怎么算？",
+          "每周一 00:00（本地时区）刷新 5000 万 Token，未用完不累积；邀请朋友加入并开始聊天后双方各得 5000 万（每周最多 20 位）；点赞或点踩并写说明每次可得 500 万；默契每升一级每周永久 +1000 万。邀请 / 反馈奖励不过期，先用每周额度。"
+        ],
+        [
+          "Momo 用的是什么模型？",
+          "站方未公开模型列表；隐私政策写明使用 Anthropic（Claude）和 Microsoft（Azure OpenAI），电话语音用 OpenAI、图片用 Google Gemini。维护者实测为 opus-5.5，后续可能调整。"
+        ],
+        [
+          "必须用邀请链接注册吗？",
+          "不必须。16 岁以上可在网页或 iPhone / iPad / Mac 用 Apple、Google 或邮箱验证码注册；但通过本页邀请链接加入并开始聊天，双方各得 5000 万 Token。本页链接当前有效期至 2027-01-20。"
+        ]
+      ],
+      "reviewedAt": "2026-12-21",
+      "en": {
+        "name": "Hey Momo",
+        "subtitle": "Personal and group-chat AI assistant (web + iPhone / iPad / Mac) · 50M Momo Tokens every week, 50M each when a friend joins via your link; maintainer-tested on opus-5.5, with no public API",
+        "highlights": [
+          "A personal and group-chat AI assistant: chat, trip planning, bill splitting, memory/diary and shared plans; emails, bookings and payments wait for your approval card by default",
+          "Available on the web and iPhone / iPad / Mac (app availability subject to the official site); can connect Gmail, Calendar, Outlook, Slack and more; phone calls currently cover US / Canada numbers",
+          "Explicitly free in the terms: no in-app purchases and no ads; Momo Tokens are a free weekly in-app allowance that cannot be bought, sold or exchanged, and the site may change allowances or rewards",
+          "50M Tokens refresh every Monday at 00:00 in your local time zone and unused weekly Tokens do not roll over; chat, scheduled tasks, group chats and Momo Town all consume Tokens",
+          "Invite friends: after they join through your link and start chatting, you both get 50M Tokens, up to 20 friends per week. Invite and feedback Tokens never expire and are used after the weekly allowance",
+          "The maintainer measured the underlying model as opus-5.5; the privacy policy says replies are processed by Anthropic (Claude) and Microsoft (Azure OpenAI), without publishing a specific version",
+          "No public API key or OpenAI / Anthropic-compatible endpoint, so it cannot be plugged into Claude Code / Codex; entry is an invite link, and anyone 16+ can sign up with Apple, Google or an email code"
+        ],
+        "setup": {
+          "client": "Momo web / app (no API)",
+          "note": "Hey Momo is a personal AI assistant inside its web and native apps. It exposes no public API key, Base URL or OpenAI / Anthropic-compatible endpoint, so it cannot connect directly to Claude Code / Codex; this page lists it only as a free AI-assistant allowance.",
+          "steps": [
+            "Open this page's invite link (or sign up at hey-momo.com) and confirm you are 16+; the invite flow asks for a name and email, while regular signup supports Apple, Google or an email code",
+            "The invite link is optional; once a friend joins through it and starts chatting, you both get 50M Momo Tokens, up to 20 friends per week",
+            "Use it directly in the web app or the iPhone / iPad / Mac app; no API key is needed or accepted, and the site routes the model",
+            "The site does not publish a model version; the maintainer measured opus-5.5, and actual responses may change"
+          ],
+          "dashboardUrl": "https://hey-momo.com/"
+        },
+        "modelsNote": "The privacy policy says replies are generated by models from Anthropic (Claude) and Microsoft (Azure OpenAI); phone voice uses OpenAI and images use Google Gemini. The official site publishes no specific model version or selectable model list. The maintainer measured the underlying model as opus-5.5 on 2026-12-21; this reflects that point in time, may change at any time, and is not an official commitment.",
+        "register": {
+          "methods": [
+            "Invite link (name + email)",
+            "Apple sign-in",
+            "Google sign-in",
+            "Email code"
+          ],
+          "requirements": [
+            "You must be 16 or older; signup requires accepting the Terms and Privacy Policy and allowing Anthropic and Microsoft to process what you send Momo",
+            "You can sign up on the web or iPhone / iPad / Mac with Apple, Google or an email code; an invite link is not required",
+            "This page's invite link is verified by the invite API and currently expires on 2027-01-20; joining through it and starting to chat gives both sides 50M Tokens, up to 20 friends per week",
+            "When joining through an invite link, the site shows a one-time sign-in link; save it and use the same method on other devices",
+            "Momo is still a beta product and the official site has a waitlist entry; if the signup page shows a capacity limit, follow the site's actual availability"
+          ]
+        },
+        "earnMore": [
+          "Weekly allowance: 50M Tokens refresh every Monday at 00:00 in your local time zone; unused weekly Tokens do not roll over",
+          "Referrals: after a friend joins through your link and starts chatting, both sides get 50M Tokens, up to 20 friends per week; referral Tokens never expire and are used after the weekly allowance",
+          "Feedback: like or dislike an answer with a written explanation for 5M Tokens each time (subject to site review; repeated or invalid feedback may be revoked)",
+          "Rapport: each level permanently adds 10M Tokens per week; progress is shown on the site's Rapport page",
+          "The Terms state that Momo Tokens cannot be bought, sold or exchanged, and the site may change allowances and reward rules"
+        ],
+        "caveats": [
+          "Not a coding API or relay: there is no public API key and no OpenAI / Anthropic-compatible endpoint, so it cannot be entered into Claude Code / Codex; it is used only inside Momo's web or native apps",
+          "Tokens are an in-app allowance with no USD conversion; this page lists them as M Momo Tokens and excludes them from the cross-site USD total. 50M is a weekly allowance, not an API dollar balance",
+          "Weekly Tokens refresh every Monday at 00:00 local time and do not roll over; invite and feedback Tokens never expire and are used after the weekly allowance; invite rewards require the friend to join and start chatting, with a 20-friend weekly cap",
+          "The official site publishes no model list or version and only names Anthropic (Claude) and Microsoft (Azure OpenAI); opus-5.5 is a maintainer measurement, not an official commitment, and the model may change at any time",
+          "A beta product: allowances, rewards and features may change; the Terms explicitly say Momo Tokens cannot be bought, sold or exchanged",
+          "Momo can connect Gmail, Calendar, Outlook, Slack and other third-party accounts and act after authorization; check the granted scope yourself and do not hand sensitive information to an AI",
+          "Invite and feedback rewards are subject to automatic review and clawback; farming rewards will be reviewed and revoked by the site"
+        ],
+        "community": [
+          "Support email: support@hey-momo.com",
+          "Support page: https://hey-momo.com/support.html",
+          "Official site: https://hey-momo.com"
+        ],
+        "remarks": "Personal AI assistant with no API; 50M Tokens weekly, 50M each via invite, measured on opus-5.5"
+      }
+    },
+    {
       "id": "agentrouter",
       "name": "AgentRouter",
       "subtitle": "AI Coding 公益站 · 注册即送额度，签到每日续命",
