@@ -5,8 +5,8 @@
 <p align="center">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集 · 每日签到领福利</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F14-orange" alt="在线">
+  <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-13%20%E4%B8%AA-blue" alt="收录福利站">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F13-brightgreen" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241300-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--21%2006.01%20UTC-informational" alt="数据更新">
 </p>
@@ -23,7 +23,6 @@
   <a href="https://free.supxh.xin/register?code=MVU8GX"><b>肖恩AI 注册</b></a> ·
   <a href="https://api456.me/register?aff=zmza"><b>api456.me 注册</b></a> ·
   <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix 注册</b></a> ·
-  <a href="https://seekai.cc/sign-up?aff=dDJy"><b>SeekAi 注册</b></a> ·
   <a href="https://aaawinn.xyz/sign-up?aff=ijFL"><b>Long的AI 注册</b></a> ·
   <a href="https://api.hcnsec.cn/sign-up?aff=3J8z"><b>新疆幻城网安 注册</b></a>
 </p>
@@ -54,17 +53,16 @@
 | **肖恩AI** | 🟢 在线 | **≈14000 积分** | ≈2000 积分/天 | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a> | `MVU8GX` | 仅 QQ 邮箱；邀请码填 MVU8GX 多 5000 |
 | **api456.me** | 🟢 在线 | **$50** | $10/天 | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a> | `zmza` | 只能 GitHub 登录；额度进后台核对 |
 | **Matrix** | 🟢 在线 | **2600 积分** | — | OpenAI 兼容 | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">点此注册 →</a> | — | 无 Anthropic 协议，Claude Code 不能直连 |
-| **SeekAi** | 🔴 异常 | 站内公示 | 支持签到 | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">点此注册 →</a> | `dDJy` | 站点 526 异常中，先用备用注册 |
 | **Long的AI** | 🟢 在线 | 免费 | 无签到 | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a> | `ijFL` | GitHub 账号需满 120 天 |
 | **新疆幻城网安** | 🟢 在线 | **30000 站内刀** | 支持签到 | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">点此注册 →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
 
 > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-21 06:01 UTC`。
 >
-> 「邀请码」列写了码的站（DoCode `1Qof`、蚂蚁数科 MaaS `QMYCGMZK`、肖恩AI `MVU8GX`、api456.me `zmza`、SeekAi `dDJy`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
+> 「邀请码」列写了码的站（DoCode `1Qof`、蚂蚁数科 MaaS `QMYCGMZK`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
-> 7 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
+> 6 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 >
-> 🟡 有 5 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
+> 🟡 有 4 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 >
 💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。
 
@@ -1556,108 +1554,6 @@ curl -s https://api456.me/v1/chat/completions \
 
 ---
 
-<a id="site-seekai"></a>
-<details><summary><b>🔴 SeekAi</b></summary>
-
-> New API 中转站 · 注册送额度，签到与邀请持续续命，支持 Claude Code / Codex / Cursor
-
-> 📝 站点 526 异常中，先用备用注册
-
-<a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-SeekAi-brightgreen?style=for-the-badge" alt="注册 SeekAi"></a>
-
-**为什么值得注册**
-
-- 新用户注册即送可用余额，站方称默认额度足够免费用半年，邀请人与被邀请人都有奖励
-- 每日签到已开启，登录后台点签到即可持续续命
-- 支持邮箱密码、GitHub、Telegram 三种登录方式，注册需要邮箱验证码并通过 Cloudflare Turnstile 人机校验
-- OpenAI 兼容协议直连 Claude Code / Codex / Cursor / Cherry Studio 等主流客户端
-
-**实时数据**（自动抓取站点公开接口）
-
-- ⚠ 接口已连续 194 小时没抓到新数据，下列信息为 `2026-12-13 04:25 UTC` 的快照
-- 站点名称：**SeekAi**
-- 面板版本：`v1.0.0-rc.52`
-- 每日签到：✅
-- 开放注册：✅
-- 登录方式：GitHub / Telegram / 账号密码
-- 接口延迟：92 ms
-
-**镜像 / 备用入口**
-
-- API 域名：<https://api.hcnsec.cn> · <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">从备用域名注册</a>
-
-> 模型清单与价格需登录后在控制台「模型广场」查看，公开接口不暴露具体模型与定价；站内公告提到 Claude / DeepSeek / GPT / Gemini / Step 等多类模型。
-
-**注册要求**
-
-- 务必从本页邀请链接进入注册（带 ?aff=dDJy），邀请额度才会发放
-- 注册需要邮箱验证码，并经过 Cloudflare Turnstile 人机校验
-- 新用户注册即送默认余额，同时可通过邀请、签到、任务继续获取额度
-
-**接入配置**
-
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
-
-```toml
-model = "<登录后台查看可用模型名>"
-model_provider = "seekai"
-
-[model_providers.seekai]
-name = "SeekAi"
-base_url = "https://seekai.cc/v1"
-env_key = "SEEKAI_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="你的 Key", base_url="https://seekai.cc/v1")
-resp = client.chat.completions.create(model="<登录后台查看可用模型名>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-通用客户端只需填两项：**Base URL** = `https://seekai.cc/v1`，**API Key** = 站点后台创建的 Key。
-
-</details>
-
-<details><summary><b>连通性自测</b></summary>
-
-```bash
-curl -s https://seekai.cc/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<登录后台查看可用模型名>","messages":[{"role":"user","content":"只回复 OK"}]}'
-```
-
-</details>
-
-**如何继续拿额度**
-
-- 每日签到领额度（登录后台点签到）
-- 邀请他人注册，邀请人与被邀请者都能获得额度
-- 关注站内公告，不定期开放任务与活动兑换码
-
-**⚠️ 使用前必读**
-
-- 免费用户高峰时段会限速或遇到模型不可用，站方建议深夜或凌晨挂长任务，白天优先使用 step / auto / qwen3.6 等小模型
-- 额度是站内余额，公开接口没有美元换算，本页只做定性描述，不做美元折算
-- 模型可用性与价格会随上游调整，以控制台实时页面为准
-- 站点备案主体为新疆幻城网安科技，运营主体与同域名下的建站业务共用同一备案主体
-
-**官方渠道**
-
-- Telegram: https://t.me/ModelFreeApi
-- 邮箱: yangyuqi@xjhcit.cn
-- QQ群: 94355225
-
-</details>
-
----
-
 <a id="site-aaawinn"></a>
 <details><summary><b>🟢 Long的AI</b></summary>
 
@@ -1930,6 +1826,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 这些站已确认不可用，保留名称与归档原因；不再推荐注册、不展示额度、也不再定时探测。历史记录仍可在变动日志里查到，确认恢复后可重新收录。
 
+- **SeekAi**（`2026-12-21` 归档） — 按维护者要求下架（2026-12-21）；注册页与公开接口当前连续返回 HTTP 526、已超过 48 小时无成功探测，移入历史区；站点恢复后可重新收录
 - **年华 API**（`2026-12-01` 归档） — 站方已停止发放邀请奖励（2026-12-01 由维护者确认），本页邀请链接注册不再到账，按「维护者要求下架」移入历史区；邀请奖励恢复后可重新收录
 - **JustDoWork**（`2026-11-24` 归档） — 站方已下架，注册页与 API 均无响应（2026-11-24 复核超时），按维护者确认移入历史区；站点恢复后可重新收录
 - **启源星**（`2026-11-02` 归档） — 2026-11-01 22:02 UTC 起注册页与公开接口连续探测不到（首页、注册页、状态接口都没响应），确认停运，移入历史区；站点恢复后可重新收录

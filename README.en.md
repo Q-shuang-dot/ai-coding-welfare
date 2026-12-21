@@ -5,8 +5,8 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-13%2F14-orange" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--21%2006.01%20UTC-informational" alt="Data updated">
 </p>
@@ -23,7 +23,6 @@
   <a href="https://free.supxh.xin/register?code=MVU8GX"><b>ShawnAI sign up</b></a> ·
   <a href="https://api456.me/register?aff=zmza"><b>api456.me sign up</b></a> ·
   <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix sign up</b></a> ·
-  <a href="https://seekai.cc/sign-up?aff=dDJy"><b>SeekAi sign up</b></a> ·
   <a href="https://aaawinn.xyz/sign-up?aff=ijFL"><b>Long's AI sign up</b></a> ·
   <a href="https://api.hcnsec.cn/sign-up?aff=3J8z"><b>Xinjiang Huancheng Security sign up</b></a>
 </p>
@@ -54,17 +53,16 @@
 | **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | — |
 | **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | — |
 | **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **SeekAi** | 🔴 Unreachable | Posted on site | Daily check-in | OpenAI | <a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener">Sign up →</a> | `dDJy` | — |
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-21 06:01 UTC`.
 >
-> Services with a code in the "Invite code" column (DoCode `1Qof`, Ant Digital MaaS (DTMaaS) `QMYCGMZK`, ShawnAI `MVU8GX`, api456.me `zmza`, SeekAi `dDJy`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
+> Services with a code in the "Invite code" column (DoCode `1Qof`, Ant Digital MaaS (DTMaaS) `QMYCGMZK`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Ant Digital MaaS (DTMaaS) separately credits 3000 pts, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$1577** on day one; DoCode separately credits 300 site-USD, Ant Digital MaaS (DTMaaS) separately credits 3000 pts, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
-> 🟡 5 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
+> 🟡 4 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
 💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
 
@@ -1497,106 +1495,6 @@ Console: <https://matrix.mzsjai.com/app/apikey>
 
 ---
 
-<a id="site-seekai"></a>
-<details><summary><b>🔴 SeekAi</b></summary>
-
-> New API relay · credit on signup, check-in and invites for ongoing credit, supports Claude Code / Codex / Cursor
-
-<a href="https://seekai.cc/sign-up?aff=dDJy" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-SeekAi-brightgreen?style=for-the-badge" alt="Sign up for SeekAi"></a>
-
-**Why sign up**
-
-- New users get usable balance on signup; the site says the default credit is enough for half a year of free use, and both inviter and invitee are rewarded
-- Daily check-in is on — log in and click check-in for steady credit
-- Email/password, GitHub and Telegram logins are supported; registration needs an email code and passes Cloudflare Turnstile
-- The OpenAI-compatible protocol connects mainstream clients like Claude Code / Codex / Cursor / Cherry Studio
-
-**Live data** (scraped from public APIs)
-
-- ⚠ No fresh API data for 194 hours; the info below is a snapshot from `2026-12-13 04:25 UTC`
-- Panel name: **SeekAi**
-- Panel version: `v1.0.0-rc.52`
-- Daily check-in: ✅
-- Open signups: ✅
-- Login methods: GitHub / Telegram / Email + password
-- API latency: 92 ms
-
-**Mirrors / alternate entry points**
-
-- API domain: <https://api.hcnsec.cn> · <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up via the mirror</a>
-
-> The model list and prices are visible in the console's "Model plaza" after login; the public API exposes neither specific models nor pricing. Announcements mention Claude / DeepSeek / GPT / Gemini / Step and other families.
-
-**Signup requirements**
-
-- Sign up through this page's invite link (?aff=dDJy) so the invite credit is granted
-- Registration needs an email verification code and passes Cloudflare Turnstile
-- New users get default balance on signup and can earn more through invites, check-in and tasks
-
-**Client setup**
-
-<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
-
-```toml
-model = "<sign in to see available model names>"
-model_provider = "seekai"
-
-[model_providers.seekai]
-name = "SeekAi"
-base_url = "https://seekai.cc/v1"
-env_key = "SEEKAI_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="YOUR_API_KEY", base_url="https://seekai.cc/v1")
-resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Generic clients need two fields: **Base URL** = `https://seekai.cc/v1`, **API Key** = the key you created in the dashboard.
-
-</details>
-
-<details><summary><b>Connectivity self-test</b></summary>
-
-```bash
-curl -s https://seekai.cc/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
-```
-
-</details>
-
-**How to keep earning credits**
-
-- Daily check-in grants credit (click it in the dashboard)
-- Invite others — both inviter and invitee earn credit
-- Watch the site announcements for periodic tasks and campaign redemption codes
-
-**⚠️ Read before use**
-
-- Free users get throttled or hit unavailable models at peak times; the site suggests running long tasks late at night or early morning and preferring small models like step / auto / qwen3.6 during the day
-- Credit is site balance with no public USD conversion, so this page describes it qualitatively and does not convert to USD
-- Model availability and prices move with upstream; defer to the console's live page
-- The site's ICP registrant is Xinjiang Huancheng Network Security Technology, sharing the same registrant as the site-building business under the same domain
-
-**Official channels**
-
-- Telegram: https://t.me/ModelFreeApi
-- Email: yangyuqi@xjhcit.cn
-- QQ group: 94355225
-
-</details>
-
----
-
 <a id="site-aaawinn"></a>
 <details><summary><b>🟢 Long's AI</b></summary>
 
@@ -1847,6 +1745,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 These services are confirmed down or withdrawn. The names and reasons stay on record: they are no longer recommended, no credits are advertised and the probes no longer run. History is in the changelog; a recovered service can be relisted.
 
+- **SeekAi** (archived `2026-12-21`) — 按维护者要求下架（2026-12-21）；注册页与公开接口当前连续返回 HTTP 526、已超过 48 小时无成功探测，移入历史区；站点恢复后可重新收录
 - **年华 API** (archived `2026-12-01`) — 站方已停止发放邀请奖励（2026-12-01 由维护者确认），本页邀请链接注册不再到账，按「维护者要求下架」移入历史区；邀请奖励恢复后可重新收录
 - **JustDoWork** (archived `2026-11-24`) — 站方已下架，注册页与 API 均无响应（2026-11-24 复核超时），按维护者确认移入历史区；站点恢复后可重新收录
 - **启源星** (archived `2026-11-02`) — 2026-11-01 22:02 UTC 起注册页与公开接口连续探测不到（首页、注册页、状态接口都没响应），确认停运，移入历史区；站点恢复后可重新收录
