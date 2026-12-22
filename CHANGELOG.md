@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-22
 
+- 📢 新疆幻城网安 发了公告：蚂蚁集团（也就是支付宝那个公司）也发token了，通过链接注册登陆，即可领token，能领好几个亿https://maas.antdigital.com/invite/9YXB6BMG <sub>23:05 UTC</sub>
 - 📢 DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。 <sub>13:59 UTC</sub>
 - ➖ 熊猫API 下线模型：熊猫-X-25-企业vertex逆-gemini-4-argon、熊猫-X-25-企业vertex逆-gemini-4-carbon <sub>13:59 UTC</sub>
 - ➕ 大汉 API 上线模型：gpt-6.1-sol:free <sub>13:59 UTC</sub>
