@@ -6,6 +6,13 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-22
+
+- 📢 DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。 <sub>13:59 UTC</sub>
+- ➖ 熊猫API 下线模型：熊猫-X-25-企业vertex逆-gemini-4-argon、熊猫-X-25-企业vertex逆-gemini-4-carbon <sub>13:59 UTC</sub>
+- ➕ 大汉 API 上线模型：gpt-6.1-sol:free <sub>13:59 UTC</sub>
+- 📢 新疆幻城网安 发了公告：kimi-k3.2-flash模型已上架，该模型是kimi首个flash轻量模型，svip分组用户可用 <sub>13:59 UTC</sub>
+
 ## 2026-12-21
 
 - 🟢 大汉 API 恢复在线 <sub>15:19 UTC</sub>
@@ -390,9 +397,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 ## 2026-10-09
 
 - 📢 DoCode 发了公告：gpt 全系已大幅下调倍率，gptpro 最低 7 倍，不降智最低 15 倍，官 key 最低 24 倍。 <sub>06:08 UTC</sub>
-
-## 2026-10-08
-
-- 🗑️ 移除收录 量界智算 <sub>06:03 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
