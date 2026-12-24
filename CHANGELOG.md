@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-24
 
+- ➕ 大汉 API 上线模型：hy4.1-flash:free、kimi-k3.2-flash:free <sub>13:52 UTC</sub>
 - ➖ 大汉 API 下线模型：deepseek-v4.1-flash-1017:free、deepseek-v4.1-flash:free、hy4-flash:free <sub>06:03 UTC</sub>
 - 🏷️ 大汉 API deepseek-v4.1-flash-1214:free 价格 $0.005 / 次 → $0.008 / 次 <sub>06:03 UTC</sub>
 
