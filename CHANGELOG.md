@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-24
 
+- 📢 新疆幻城网安 发了公告：MiniMax M4模型发布，免费用户限时可用，由于该模型参数极大，minimax官方算力不足，导致全系模型速度较慢，费用较高，只允许svip使用 <sub>22:54 UTC</sub>
 - ➕ 大汉 API 上线模型：hy4.1-flash:free、kimi-k3.2-flash:free <sub>13:52 UTC</sub>
 - ➖ 大汉 API 下线模型：deepseek-v4.1-flash-1017:free、deepseek-v4.1-flash:free、hy4-flash:free <sub>06:03 UTC</sub>
 - 🏷️ 大汉 API deepseek-v4.1-flash-1214:free 价格 $0.005 / 次 → $0.008 / 次 <sub>06:03 UTC</sub>
