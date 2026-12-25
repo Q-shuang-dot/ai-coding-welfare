@@ -8,6 +8,11 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-25
 
+- ➕ AgentRouter 上线模型：deepseek-v4.1-flash、gemini-4-carbon、gemini-4-neon、gemini-4-neon1 等 5 个 <sub>08:33 UTC</sub>
+- ➖ AgentRouter 下线模型：gpt-5.6-sol、gpt-6.1-sol <sub>08:33 UTC</sub>
+- 📢 AgentRouter 发了公告：📢 备用域名正式上线 为进一步提升服务可用性，本站现已推出备用域名：🔗 https://ps.air-outer.com 访问不了原域名的中国大陆用户可使用此域名，备用域名支持 API 接口调用 与 官网访问，与原域名功能完全一致。 原域名 https://agentrout <sub>08:33 UTC</sub>
+- 📢 AgentRouter 发了公告：🎁 官方社区平台汇总 欢迎加入或关注以下官方渠道，获取最新动态与支持： 📱 QQ 群（会定期清人，没进多试几次） · 1群：1054950616 · 2群：1091388133 · 3群：700583832 💬 Discord（有中文交流频道） https://discor <sub>08:33 UTC</sub>
+- 🆕 新收录 OmniAI：注册送 88 站内刀，每日签到 288 站内刀 <sub>08:33 UTC</sub>
 - ➕ 大汉 API 上线模型：glm-5.3-flash:free <sub>05:34 UTC</sub>
 - 🗑️ 移除收录 Hey Momo <sub>05:34 UTC</sub>
 

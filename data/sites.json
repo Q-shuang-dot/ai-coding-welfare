@@ -2328,6 +2328,137 @@
         "at": "2026-11-02",
         "reason": "2026-11-01 22:02 UTC 起注册页与公开接口连续探测不到（首页、注册页、状态接口都没响应），确认停运，移入历史区；站点恢复后可重新收录"
       }
+    },
+    {
+      "id": "omniai",
+      "name": "OmniAI",
+      "subtitle": "Sub2API 网关 · 注册 88 站内额度、每日签到连续每天 +10，注册要 TG 机器人发邀请码，Claude Code / Codex 都能直连",
+      "recommended": false,
+      "panel": "relay",
+      "credits": {
+        "signup": 88,
+        "invite": null,
+        "dailyCheckin": 288,
+        "approx": false,
+        "unit": "site-usd"
+      },
+      "signupUrl": "https://sub.omniai.cc/register?aff=077c57ad5a28",
+      "homeUrl": "https://sub.omniai.cc",
+      "docsUrl": null,
+      "statusApi": "https://sub.omniai.cc/v1/models",
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "Sub2API",
+        "中转站",
+        "公益站",
+        "免费额度",
+        "每日签到",
+        "Claude Code",
+        "Codex",
+        "Anthropic 兼容",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "注册送 88 站内额度；每日签到另有额度——签到页规则是首次领基础额度、连续签到每天比前一天多 $10、每月 1 日重置回基础额度，2026-12-25 投稿人当天领到 288（数字来自投稿口径，公开接口不暴露，进后台核对一遍）",
+        "不是 New API：/api/status、/api/pricing 都回 404，面板自报 Sub2API 0.2.18-upstreamhdr-keylimit；本页按 relay 面板登记，探活走不带 key 必回 401 的 GET /v1/models（公开配置 GET /api/v1/settings/public 匿名可读）",
+        "Anthropic 与 OpenAI 两条原生路由都活着：2026-12-25 实测 POST /v1/messages、/v1/chat/completions、/v1/responses、/v1/messages/count_tokens 都回 401 INVALID_API_KEY 而不是 404，Claude Code 填 Base URL 直连、Codex CLI 走 /v1",
+        "注册不强制付费：公开配置 payment_enabled=false；注册不要邮箱验证码（email_verify_enabled=false），也没有 Turnstile / 腾讯 / 阿里人机校验",
+        "注册要邀请码：公开配置 invitation_code_enabled=true，表单里那栏必填，按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领；没有 GitHub / Google / LinuxDO / 微信 / OIDC 等第三方登录",
+        "每日签到是独立页面 https://sub.omniai.cc/checkin/（站内菜单「每日签到」入口）：登录后按连续天数领，金额随时间递增，漏签从基础额度重来"
+      ],
+      "endpoints": {
+        "anthropic": "https://sub.omniai.cc",
+        "openai": "https://sub.omniai.cc/v1"
+      },
+      "modelsNote": "模型清单要登录后在控制台看：公开配置里模型广场关了（model_plaza_enabled=false），也没有 /api/pricing（404），/v1/models 匿名只回 401，本页不列模型表。投稿人点名「满血 GPT-6.3」，实际在架的模型、分组与倍率以登录后的控制台为准。",
+      "register": {
+        "methods": [
+          "邮箱 + 密码"
+        ],
+        "requirements": [
+          "注册要邀请码（invitation_code_enabled=true，表单里「邀请码」那栏必填）：按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领取，不要买码",
+          "从本页邀请链接进入（带 ?aff=077c57ad5a28）；aff 是邀请参数，会自动带上，和表单里要手填的「邀请码」是两回事",
+          "不用邮箱验证码（email_verify_enabled=false），没有 Turnstile / 腾讯 / 阿里人机校验；也没有 GitHub / Google / LinuxDO / 微信 / OIDC / 钉钉 / Telegram 登录，只有邮箱 + 密码一条路",
+          "站方提醒：别用万人梯，站方抓 IP 和设备，网络环境不干净可能要审核；一人一号，别多开、别批量注册",
+          "密码重置关了（password_reset_enabled=false），忘了密码只能找站方"
+        ]
+      },
+      "earnMore": [
+        "每日签到：登录后进站内「每日签到」页（https://sub.omniai.cc/checkin/），首次领基础额度、连续签到每天比前一天多 $10，每月 1 日重置；漏签后下次从基础额度重来",
+        "邀请好友：投稿口径是推荐人额外 1000 站内额度，但要等被邀请人累计有效消费达到 200 后才发放；公开配置 affiliate_enabled=false，推荐奖励是否结算以站方为准",
+        "注册时可填优惠码（promo_code_enabled=true），有没有公开可用的码本页未核实"
+      ],
+      "caveats": [
+        "站内「额度」是站内 API 调用额度、不能提现；公开配置没有额度与美元的换算，本页按站内刀登记，不并入跨站美元合计",
+        "注册 88 / 签到 288 来自投稿与站方页面口径：公开接口（/api/v1/settings/public）不暴露额度数字，进后台核对一遍再算账",
+        "推荐人 1000 这条承诺与公开配置对不上：affiliate_enabled=false（邀请返利功能关着），注册页的「推广邀请码」输入框因此不显示；通过本页链接注册时 aff 参数仍会随注册请求提交，但别指望这笔返利",
+        "注册多一道门槛：必须先从 TG 机器人领邀请码；站方还提示网络环境不干净可能要审核",
+        "密码重置关了（password_reset_enabled=false），忘记密码只能找站方",
+        "站点较新、没有历史可用性可查；公开配置 version = 0.2.18-upstreamhdr-keylimit，TG 机器人月活约 1.5 万（2026-12-25 查）",
+        "上游模型真实度无法核实：投稿人点名「满血 GPT-6.3」，本页只记录投稿口径，重活别全压上去"
+      ],
+      "community": [
+        "Telegram 机器人：https://t.me/OmniAI_cc_Assistant_Bot（领注册邀请码）"
+      ],
+      "remarks": "注册要 TG 机器人发邀请码；签到每天 +$10",
+      "faq": [
+        [
+          "OmniAI 注册要邀请码吗？",
+          "要。公开配置 invitation_code_enabled=true，注册表单的「邀请码」栏必填，按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领；本页链接里的 ?aff= 是邀请参数，和邀请码是两回事。"
+        ],
+        [
+          "OmniAI 能拿多少额度？",
+          "投稿口径是注册 88 站内额度 + 每日签到（2026-12-25 当天领到 288）；签到按连续天数递增、每天比前一天多 $10，每月 1 日重置。公开接口不暴露这些数字，进后台核对。"
+        ],
+        [
+          "OmniAI 支持 Claude Code 和 Codex 吗？",
+          "支持。Anthropic 端点填 https://sub.omniai.cc（Base URL 不带 /v1），OpenAI 端点填 https://sub.omniai.cc/v1；两条路由匿名 POST 都回 401，说明网关在架。"
+        ]
+      ],
+      "reviewedAt": "2026-12-25",
+      "en": {
+        "subtitle": "Sub2API gateway · 88 site credits on signup, daily check-in that grows by $10 a day, Telegram-bot invite code required, works with Claude Code and Codex",
+        "highlights": [
+          "88 site credits on signup; daily check-in adds credit — the rules page says the first claim pays a base amount, each consecutive day pays $10 more than the previous day, and the streak resets to the base on the 1st of each month. The submitter claimed 288 on 2026-12-25 (figures are the submitter’s own; the public API does not expose them, so verify in the console)",
+          "Not New API: /api/status and /api/pricing both return 404 and the panel reports Sub2API 0.2.18-upstreamhdr-keylimit. This page registers it as a relay panel and probes GET /v1/models, which returns 401 without a key; the public config at GET /api/v1/settings/public is readable anonymously",
+          "Both native routes are live: on 2026-12-25 POST /v1/messages, /v1/chat/completions, /v1/responses and /v1/messages/count_tokens all returned 401 INVALID_API_KEY rather than 404, so Claude Code can use the Base URL and Codex CLI can use /v1",
+          "No payment required: payment_enabled=false in the public config. Signup needs no email verification (email_verify_enabled=false) and has no Turnstile, Tencent or Aliyun captcha",
+          "An invite code is required: invitation_code_enabled=true and the signup form field is mandatory — get one free from the Telegram bot @OmniAI_cc_Assistant_Bot as the submitter explains. There is no GitHub / Google / LinuxDO / WeChat / OIDC login",
+          "Daily check-in is a separate page at https://sub.omniai.cc/checkin/ (linked from the site menu): log in and claim once a day, the amount grows with the streak and a missed day drops you back to the base amount"
+        ],
+        "modelsNote": "The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names \"full GPT-6.3\"; check the console after signing up for the actual models, groups and ratios.",
+        "register": {
+          "methods": [
+            "Email + password"
+          ],
+          "requirements": [
+            "An invite code is required (invitation_code_enabled=true, the form field is mandatory): get one free from the Telegram bot @OmniAI_cc_Assistant_Bot as the submitter explains — do not buy codes",
+            "Enter through this page’s invite link (?aff=077c57ad5a28). aff is a referral parameter applied automatically; it is not the same as the invite code you type into the form",
+            "No email verification code (email_verify_enabled=false) and no Turnstile / Tencent / Aliyun captcha; GitHub / Google / LinuxDO / WeChat / OIDC / DingTalk / Telegram logins are all off, leaving email + password only",
+            "The site asks users not to use shared proxy pools: it checks IP and device fingerprints and may review accounts on dirty network environments. One account per person, no multi-accounting or bulk registration",
+            "Password reset is off (password_reset_enabled=false), so a forgotten password means contacting the operator"
+          ]
+        },
+        "earnMore": [
+          "Daily check-in: open the site’s check-in page (https://sub.omniai.cc/checkin/) after logging in; the first claim pays the base amount, each consecutive day pays $10 more than the previous day, and the streak resets to the base on the 1st of each month",
+          "Referrals: the submitter says the referrer gets 1000 site credits once the invitee has spent 200, but the public config has affiliate_enabled=false, so whether it settles is up to the site",
+          "A promo code can be entered at signup (promo_code_enabled=true); this page has not verified any publicly usable code"
+        ],
+        "caveats": [
+          "The site’s \"credits\" are internal API call credit and cannot be withdrawn; the public config publishes no conversion to USD, so this page records them as site-dollars and leaves them out of the cross-site USD total",
+          "The 88 signup and 288 check-in figures come from the submitter and the site’s own pages: the public API (/api/v1/settings/public) does not expose them, so verify in the console before doing the math",
+          "The 1000 referrer bonus conflicts with the public config: affiliate_enabled=false (the affiliate program is off), so the affiliate-code input is hidden on the signup page. The aff parameter is still sent with the signup request from this page’s link, but do not count on the rebate",
+          "One extra gate at signup: the invite code must first be obtained from the Telegram bot, and the site warns that dirty network environments may be reviewed",
+          "Password reset is off (password_reset_enabled=false); a forgotten password can only be resolved with the operator",
+          "The site is new with no availability history; the public config reports version 0.2.18-upstreamhdr-keylimit and the Telegram bot showed about 15,000 monthly users on 2026-12-25",
+          "Upstreams cannot be verified: the submitter names \"full GPT-6.3\" and this page only records that claim — avoid putting heavy work on it"
+        ],
+        "community": [
+          "Telegram bot: https://t.me/OmniAI_cc_Assistant_Bot (invite code for signup)"
+        ],
+        "remarks": "Invite code from a Telegram bot; check-in pays $10 more each consecutive day"
+      }
     }
   ]
 }
