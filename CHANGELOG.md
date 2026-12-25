@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-25
 
+- ➕ 大汉 API 上线模型：claude-haiku-5-5 <sub>22:54 UTC</sub>
 - ➕ AgentRouter 上线模型：deepseek-v4.1-flash、gemini-4-carbon、gemini-4-neon、gemini-4-neon1 等 5 个 <sub>08:33 UTC</sub>
 - ➖ AgentRouter 下线模型：gpt-5.6-sol、gpt-6.1-sol <sub>08:33 UTC</sub>
 - 📢 AgentRouter 发了公告：📢 备用域名正式上线 为进一步提升服务可用性，本站现已推出备用域名：🔗 https://ps.air-outer.com 访问不了原域名的中国大陆用户可使用此域名，备用域名支持 API 接口调用 与 官网访问，与原域名功能完全一致。 原域名 https://agentrout <sub>08:33 UTC</sub>

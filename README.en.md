@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
   <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%241300-success" alt="Best first day">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--25%2013.45%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--12--25%2022.54%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -58,7 +58,7 @@
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-25 13:45 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-25 22:54 UTC`.
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, Ant Digital MaaS (DTMaaS) `QMYCGMZK`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
@@ -117,7 +117,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 2476 ms
+- API latency: 511 ms
 
 **Mirrors / alternate entry points**
 
@@ -239,7 +239,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 3726 ms
+- API latency: 1652 ms
 
 > The public model list had 141 entries on 2026-12-21, covering domestic families such as Qwen, DeepSeek, Kimi, GLM, MiniMax, Ling, Step and MiMo, plus image, video, speech and embedding models; there is no Claude or GPT. 44 models support both Anthropic Messages and OpenAI Chat Completions, so Claude Code / Codex can connect, but they will be calling these domestic models. Model availability, context and pricing change over time — check the official model page / console for the live list.
 
@@ -358,12 +358,12 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 1091 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 1100 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 227 ms
+- API latency: 257 ms
 
 **Mirrors / alternate entry points**
 
@@ -495,8 +495,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-25 13:45 UTC`
-- API latency: 2965 ms
+- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-25 22:54 UTC`
+- API latency: 898 ms
 
 > The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
 
@@ -618,7 +618,7 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 2989 ms
+- API latency: 983 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -731,10 +731,10 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 868 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
+- ⚠ No fresh API data for 877 hours; the info below is a snapshot from `2026-11-19 09:27 UTC`
 - Daily check-in: ✅
 - Login methods: Telegram
-- API latency: 3421 ms
+- API latency: 1345 ms
 
 **Available models**
 
@@ -805,7 +805,7 @@ Entry: <https://t.me/xingchi66bot?start=inv_8672125617>
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 3686 ms
+- API latency: 1392 ms
 
 **Available models**
 
@@ -1096,7 +1096,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 5071 ms
+- API latency: 1591 ms
 
 **Mirrors / alternate entry points**
 
@@ -1223,7 +1223,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 3805 ms
+- API latency: 1397 ms
 
 **Mirrors / alternate entry points**
 
@@ -1233,6 +1233,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 
 | Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
 | :-- | :--: | :--: | :--: | :--: |
+| `claude-haiku-5-5` | per call | **$0.001 / call** | — | openai |
 | `deepseek-v4.1-flash-1214` | 0.5 | $1 | $4 | openai |
 | `deepseek-v4.1-flash-1214:free` | per call | **$0.008 / call** | — | openai |
 | `glm-5.3-flash:free` | per call | **$0.005 / call** | — | openai |
@@ -1262,7 +1263,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 # macOS / Linux
 export ANTHROPIC_BASE_URL=https://ai.dahanxingbang.dpdns.org
 export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<sign in to see available model names>
+export ANTHROPIC_MODEL=claude-haiku-5-5
 npm install -g @anthropic-ai/claude-code@latest && claude
 ```
 
@@ -1270,7 +1271,7 @@ npm install -g @anthropic-ai/claude-code@latest && claude
 # Windows PowerShell
 $env:ANTHROPIC_BASE_URL = "https://ai.dahanxingbang.dpdns.org"
 $env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
-$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
+$env:ANTHROPIC_MODEL = "claude-haiku-5-5"
 claude
 ```
 
@@ -1363,7 +1364,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 4009 ms
+- API latency: 2589 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1477,7 +1478,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 4072 ms
+- API latency: 1741 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1564,7 +1565,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 215 ms
+- API latency: 239 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1630,12 +1631,12 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 943 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 952 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 4356 ms
+- API latency: 1941 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1758,7 +1759,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 9003 ms
+- API latency: 5179 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1870,7 +1871,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 135 samples covering about 90.7 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 134 samples covering about 90.1 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 
