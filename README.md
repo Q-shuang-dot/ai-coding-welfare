@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI 注册</b></a> ·
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode 注册</b></a> ·
   <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>蚂蚁数科 MaaS 注册</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter 注册</b></a> ·
+  <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI 注册</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi 注册</b></a> ·
   <a href="https://t.me/xingchi66bot?start=inv_8672125617"><b>星驰管家 注册</b></a> ·
   <a href="https://api520.pro/register?aff=3pox"><b>熊猫API 注册</b></a> ·
@@ -43,10 +43,10 @@
 
 | 站点 | 状态 | 首日可得 | 之后每天 | 兼容协议 | 注册 | 邀请码 | 备注 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
-| **OmniAI** | 🟢 在线 | **376 站内刀** | 288 站内刀/天 | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">点此注册 →</a> | — | 注册要 TG 机器人发邀请码；签到每天 +$10 |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
 | **蚂蚁数科 MaaS** 💳 | 🟢 在线 | **3000 积分** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">点此注册 →</a> | `QMYCGMZK` | 邀请链接 / 推荐码 QMYCGMZK；新用户 24 小时内绑定，双方各得 2000 Credits |
 | **AgentRouter** 🔥 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> | — | 额度没到账先退出重登一次 |
+| **OmniAI** | 🟢 在线 | **376 站内刀** | 288 站内刀/天 | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">点此注册 →</a> | — | 注册要 TG 机器人发邀请码；签到每天 +$10 |
 | **Redapi** | 🟢 在线 | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> | — | 进群：894796942绑定账号送50$ |
 | **星驰管家** | 🟢 在线 | **$1300** | $300/天 | 仅 gpt-6.1-sol（倍率 0.5） | <a href="https://t.me/xingchi66bot?start=inv_8672125617" target="_blank" rel="noopener">点此注册 →</a> | — | — |
 | **熊猫API** 💳 | 🟢 在线 | **200 额度** | 无签到 | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a> | — | 付费站：200 额度≈¥0.9，无签到 |
@@ -62,7 +62,7 @@
 >
 > 「邀请码」列写了码的站（DoCode `1Qof`、蚂蚁数科 MaaS `QMYCGMZK`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
-> 6 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；OmniAI 另发 376 站内刀，DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
+> 6 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$1577** 额度可用；DoCode 另发 300 站内刀，蚂蚁数科 MaaS 另发 3000 积分，OmniAI 另发 376 站内刀，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 >
 > 🟡 有 3 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
 >
@@ -88,130 +88,6 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 📚 福利站详情
 
-
-<a id="site-omniai"></a>
-<details><summary><b>🟢 OmniAI</b></summary>
-
-> Sub2API 网关 · 注册 88 站内额度、每日签到连续每天 +10，注册要 TG 机器人发邀请码，Claude Code / Codex 都能直连
-
-> 📝 注册要 TG 机器人发邀请码；签到每天 +$10
-
-<a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
-
-**为什么值得注册**
-
-- 注册送 88 站内额度；每日签到另有额度——签到页规则是首次领基础额度、连续签到每天比前一天多 $10、每月 1 日重置回基础额度，2026-12-25 投稿人当天领到 288（数字来自投稿口径，公开接口不暴露，进后台核对一遍）
-- 不是 New API：/api/status、/api/pricing 都回 404，面板自报 Sub2API 0.2.18-upstreamhdr-keylimit；本页按 relay 面板登记，探活走不带 key 必回 401 的 GET /v1/models（公开配置 GET /api/v1/settings/public 匿名可读）
-- Anthropic 与 OpenAI 两条原生路由都活着：2026-12-25 实测 POST /v1/messages、/v1/chat/completions、/v1/responses、/v1/messages/count_tokens 都回 401 INVALID_API_KEY 而不是 404，Claude Code 填 Base URL 直连、Codex CLI 走 /v1
-- 注册不强制付费：公开配置 payment_enabled=false；注册不要邮箱验证码（email_verify_enabled=false），也没有 Turnstile / 腾讯 / 阿里人机校验
-- 注册要邀请码：公开配置 invitation_code_enabled=true，表单里那栏必填，按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领；没有 GitHub / Google / LinuxDO / 微信 / OIDC 等第三方登录
-- 每日签到是独立页面 https://sub.omniai.cc/checkin/（站内菜单「每日签到」入口）：登录后按连续天数领，金额随时间递增，漏签从基础额度重来
-
-**能拿多少额度**
-
-- 注册即送：**88 站内刀**
-- 每日签到：**288 站内刀/天**（长期续命的关键）
-- 首日合计：**376 站内刀**　（注册 88 站内刀 + 首签 288 站内刀）
-
-**实时数据**（自动抓取站点公开接口）
-
-- ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 `2026-12-25 09:19 UTC` 的成功快照
-- 接口延迟：172 ms
-
-> 模型清单要登录后在控制台看：公开配置里模型广场关了（model_plaza_enabled=false），也没有 /api/pricing（404），/v1/models 匿名只回 401，本页不列模型表。投稿人点名「满血 GPT-6.3」，实际在架的模型、分组与倍率以登录后的控制台为准。
-
-**注册要求**
-
-- 注册要邀请码（invitation_code_enabled=true，表单里「邀请码」那栏必填）：按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领取，不要买码
-- 从本页邀请链接进入（带 ?aff=077c57ad5a28）；aff 是邀请参数，会自动带上，和表单里要手填的「邀请码」是两回事
-- 不用邮箱验证码（email_verify_enabled=false），没有 Turnstile / 腾讯 / 阿里人机校验；也没有 GitHub / Google / LinuxDO / 微信 / OIDC / 钉钉 / Telegram 登录，只有邮箱 + 密码一条路
-- 站方提醒：别用万人梯，站方抓 IP 和设备，网络环境不干净可能要审核；一人一号，别多开、别批量注册
-- 密码重置关了（password_reset_enabled=false），忘了密码只能找站方
-
-**接入配置**
-
-<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL=https://sub.omniai.cc
-export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
-export ANTHROPIC_MODEL=<登录后台查看可用模型名>
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://sub.omniai.cc"
-$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"
-$env:ANTHROPIC_MODEL = "<登录后台查看可用模型名>"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
-
-```toml
-model = "<登录后台查看可用模型名>"
-model_provider = "omniai"
-
-[model_providers.omniai]
-name = "OmniAI"
-base_url = "https://sub.omniai.cc/v1"
-env_key = "OMNIAI_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="你的 Key", base_url="https://sub.omniai.cc/v1")
-resp = client.chat.completions.create(model="<登录后台查看可用模型名>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-通用客户端只需填两项：**Base URL** = `https://sub.omniai.cc/v1`，**API Key** = 站点后台创建的 Key。
-
-</details>
-
-<details><summary><b>连通性自测</b></summary>
-
-```bash
-curl -s https://sub.omniai.cc/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<登录后台查看可用模型名>","messages":[{"role":"user","content":"只回复 OK"}]}'
-```
-
-</details>
-
-**如何继续拿额度**
-
-- 每日签到：登录后进站内「每日签到」页（https://sub.omniai.cc/checkin/），首次领基础额度、连续签到每天比前一天多 $10，每月 1 日重置；漏签后下次从基础额度重来
-- 邀请好友：投稿口径是推荐人额外 1000 站内额度，但要等被邀请人累计有效消费达到 200 后才发放；公开配置 affiliate_enabled=false，推荐奖励是否结算以站方为准
-- 注册时可填优惠码（promo_code_enabled=true），有没有公开可用的码本页未核实
-
-**⚠️ 使用前必读**
-
-- 站内「额度」是站内 API 调用额度、不能提现；公开配置没有额度与美元的换算，本页按站内刀登记，不并入跨站美元合计
-- 注册 88 / 签到 288 来自投稿与站方页面口径：公开接口（/api/v1/settings/public）不暴露额度数字，进后台核对一遍再算账
-- 推荐人 1000 这条承诺与公开配置对不上：affiliate_enabled=false（邀请返利功能关着），注册页的「推广邀请码」输入框因此不显示；通过本页链接注册时 aff 参数仍会随注册请求提交，但别指望这笔返利
-- 注册多一道门槛：必须先从 TG 机器人领邀请码；站方还提示网络环境不干净可能要审核
-- 密码重置关了（password_reset_enabled=false），忘记密码只能找站方
-- 站点较新、没有历史可用性可查；公开配置 version = 0.2.18-upstreamhdr-keylimit，TG 机器人月活约 1.5 万（2026-12-25 查）
-- 上游模型真实度无法核实：投稿人点名「满血 GPT-6.3」，本页只记录投稿口径，重活别全压上去
-
-**官方渠道**
-
-- Telegram 机器人：https://t.me/OmniAI_cc_Assistant_Bot（领注册邀请码）
-
-</details>
-
----
 
 <a id="site-docode"></a>
 <details><summary><b>🟢 DoCode</b></summary>
@@ -608,6 +484,130 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - `2026-08-28` 为保障服务长期运行，Claude 和 GPT 模型已调整为限量供应，每日分批次发放，用完即止。最新的投放时间为🕙北京时间10:00和19:00（对应UTC时间02:00和11:00），请大家注意时间变更，避免跑空。🕙 额度用完后会报错“402 Budget pool quota has been exhausted.”，等待下一批或切换至 DeepSeek即可继续使用。
 
 </details>
+
+</details>
+
+---
+
+<a id="site-omniai"></a>
+<details><summary><b>🟢 OmniAI</b></summary>
+
+> Sub2API 网关 · 注册 88 站内额度、每日签到连续每天 +10，注册要 TG 机器人发邀请码，Claude Code / Codex 都能直连
+
+> 📝 注册要 TG 机器人发邀请码；签到每天 +$10
+
+<a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E6%B3%A8%E5%86%8C-OmniAI-brightgreen?style=for-the-badge" alt="注册 OmniAI"></a>
+
+**为什么值得注册**
+
+- 注册送 88 站内额度；每日签到另有额度——签到页规则是首次领基础额度、连续签到每天比前一天多 $10、每月 1 日重置回基础额度，2026-12-25 投稿人当天领到 288（数字来自投稿口径，公开接口不暴露，进后台核对一遍）
+- 不是 New API：/api/status、/api/pricing 都回 404，面板自报 Sub2API 0.2.18-upstreamhdr-keylimit；本页按 relay 面板登记，探活走不带 key 必回 401 的 GET /v1/models（公开配置 GET /api/v1/settings/public 匿名可读）
+- Anthropic 与 OpenAI 两条原生路由都活着：2026-12-25 实测 POST /v1/messages、/v1/chat/completions、/v1/responses、/v1/messages/count_tokens 都回 401 INVALID_API_KEY 而不是 404，Claude Code 填 Base URL 直连、Codex CLI 走 /v1
+- 注册不强制付费：公开配置 payment_enabled=false；注册不要邮箱验证码（email_verify_enabled=false），也没有 Turnstile / 腾讯 / 阿里人机校验
+- 注册要邀请码：公开配置 invitation_code_enabled=true，表单里那栏必填，按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领；没有 GitHub / Google / LinuxDO / 微信 / OIDC 等第三方登录
+- 每日签到是独立页面 https://sub.omniai.cc/checkin/（站内菜单「每日签到」入口）：登录后按连续天数领，金额随时间递增，漏签从基础额度重来
+
+**能拿多少额度**
+
+- 注册即送：**88 站内刀**
+- 每日签到：**288 站内刀/天**（长期续命的关键）
+- 首日合计：**376 站内刀**　（注册 88 站内刀 + 首签 288 站内刀）
+
+**实时数据**（自动抓取站点公开接口）
+
+- ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 `2026-12-25 09:19 UTC` 的成功快照
+- 接口延迟：172 ms
+
+> 模型清单要登录后在控制台看：公开配置里模型广场关了（model_plaza_enabled=false），也没有 /api/pricing（404），/v1/models 匿名只回 401，本页不列模型表。投稿人点名「满血 GPT-6.3」，实际在架的模型、分组与倍率以登录后的控制台为准。
+
+**注册要求**
+
+- 注册要邀请码（invitation_code_enabled=true，表单里「邀请码」那栏必填）：按投稿说明去 Telegram 机器人 @OmniAI_cc_Assistant_Bot 免费领取，不要买码
+- 从本页邀请链接进入（带 ?aff=077c57ad5a28）；aff 是邀请参数，会自动带上，和表单里要手填的「邀请码」是两回事
+- 不用邮箱验证码（email_verify_enabled=false），没有 Turnstile / 腾讯 / 阿里人机校验；也没有 GitHub / Google / LinuxDO / 微信 / OIDC / 钉钉 / Telegram 登录，只有邮箱 + 密码一条路
+- 站方提醒：别用万人梯，站方抓 IP 和设备，网络环境不干净可能要审核；一人一号，别多开、别批量注册
+- 密码重置关了（password_reset_enabled=false），忘了密码只能找站方
+
+**接入配置**
+
+<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://sub.omniai.cc
+export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
+export ANTHROPIC_MODEL=<登录后台查看可用模型名>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://sub.omniai.cc"
+$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"
+$env:ANTHROPIC_MODEL = "<登录后台查看可用模型名>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+
+```toml
+model = "<登录后台查看可用模型名>"
+model_provider = "omniai"
+
+[model_providers.omniai]
+name = "OmniAI"
+base_url = "https://sub.omniai.cc/v1"
+env_key = "OMNIAI_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="你的 Key", base_url="https://sub.omniai.cc/v1")
+resp = client.chat.completions.create(model="<登录后台查看可用模型名>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+通用客户端只需填两项：**Base URL** = `https://sub.omniai.cc/v1`，**API Key** = 站点后台创建的 Key。
+
+</details>
+
+<details><summary><b>连通性自测</b></summary>
+
+```bash
+curl -s https://sub.omniai.cc/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<登录后台查看可用模型名>","messages":[{"role":"user","content":"只回复 OK"}]}'
+```
+
+</details>
+
+**如何继续拿额度**
+
+- 每日签到：登录后进站内「每日签到」页（https://sub.omniai.cc/checkin/），首次领基础额度、连续签到每天比前一天多 $10，每月 1 日重置；漏签后下次从基础额度重来
+- 邀请好友：投稿口径是推荐人额外 1000 站内额度，但要等被邀请人累计有效消费达到 200 后才发放；公开配置 affiliate_enabled=false，推荐奖励是否结算以站方为准
+- 注册时可填优惠码（promo_code_enabled=true），有没有公开可用的码本页未核实
+
+**⚠️ 使用前必读**
+
+- 站内「额度」是站内 API 调用额度、不能提现；公开配置没有额度与美元的换算，本页按站内刀登记，不并入跨站美元合计
+- 注册 88 / 签到 288 来自投稿与站方页面口径：公开接口（/api/v1/settings/public）不暴露额度数字，进后台核对一遍再算账
+- 推荐人 1000 这条承诺与公开配置对不上：affiliate_enabled=false（邀请返利功能关着），注册页的「推广邀请码」输入框因此不显示；通过本页链接注册时 aff 参数仍会随注册请求提交，但别指望这笔返利
+- 注册多一道门槛：必须先从 TG 机器人领邀请码；站方还提示网络环境不干净可能要审核
+- 密码重置关了（password_reset_enabled=false），忘记密码只能找站方
+- 站点较新、没有历史可用性可查；公开配置 version = 0.2.18-upstreamhdr-keylimit，TG 机器人月活约 1.5 万（2026-12-25 查）
+- 上游模型真实度无法核实：投稿人点名「满血 GPT-6.3」，本页只记录投稿口径，重活别全压上去
+
+**官方渠道**
+
+- Telegram 机器人：https://t.me/OmniAI_cc_Assistant_Bot（领注册邀请码）
 
 </details>
 
