@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
-  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen" alt="在线">
+  <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-13%2F14-orange" alt="在线">
   <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%241300-success" alt="首日可得">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--25%2022.54%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--26%2005.53%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 
 | 站点 | 状态 | 首日可得 | 之后每天 | 兼容协议 | 注册 | 邀请码 | 备注 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
-| **DoCode** | 🟢 在线 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
+| **DoCode** | 🔴 异常 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
 | **蚂蚁数科 MaaS** 💳 | 🟢 在线 | **3000 积分** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">点此注册 →</a> | `QMYCGMZK` | 邀请链接 / 推荐码 QMYCGMZK；新用户 24 小时内绑定，双方各得 2000 Credits |
 | **AgentRouter** 🔥 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> | — | 额度没到账先退出重登一次 |
 | **OmniAI** | 🟢 在线 | **376 站内刀** | 288 站内刀/天 | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">点此注册 →</a> | — | 注册要 TG 机器人发邀请码；签到每天 +$10 |
@@ -58,7 +58,7 @@
 | **Long的AI** | 🟢 在线 | 免费 | 无签到 | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a> | `ijFL` | GitHub 账号需满 120 天 |
 | **新疆幻城网安** | 🟢 在线 | **30000 站内刀** | 支持签到 | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">点此注册 →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-25 22:54 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-26 05:53 UTC`。
 >
 > 「邀请码」列写了码的站（DoCode `1Qof`、蚂蚁数科 MaaS `QMYCGMZK`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
 >
@@ -90,7 +90,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 
 <a id="site-docode"></a>
-<details><summary><b>🟢 DoCode</b></summary>
+<details><summary><b>🔴 DoCode</b></summary>
 
 > New API 中转站 · 注册送 50 站内刀，注册时填邀请码 1Qof 再加 250，首日 300 刀，Claude 与 GPT 都在架上
 
@@ -119,7 +119,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：511 ms
+- 接口延迟：7319 ms
 
 **镜像 / 备用入口**
 
@@ -249,7 +249,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1652 ms
+- 接口延迟：7323 ms
 
 > 平台公开模型列表 2026-12-21 实测 141 个，覆盖 Qwen、DeepSeek、Kimi、GLM、MiniMax、Ling、Step、MiMo 等国产系列，另有图像、视频、语音和向量模型；没有 Claude / GPT。44 个模型同时支持 Anthropic Messages 与 OpenAI Chat Completions，Claude Code / Codex 可直接接，但实际使用的是这些国产模型。模型范围、上下文和价格会随平台上新调整，完整清单与实时价格以官网模型页 / 控制台为准。
 
@@ -370,12 +370,12 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 1100 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
+- ⚠ 接口已连续 1107 小时没抓到新数据，下列信息为 `2026-11-10 02:47 UTC` 的快照
 - 站点名称：**Agent Router**
 - 面板版本：`init-20261216-54e56f1d`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：257 ms
+- 接口延迟：311 ms
 
 **镜像 / 备用入口**
 
@@ -515,8 +515,8 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 `2026-12-25 22:54 UTC` 的成功快照
-- 接口延迟：898 ms
+- ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 `2026-12-26 05:52 UTC` 的成功快照
+- 接口延迟：6094 ms
 
 > 模型清单要登录后在控制台看：公开配置里模型广场关了（model_plaza_enabled=false），也没有 /api/pricing（404），/v1/models 匿名只回 401，本页不列模型表。投稿人点名「满血 GPT-6.3」，实际在架的模型、分组与倍率以登录后的控制台为准。
 
@@ -638,7 +638,7 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：983 ms
+- 接口延迟：6152 ms
 
 > 模型清单要登录后才拿得到：公开的 /api/v1/model-plaza 返回 404（面板 model_plaza_enabled = false），/v1/models 匿名请求只回 401。首页自报接入 OpenAI、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 八个家族，具体模型名、倍率与分组价以登录后的控制台为准。
 
@@ -755,11 +755,11 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 877 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
+- ⚠ 接口已连续 884 小时没抓到新数据，下列信息为 `2026-11-19 09:27 UTC` 的快照
 - 站点名称：**星驰管家**
 - 每日签到：✅
 - 登录方式：Telegram
-- 接口延迟：1345 ms
+- 接口延迟：6283 ms
 
 **当前可用模型**
 
@@ -833,7 +833,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1392 ms
+- 接口延迟：6093 ms
 
 **当前可用模型**
 
@@ -1125,7 +1125,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1591 ms
+- 接口延迟：6561 ms
 
 **镜像 / 备用入口**
 
@@ -1262,7 +1262,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1397 ms
+- 接口延迟：4899 ms
 
 **镜像 / 备用入口**
 
@@ -1411,7 +1411,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：2589 ms
+- 接口延迟：5061 ms
 
 > 2026-09-20 公开定价页返回 191 个模型，含 stepfun、deepseek-v4.1-flash、gpt-5.5、gemini-2.5-flash、claude-sonnet-4-6、kimi-k2.5 等。注意返回里同时混有大量免费与付费条目，模型可用性与倍率以控制台为准。
 
@@ -1528,7 +1528,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1741 ms
+- 接口延迟：4467 ms
 
 > 模型清单与价格需登录后在控制台查看（/api/pricing 匿名请求需登录），本页不列模型表。
 
@@ -1624,7 +1624,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：239 ms
+- 接口延迟：237 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1692,13 +1692,13 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 952 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
+- ⚠ 接口已连续 959 小时没抓到新数据，下列信息为 `2026-11-16 06:28 UTC` 的快照
 - 站点名称：**Long的AI**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
 - 开放注册：✅（站点关掉了邮箱密码注册，得用 GitHub 登录建号（防批量注册的常规做法）。）
 - 登录方式：GitHub
-- 接口延迟：1941 ms
+- 接口延迟：3948 ms
 
 > 站点的模型价格接口不公开（/api/pricing 匿名请求返回 401，要登录管理页才看得到），白嫖分组的模型来源公示在 https://aaawinn.xyz/public-pool；站方公告提到白嫖分组的 GPT 系模型只支持 Anthropic 协议对接，OpenAI 协议有兼容问题。
 
@@ -1828,11 +1828,11 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - 站点名称：**新疆幻城网安科技公益大模型安全网关**
-- 面板版本：`v1.0.0-rc.51-hc9`
+- 面板版本：`v1.0.0-rc.53-hc1`
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：Passkey / 账号密码
-- 接口延迟：5179 ms
+- 接口延迟：7682 ms
 
 > 模型价格页需要登录（/api/pricing 匿名请求返回 401），不过站内公告里的名字可以直接抄：Qwen3.8-Flash-Next（0 元一次）、DeepSeek-V4.1-Flash 系（付费分组约 2 元一次，vision-exp 版本免费用户可用）、longcat-2.0（一次 1 元）、glm-5.3-flash、qwen3.8-27b、step 系、spark-x2.5、Qwen3.6-35B-A3B，站方还开源了 SparkMuse-4B 与 Qing-Sec-20B，均可在 ModelScope 搜到（hcnote/SparkMuse-4B）。
 
@@ -1952,18 +1952,18 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 134 个样本、覆盖约 90.1 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 135 个样本、覆盖约 90.4 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 
 最近几条：
 
+- `2026-12-26` 🔴 DoCode 探测不到了：注册页与公开接口都没响应
 - `2026-12-25` ➕ 大汉 API 上线模型：claude-haiku-5-5
 - `2026-12-25` ➕ AgentRouter 上线模型：deepseek-v4.1-flash、gemini-4-carbon、gemini-4-neon、gemini-4-neon1 等 5 个
 - `2026-12-25` ➖ AgentRouter 下线模型：gpt-5.6-sol、gpt-6.1-sol
 - `2026-12-25` 📢 AgentRouter 发了公告：📢 备用域名正式上线 为进一步提升服务可用性，本站现已推出备用域名：🔗 https://ps.air-outer.com 访问不了原域名的中国大陆用户可使用此域名，备用域名支持 API 接口调用 与 官网访问，与原域名功能完全一致。 原域名 https://agentrout
 - `2026-12-25` 📢 AgentRouter 发了公告：🎁 官方社区平台汇总 欢迎加入或关注以下官方渠道，获取最新动态与支持： 📱 QQ 群（会定期清人，没进多试几次） · 1群：1054950616 · 2群：1091388133 · 3群：700583832 💬 Discord（有中文交流频道） https://discor
-- `2026-12-25` 🆕 新收录 OmniAI：注册送 88 站内刀，每日签到 288 站内刀
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
