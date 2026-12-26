@@ -8,6 +8,8 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-26
 
+- 🟢 DoCode 恢复在线 <sub>13:01 UTC</sub>
+- ➕ 大汉 API 上线模型：claude-opus-5:free <sub>13:01 UTC</sub>
 - 🔴 DoCode 探测不到了：注册页与公开接口都没响应 <sub>05:53 UTC</sub>
 
 ## 2026-12-25
