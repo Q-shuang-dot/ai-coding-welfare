@@ -11,6 +11,8 @@
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--26%2005.53%20UTC-informational" alt="数据更新">
 </p>
 
+[![Verified on FreeAPI](https://findfreeapi.com/api/badge/ai-coding-welfare)](https://findfreeapi.com/en/service/ai-coding-welfare?utm_source=badge)
+
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode 注册</b></a> ·
   <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>蚂蚁数科 MaaS 注册</b></a> ·
