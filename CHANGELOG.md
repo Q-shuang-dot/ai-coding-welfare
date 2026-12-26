@@ -8,6 +8,8 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-26
 
+- ➕ 熊猫API 上线模型：熊猫-生图-8-gemini-nano-banana-3 <sub>21:49 UTC</sub>
+- ➕ 大汉 API 上线模型：megaseek-deepseek-v4-1-flash、nano-banana <sub>21:49 UTC</sub>
 - 🟢 DoCode 恢复在线 <sub>13:01 UTC</sub>
 - ➕ 大汉 API 上线模型：claude-opus-5:free <sub>13:01 UTC</sub>
 - 🔴 DoCode 探测不到了：注册页与公开接口都没响应 <sub>05:53 UTC</sub>
