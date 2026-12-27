@@ -6,6 +6,10 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-27
+
+- ➕ 熊猫API 上线模型：熊猫-K-19-kiro-claude-sonnet-5-6、熊猫-X-24-kiro-claude-opus-5.6 <sub>05:44 UTC</sub>
+
 ## 2026-12-26
 
 - ➕ 熊猫API 上线模型：熊猫-生图-8-gemini-nano-banana-3 <sub>21:49 UTC</sub>
@@ -407,9 +411,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 - 📢 AgentRouter 发了公告：📢 不当使用行为封禁说明 为维护服务公平，平台禁止以下不当行为： · 批量注册/获取额度 · 自动化刷量套利 · 转售、共享账号及额度 · 虚假邀请欺诈 · 恶意绕过限制、干扰服务 违规账号将封禁，名单见 Discord 🚫blocked-history 频道。 申诉请联系： <sub>03:05 UTC</sub>
 - 📢 AgentRouter 发了公告：因受到恶意举报影响，近期服务稳定性遇到巨大挑战，导致Claude系列模型大规模停用。 为保障后续提升服务质量、及时同步信息，我们已启用新的官方 Discord，并在新的官方X更新动态。 为避免走失，请大家有序移步： 新的 Discord： 👉 https://discord.g <sub>03:05 UTC</sub>
 - 📢 DoCode 发了公告：生图功能暂时不可用，原因为 OpenAI 官方协议变更。 预计这两天修复好 <sub>03:05 UTC</sub>
-
-## 2026-10-14
-
-- ➕ 年华 API 上线模型：gemini-3.7-flash、gemini-3.8-flash、gemini-4-argon <sub>11:51 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
