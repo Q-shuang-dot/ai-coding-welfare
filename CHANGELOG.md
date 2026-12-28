@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-28
 
+- ➖ 熊猫API 下线模型：熊猫-按量-满血非量化-deepseek-v4.1-flash <sub>22:27 UTC</sub>
 - ➕ 熊猫API 上线模型：熊猫-openrouter-88-claude-opus-5.6 <sub>06:31 UTC</sub>
 - ➕ 大汉 API 上线模型：kimi-k3.2-flash:free <sub>06:31 UTC</sub>
 - ➖ 大汉 API 下线模型：megaseek-deepseek-v4-1-flash <sub>06:31 UTC</sub>
