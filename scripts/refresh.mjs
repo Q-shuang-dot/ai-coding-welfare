@@ -31,7 +31,8 @@ const previous = await loadPrevious();
 
 const snapshots = await Promise.all(
   sites.map(async (site) => {
-    const [snap, signup] = await Promise.all([probeSite(site), probeUrl(site.signupUrl)]);
+    const signup = await probeUrl(site.signupUrl);
+    const snap = await probeSite(site, site.panel === 'arcabox' ? () => fetchJson(site.statusApi) : undefined);
     const mirrors = await Promise.all(
       (site.mirrors ?? []).map(async (m) => ({
         homeUrl: m.homeUrl,

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:27:47.700Z",
+  "generatedAt": "2026-12-29T06:46:55.602Z",
   "source": "https://github.com/Q-shuang-dot/ai-coding-welfare",
   "license": "MIT",
   "count": 14,
@@ -417,65 +417,77 @@
       "page": "https://q-shuang-dot.github.io/ai-coding-welfare/sites/redapi/"
     },
     {
-      "id": "xingchi",
-      "name": "星驰管家",
-      "subtitle": "Telegram AI Coding 福利站 · 注册送 $1,000，首签 $300，首日合计 $1,300",
+      "id": "arcabox",
+      "name": "ArcaBox（方舟 Ai）",
+      "subtitle": "Sub2API 大模型网关 · 带有邀请参数的注册入口 · 额度、套餐与模型以站内公示为准",
       "paid": false,
       "recommended": false,
       "tags": [
-        "Telegram",
-        "公益站",
-        "免费额度",
-        "GPT-6.1-Sol"
+        "Sub2API",
+        "大模型网关",
+        "Free API credits",
+        "Claude Code",
+        "Codex CLI",
+        "OpenAI",
+        "Anthropic"
       ],
       "highlights": [
-        "按提供的信息，注册赠送 $1,000，完成签到再领 $300，首日合计 $1,300。",
-        "目前仅提供 gpt-6.1-sol，模型倍率 0.5。",
-        "通过 Telegram 机器人注册和使用；邀请参数已放入注册链接。"
+        "本页提供带 aff=X4XF2GT45H5K 推广参数的 ArcaBox 注册链接；星驰已移入历史区，不再作为主推荐入口。",
+        "面板提供 OpenAI / Anthropic 接入引导；实际可用协议、模型、售价和分组权限以登录后的清单为准。",
+        "公开配置登记了邮箱注册和 GitHub 等入口；是否可通过邀请拿到赠送或奖励，应以站内规则为准。"
       ],
       "credits": {
-        "signup": 1000,
-        "dailyCheckin": 300,
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
         "approx": false
       },
-      "endpoints": {},
-      "signupUrl": "https://t.me/xingchi66bot?start=inv_8672125617",
-      "homeUrl": "https://t.me/xingchi66bot",
+      "endpoints": {
+        "openai": "https://arcabox.org/v1"
+      },
+      "signupUrl": "https://arcabox.org/register?aff=X4XF2GT45H5K",
+      "homeUrl": "https://arcabox.org",
       "docsUrl": null,
       "inviteCode": null,
       "register": {
         "methods": [
-          "Telegram"
+          "邮箱 + 密码",
+          "GitHub"
         ],
         "requirements": [
-          "通过本页 Telegram 邀请链接启动 @xingchi66bot。",
-          "注册送 $1,000；每日签到额度按站内规则领取。"
+          "从本页带 aff=X4XF2GT45H5K 的链接进入注册页；邀请归属及返利以站内为准，不保证双方都有额度。",
+          "当前公开配置开启注册和邮箱验证，列出了 @qq.com、*.edu.cn 邮箱后缀；其他邮箱或 GitHub 注册的条件请以实际表单为准，不绕过门槛。",
+          "注册页需同意站点条款；创建账号前核对账号和用量规则。本条目只提供入口，不提供绕过注册、计费或鉴权的方法。"
         ]
       },
       "earnMore": [
-        "每日进入机器人按站内规则签到，额度为 $300/天（以站内公示为准）。"
+        "注册后在控制台查看个人页面、邀请/推荐活动及公告，确认当前新人赠送、邀请条件、每日签到和到账规则。",
+        "公开设置显示站点有订阅入口；如需使用，核对实际套餐、价格、适用范围和续费条件，不把订阅等同于免费额度。"
       ],
       "caveats": [
-        "注册、签到福利及 0.5 倍率依据提交信息登记，使用前请在机器人内核对最新规则。",
-        "目前只登记 gpt-6.1-sol；暂未公开 API 地址与独立状态接口。"
+        "星驰不再用于主推荐是按用户反馈处理，不代表已验证该站其他渠道全部停用或不可用。",
+        "ArcaBox 与星驰不是同一个平台；本次只替换推荐与注册入口，不迁移既有账号、余额或会员。",
+        "本站未在公开接口看到注册送额度的数值，也未登录验证邀请到账或任何第三方奖励；因此首日可得不写金额。「额度待核对」不是余额为零，也不是免费承诺。",
+        "公开设置只说明站点配置；模型、价格、额度和邀请规则可随时变化。先看登录后仪表盘，再决定是否付费。",
+        "第三方注册限制、区域或账号风控以服务方实际规则为准。仅从提供的邀请链接接入，不需要把密码、令牌或邮箱验证码交给代理。"
       ],
-      "remarks": null,
+      "remarks": "星驰原位置已换成 ArcaBox；额度未公开，注册前先核对。",
       "faq": [
         [
-          "星驰管家首日能领多少额度？",
-          "按提交信息，注册送 $1,000，首日签到再领 $300，合计 $1,300；具体到账及活动规则以机器人内公示为准。"
+          "ArcaBox 注册送多少额度？",
+          "公开设置和注册页无法核对赠送数值、提现或邀请返利；请登录后看站内公告和邀请页，本页不承诺金额。"
         ],
         [
-          "提供哪些模型，倍率是多少？",
-          "目前仅登记 gpt-6.1-sol，倍率 0.5。"
+          "ArcaBox 支持 Claude Code 和 Codex 吗？",
+          "站内 Keys 页面展示 Anthropic 和 OpenAI 接入引导，模型广场可查看可用模型。这里登记的是接入方式，不代表账号已经开通对所有模型或协议的权限。"
         ],
         [
-          "如何注册和获取接入配置？",
-          "通过本页邀请链接启动 @xingchi66bot，按机器人提示注册，并在机器人内查看 API Base URL、Key 和客户端配置。"
+          "可以从别的链接注册吗？",
+          "本页的邀请参数是 aff=X4XF2GT45H5K。其他链接是否提供不同的额度归属或返利，看站方规则；不用绕过邮箱验证等注册条件。"
         ]
       ],
-      "reviewedAt": "2026-11-19",
-      "page": "https://q-shuang-dot.github.io/ai-coding-welfare/sites/xingchi/"
+      "reviewedAt": "2026-12-29",
+      "page": "https://q-shuang-dot.github.io/ai-coding-welfare/sites/arcabox/"
     },
     {
       "id": "api520",

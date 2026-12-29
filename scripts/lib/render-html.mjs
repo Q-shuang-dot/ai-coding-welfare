@@ -44,10 +44,13 @@ function siteCard(site, snap) {
   const shut = route.state === 'closed';
   const protocols = Object.keys(site.endpoints ?? {});
   const checkin = p.daily != null || snap?.checkinEnabled === true;
+  const unknownQuota = site.panel === 'arcabox' || snap?.quotaPublic === false;
   const search = [site.name, site.subtitle, ...(site.tags ?? []), ...(site.highlights ?? [])].join(' ');
 
   const credit = p.firstDay != null
     ? `首日 <b${shut ? ' class="struck"' : ''}>${usd(p.firstDay, p.approx, p.unit)}</b>${p.daily != null ? ` / 每天 ${usd(p.daily, p.approx, p.unit)}` : ''}`
+    : unknownQuota
+      ? '额度待核对'
     : snap?.checkinEnabled
       ? '每日签到'
       : snap?.checkinEnabled === false
@@ -55,6 +58,7 @@ function siteCard(site, snap) {
         : '额度未知';
 
   const meta = [
+    ...(unknownQuota ? ['额度未公开'] : []),
     route.short ? `注册：${esc(route.short)}` : null,
     snap?.latencyMs != null ? `${snap.latencyMs}ms` : null,
     snap?.models?.length ? `${snap.models.length} 模型` : null,
@@ -74,7 +78,7 @@ ${route.note ? `          <div class="notice">${esc(route.note)}</div>` : ''}
         <div class="meta">${credit}</div>
         <div class="actions">
           <a class="btn ${shut ? 'btn-ghost' : 'btn-primary'}" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${
-            shut ? `打开 ${esc(site.name)} →` : `免费注册 →`
+            shut ? `打开 ${esc(site.name)} →` : `${p.unit === 'free' || p.firstDay > 0 || !unknownQuota ? '免费注册' : '注册'} →`
           }</a>
           <a class="btn btn-ghost" href="sites/${esc(site.id)}/">详情 →</a>
         </div>

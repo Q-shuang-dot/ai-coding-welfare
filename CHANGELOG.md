@@ -6,6 +6,11 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-29
+
+- 🆕 新收录 ArcaBox（方舟 Ai）：替换星驰的注册入口，赠送额度未公开 <sub>06:46 UTC</sub>
+- 🗑️ 移入历史区 星驰管家：用户反馈邀请新用户不再给额度，由 ArcaBox 替换入口 <sub>06:46 UTC</sub>
+
 ## 2026-12-28
 
 - ➖ 熊猫API 下线模型：熊猫-按量-满血非量化-deepseek-v4.1-flash <sub>22:27 UTC</sub>
@@ -386,9 +391,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 ## 2026-10-20
 
 - ➕ 年华 API 上线模型：agnes-2.5-flash、agnes-3.0-flash、agnes-image-2.0-flash、agnes-image-2.1-flash 等 6 个 <sub>17:09 UTC</sub>
-
-## 2026-10-17
-
-- 📢 新疆幻城网安 发了公告：DeepSeek-V4.1-Flash我站svip已经切换为DeepSeek-V4.1-Flash-10.17您无需改动，正常使用即可使用1017最新版，免费用户目前依旧没有切换为最新版，请耐心等待 <sub>15:34 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->

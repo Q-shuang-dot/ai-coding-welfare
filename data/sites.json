@@ -855,115 +855,150 @@
       "reviewedAt": "2026-11-24"
     },
     {
-      "id": "xingchi",
-      "name": "星驰管家",
-      "subtitle": "Telegram AI Coding 福利站 · 注册送 $1,000，首签 $300，首日合计 $1,300",
+      "id": "arcabox",
+      "name": "ArcaBox（方舟 Ai）",
+      "subtitle": "Sub2API 大模型网关 · 带有邀请参数的注册入口 · 额度、套餐与模型以站内公示为准",
       "recommended": false,
+      "panel": "arcabox",
       "credits": {
-        "signup": 1000,
-        "dailyCheckin": 300,
+        "signup": null,
+        "invite": null,
+        "dailyCheckin": null,
         "approx": false
       },
-      "signupUrl": "https://t.me/xingchi66bot?start=inv_8672125617",
-      "homeUrl": "https://t.me/xingchi66bot",
-      "statusApi": "https://t.me/xingchi66bot?start=inv_8672125617",
-      "panel": "relay",
+      "signupUrl": "https://arcabox.org/register?aff=X4XF2GT45H5K",
+      "homeUrl": "https://arcabox.org",
+      "statusApi": "https://arcabox.org/api/v1/settings/public",
+      "pricingApi": null,
       "mirrors": [],
+      "endpoints": {
+        "openai": "https://arcabox.org/v1"
+      },
       "tags": [
-        "Telegram",
-        "公益站",
-        "免费额度",
-        "GPT-6.1-Sol"
+        "Sub2API",
+        "大模型网关",
+        "Free API credits",
+        "Claude Code",
+        "Codex CLI",
+        "OpenAI",
+        "Anthropic"
       ],
       "highlights": [
-        "按提供的信息，注册赠送 $1,000，完成签到再领 $300，首日合计 $1,300。",
-        "目前仅提供 gpt-6.1-sol，模型倍率 0.5。",
-        "通过 Telegram 机器人注册和使用；邀请参数已放入注册链接。"
+        "本页提供带 aff=X4XF2GT45H5K 推广参数的 ArcaBox 注册链接；星驰已移入历史区，不再作为主推荐入口。",
+        "面板提供 OpenAI / Anthropic 接入引导；实际可用协议、模型、售价和分组权限以登录后的清单为准。",
+        "公开配置登记了邮箱注册和 GitHub 等入口；是否可通过邀请拿到赠送或奖励，应以站内规则为准。"
       ],
-      "modelsNote": "按站方提供的信息登记：目前仅 gpt-6.1-sol，倍率 0.5；具体价格、可用性与额度规则以机器人内公示为准。",
-      "modelsSource": "manual",
+      "codexWireApi": "responses",
+      "modelsNote": "公开模型接口需要 API Key（匿名请求返回 401）；注册页与公开设置不提供模型清单、价格或倍率。注册后在控制台「模型广场」「定价」查看自己权限范围内的模型与协议，不猜默认模型。",
+      "modelsSource": "login-required",
       "register": {
         "methods": [
-          "Telegram"
+          "邮箱 + 密码",
+          "GitHub"
         ],
         "requirements": [
-          "通过本页 Telegram 邀请链接启动 @xingchi66bot。",
-          "注册送 $1,000；每日签到额度按站内规则领取。"
+          "从本页带 aff=X4XF2GT45H5K 的链接进入注册页；邀请归属及返利以站内为准，不保证双方都有额度。",
+          "当前公开配置开启注册和邮箱验证，列出了 @qq.com、*.edu.cn 邮箱后缀；其他邮箱或 GitHub 注册的条件请以实际表单为准，不绕过门槛。",
+          "注册页需同意站点条款；创建账号前核对账号和用量规则。本条目只提供入口，不提供绕过注册、计费或鉴权的方法。"
         ]
       },
       "setup": {
-        "client": "仅 gpt-6.1-sol（倍率 0.5）",
-        "note": "在 Telegram 机器人内完成注册并查看 API Base URL、Key 与客户端配置；此处不预设未公开的接入地址。",
+        "client": "OpenAI / Anthropic（按账号可用分组与模型）",
+        "note": "控制台创建 API Key 后，在 Keys 页复制对应客户端的配置。公开配置中的 Base URL 是 https://arcabox.org；OpenAI 兼容入口使用 /v1，Claude Code 客户端填 Anthropic 协议的 Base URL（通常不带 /v1），具体以控制台和模型广场当前标注的协议为准。",
         "steps": [
-          "打开 Telegram 邀请入口并启动 @xingchi66bot。",
-          "在机器人内按提示注册，核对赠送额度并完成每日签到。",
-          "从机器人内获取 API Base URL 和 Key；模型选择 gpt-6.1-sol。"
+          "从本页注册链接进入，按页面要求完成账号验证并登录控制台。",
+          "在「模型广场」或「定价」核对可用模型、所属分组和协议，在「API 密钥」创建自己的 Key；不要把 Key 写进公开仓库。",
+          "在 Keys 页按平台（Anthropic 或 OpenAI）选择配置并使用已确认可用的模型。确认 Codex 路径显示 OpenAI 平台且网关支持相应端点；若选 Responses API，对应 client 的 wire_api 用 responses。示例不预填模型名。"
         ],
-        "dashboardUrl": "https://t.me/xingchi66bot?start=inv_8672125617"
+        "dashboardUrl": "https://arcabox.org/register?aff=X4XF2GT45H5K"
       },
       "earnMore": [
-        "每日进入机器人按站内规则签到，额度为 $300/天（以站内公示为准）。"
+        "注册后在控制台查看个人页面、邀请/推荐活动及公告，确认当前新人赠送、邀请条件、每日签到和到账规则。",
+        "公开设置显示站点有订阅入口；如需使用，核对实际套餐、价格、适用范围和续费条件，不把订阅等同于免费额度。"
       ],
       "caveats": [
-        "注册、签到福利及 0.5 倍率依据提交信息登记，使用前请在机器人内核对最新规则。",
-        "目前只登记 gpt-6.1-sol；暂未公开 API 地址与独立状态接口。"
+        "星驰不再用于主推荐是按用户反馈处理，不代表已验证该站其他渠道全部停用或不可用。",
+        "ArcaBox 与星驰不是同一个平台；本次只替换推荐与注册入口，不迁移既有账号、余额或会员。",
+        "本站未在公开接口看到注册送额度的数值，也未登录验证邀请到账或任何第三方奖励；因此首日可得不写金额。「额度待核对」不是余额为零，也不是免费承诺。",
+        "公开设置只说明站点配置；模型、价格、额度和邀请规则可随时变化。先看登录后仪表盘，再决定是否付费。",
+        "第三方注册限制、区域或账号风控以服务方实际规则为准。仅从提供的邀请链接接入，不需要把密码、令牌或邮箱验证码交给代理。"
       ],
       "community": [
-        "Telegram 机器人：https://t.me/xingchi66bot"
+        "Telegram 群：https://t.me/arcaboxchat",
+        "官方站：https://arcabox.org"
       ],
-      "en": {
-        "subtitle": "Telegram AI coding service · $1,000 on signup plus $300 first check-in ($1,300 day one)",
-        "highlights": [
-          "Per submitted details: $1,000 signup credit plus $300 for the first check-in, $1,300 total on day one.",
-          "Only gpt-6.1-sol is listed, at a 0.5 model ratio.",
-          "Sign up and use the service through its Telegram bot; the invite parameter is included in the link."
+      "reviewedAt": "2026-12-29",
+      "faq": [
+        [
+          "ArcaBox 注册送多少额度？",
+          "公开设置和注册页无法核对赠送数值、提现或邀请返利；请登录后看站内公告和邀请页，本页不承诺金额。"
         ],
-        "modelsNote": "Per submitted details, only gpt-6.1-sol is listed at a 0.5 ratio. Confirm pricing, availability and credit terms in the bot.",
+        [
+          "ArcaBox 支持 Claude Code 和 Codex 吗？",
+          "站内 Keys 页面展示 Anthropic 和 OpenAI 接入引导，模型广场可查看可用模型。这里登记的是接入方式，不代表账号已经开通对所有模型或协议的权限。"
+        ],
+        [
+          "可以从别的链接注册吗？",
+          "本页的邀请参数是 aff=X4XF2GT45H5K。其他链接是否提供不同的额度归属或返利，看站方规则；不用绕过邮箱验证等注册条件。"
+        ]
+      ],
+      "remarks": "星驰原位置已换成 ArcaBox；额度未公开，注册前先核对。",
+      "en": {
+        "name": "ArcaBox",
+        "subtitle": "Sub2API AI gateway · registration with a referral parameter · check credit, plans and model availability in your dashboard",
+        "highlights": [
+          "This page has an ArcaBox registration link with aff=X4XF2GT45H5K. Xingchi has moved to the archive and is no longer a recommended entry.",
+          "The panel includes OpenAI / Anthropic client setup guides. The protocols, models, prices and groups available depend on your account.",
+          "Email and GitHub are listed as signup options in the public settings. Confirm any referral credit or reward in the service itself."
+        ],
+        "modelsNote": "The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.",
         "register": {
           "methods": [
-            "Telegram"
+            "Email + password",
+            "GitHub"
           ],
           "requirements": [
-            "Start @xingchi66bot through this Telegram invite link.",
-            "$1,000 signup credit; claim the daily check-in credit under the service's rules."
+            "Open this page's link with the aff=X4XF2GT45H5K referral parameter. Credit for either account is subject to the service's terms and is not guaranteed.",
+            "Public settings enable registration and email verification and list @qq.com and *.edu.cn suffixes. Other suffixes or third-party signup can have different conditions; check the registration form.",
+            "Signup requires agreeing to the service terms. Review the account and usage rules before creating an account."
           ]
         },
         "setup": {
-          "client": "gpt-6.1-sol only (ratio 0.5)",
-          "note": "Complete signup in the Telegram bot and retrieve the API Base URL, key and client configuration there; no unpublished endpoint is assumed.",
+          "client": "OpenAI / Anthropic, depending on available models and groups",
+          "note": "After signing up, create a key in the console and copy the settings for your selected client on the Keys page. The public Base URL is https://arcabox.org. OpenAI-compatible access uses /v1; configure the Anthropic protocol in Claude Code as directed by the console (usually without /v1). For Codex, confirm that its chosen platform supports the endpoint; use wire_api = responses for the Responses API. No model is assumed.",
           "steps": [
-            "Open the Telegram invite and start @xingchi66bot.",
-            "Follow the bot's signup steps, verify the credit and claim the daily check-in.",
-            "Retrieve the API Base URL and key from the bot; select gpt-6.1-sol."
+            "Open the registration link, complete the required verification and sign in to the console.",
+            "Check the model catalog or pricing for your available models, groups and protocols. Create your own API key and keep it private.",
+            "Use the platform-specific template on the Keys page for your verified model. Confirm the actual client settings and endpoint compatibility before use."
           ],
-          "dashboardUrl": "https://t.me/xingchi66bot?start=inv_8672125617"
+          "dashboardUrl": "https://arcabox.org/register?aff=X4XF2GT45H5K"
         },
         "earnMore": [
-          "Check in through the bot daily for $300/day, subject to the bot's current terms."
+          "Check announcements, account information and the referrals page in the console for current signup credit, eligibility, daily check-in and settlement terms.",
+          "Subscription options are visible in the public settings. If using them, review the plan, price, scope and renewal conditions; a subscription is not a credit giveaway."
         ],
         "caveats": [
-          "Signup, check-in and the 0.5 ratio are recorded from submitted details; verify current terms in the bot.",
-          "Only gpt-6.1-sol is listed; no separate API endpoint or status API is published."
+          "The user reported that referrals no longer earn credit on Xingchi. This archive entry does not claim to have verified its other channels.",
+          "ArcaBox and Xingchi are different services. This change replaces the directory entry, not existing accounts, balances or memberships.",
+          "No public signup or referral bonus values were verified. An unlisted credit amount does not mean zero or a free offer. Model availability and prices change; check your console before paying.",
+          "Registration restrictions and risk controls are governed by the service. Use the provided referral link normally, without sharing passwords, tokens or email verification codes with an intermediary."
         ],
         "community": [
-          "Telegram bot: https://t.me/xingchi66bot"
-        ]
-      },
-      "faq": [
-        [
-          "星驰管家首日能领多少额度？",
-          "按提交信息，注册送 $1,000，首日签到再领 $300，合计 $1,300；具体到账及活动规则以机器人内公示为准。"
+          "Telegram group: https://t.me/arcaboxchat",
+          "Official site: https://arcabox.org"
         ],
-        [
-          "提供哪些模型，倍率是多少？",
-          "目前仅登记 gpt-6.1-sol，倍率 0.5。"
+        "faq": [
+          [
+            "How much does ArcaBox award on signup?",
+            "The public settings and registration page do not provide a verifiable signup or referral bonus amount. Check your console and announcements; this page makes no monetary promise."
+          ],
+          [
+            "Does ArcaBox support Claude Code and Codex?",
+            "The site provides Anthropic and OpenAI client setup guides. Model catalog access and available protocols depend on the account; this listing does not guarantee access."
+          ]
         ],
-        [
-          "如何注册和获取接入配置？",
-          "通过本页邀请链接启动 @xingchi66bot，按机器人提示注册，并在机器人内查看 API Base URL、Key 和客户端配置。"
-        ]
-      ],
-      "reviewedAt": "2026-11-19"
+        "remarks": "ArcaBox now occupies Xingchi's former position. Credit amount is unpublished; check your account before paying."
+      }
     },
     {
       "id": "api520",
@@ -2459,6 +2494,122 @@
         "at": "2026-11-02",
         "reason": "2026-11-01 22:02 UTC 起注册页与公开接口连续探测不到（首页、注册页、状态接口都没响应），确认停运，移入历史区；站点恢复后可重新收录"
       }
+    },
+    {
+      "id": "xingchi",
+      "name": "星驰管家",
+      "subtitle": "Telegram AI Coding 福利站 · 注册送 $1,000，首签 $300，首日合计 $1,300",
+      "recommended": false,
+      "credits": {
+        "signup": 1000,
+        "dailyCheckin": 300,
+        "approx": false
+      },
+      "signupUrl": "https://t.me/xingchi66bot?start=inv_8672125617",
+      "homeUrl": "https://t.me/xingchi66bot",
+      "statusApi": "https://t.me/xingchi66bot?start=inv_8672125617",
+      "panel": "relay",
+      "mirrors": [],
+      "tags": [
+        "Telegram",
+        "公益站",
+        "免费额度",
+        "GPT-6.1-Sol"
+      ],
+      "highlights": [
+        "按提供的信息，注册赠送 $1,000，完成签到再领 $300，首日合计 $1,300。",
+        "目前仅提供 gpt-6.1-sol，模型倍率 0.5。",
+        "通过 Telegram 机器人注册和使用；邀请参数已放入注册链接。"
+      ],
+      "modelsNote": "按站方提供的信息登记：目前仅 gpt-6.1-sol，倍率 0.5；具体价格、可用性与额度规则以机器人内公示为准。",
+      "modelsSource": "manual",
+      "register": {
+        "methods": [
+          "Telegram"
+        ],
+        "requirements": [
+          "通过本页 Telegram 邀请链接启动 @xingchi66bot。",
+          "注册送 $1,000；每日签到额度按站内规则领取。"
+        ]
+      },
+      "setup": {
+        "client": "仅 gpt-6.1-sol（倍率 0.5）",
+        "note": "在 Telegram 机器人内完成注册并查看 API Base URL、Key 与客户端配置；此处不预设未公开的接入地址。",
+        "steps": [
+          "打开 Telegram 邀请入口并启动 @xingchi66bot。",
+          "在机器人内按提示注册，核对赠送额度并完成每日签到。",
+          "从机器人内获取 API Base URL 和 Key；模型选择 gpt-6.1-sol。"
+        ],
+        "dashboardUrl": "https://t.me/xingchi66bot?start=inv_8672125617"
+      },
+      "earnMore": [
+        "每日进入机器人按站内规则签到，额度为 $300/天（以站内公示为准）。"
+      ],
+      "caveats": [
+        "注册、签到福利及 0.5 倍率依据提交信息登记，使用前请在机器人内核对最新规则。",
+        "目前只登记 gpt-6.1-sol；暂未公开 API 地址与独立状态接口。"
+      ],
+      "community": [
+        "Telegram 机器人：https://t.me/xingchi66bot"
+      ],
+      "en": {
+        "subtitle": "Telegram AI coding service · $1,000 on signup plus $300 first check-in ($1,300 day one)",
+        "highlights": [
+          "Per submitted details: $1,000 signup credit plus $300 for the first check-in, $1,300 total on day one.",
+          "Only gpt-6.1-sol is listed, at a 0.5 model ratio.",
+          "Sign up and use the service through its Telegram bot; the invite parameter is included in the link."
+        ],
+        "modelsNote": "Per submitted details, only gpt-6.1-sol is listed at a 0.5 ratio. Confirm pricing, availability and credit terms in the bot.",
+        "register": {
+          "methods": [
+            "Telegram"
+          ],
+          "requirements": [
+            "Start @xingchi66bot through this Telegram invite link.",
+            "$1,000 signup credit; claim the daily check-in credit under the service's rules."
+          ]
+        },
+        "setup": {
+          "client": "gpt-6.1-sol only (ratio 0.5)",
+          "note": "Complete signup in the Telegram bot and retrieve the API Base URL, key and client configuration there; no unpublished endpoint is assumed.",
+          "steps": [
+            "Open the Telegram invite and start @xingchi66bot.",
+            "Follow the bot's signup steps, verify the credit and claim the daily check-in.",
+            "Retrieve the API Base URL and key from the bot; select gpt-6.1-sol."
+          ],
+          "dashboardUrl": "https://t.me/xingchi66bot?start=inv_8672125617"
+        },
+        "earnMore": [
+          "Check in through the bot daily for $300/day, subject to the bot's current terms."
+        ],
+        "caveats": [
+          "Signup, check-in and the 0.5 ratio are recorded from submitted details; verify current terms in the bot.",
+          "Only gpt-6.1-sol is listed; no separate API endpoint or status API is published."
+        ],
+        "community": [
+          "Telegram bot: https://t.me/xingchi66bot"
+        ]
+      },
+      "faq": [
+        [
+          "星驰管家首日能领多少额度？",
+          "按提交信息，注册送 $1,000，首日签到再领 $300，合计 $1,300；具体到账及活动规则以机器人内公示为准。"
+        ],
+        [
+          "提供哪些模型，倍率是多少？",
+          "目前仅登记 gpt-6.1-sol，倍率 0.5。"
+        ],
+        [
+          "如何注册和获取接入配置？",
+          "通过本页邀请链接启动 @xingchi66bot，按机器人提示注册，并在机器人内查看 API Base URL、Key 和客户端配置。"
+        ]
+      ],
+      "reviewedAt": "2026-11-19",
+      "archived": {
+        "at": "2026-12-29",
+        "reason": "用户反馈邀请新用户不再给额度；已由 ArcaBox（方舟 Ai）替换。此前登记的奖励未重新核实。"
+      },
+      "remarks": "已从主列表移至历史区；不再推荐注册。"
     }
   ]
 }

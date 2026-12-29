@@ -7,12 +7,14 @@ import { probeNewApi } from './newapi.mjs';
 import { probeVibeCode } from './vibecode.mjs';
 import { probeMatrix } from './matrix.mjs';
 import { probeRelay } from './relay.mjs';
+import { probeArcaBox } from './arcabox.mjs';
 
 export const PANELS = {
   newapi: probeNewApi,
   vibecode: probeVibeCode,
   matrix: probeMatrix,
   relay: probeRelay,
+  arcabox: probeArcaBox,
 };
 
 export const DEFAULT_PANEL = 'newapi';

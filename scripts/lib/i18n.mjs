@@ -108,7 +108,7 @@ const en = {
   quickstart: {
     lead: '**Just want to use Claude Code right now?** Three steps:',
     steps: [
-      'Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Credits are attached to the invite link — stripping it usually costs you the bonus.',
+      'Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Any signup or referral bonus depends on the service and its current terms.',
       'In the dashboard, create a key under "Tokens / API Keys".',
       "Run the helper script below, or copy the environment variables from that service's section.",
     ],
@@ -319,7 +319,7 @@ const en = {
   disclaimer: {
     title: '⚠️ Disclaimer',
     items: [
-      '- The signup links on this page are **invite links**: both sides receive credits from the service, and they do not change your signup flow or how much you get.',
+      '- Some signup links on this page include **referral parameters**. Any signup or referral credit depends on the service and its current terms; it may not be available.',
       '- This repo only aggregates information and is **not affiliated with any of these services**. No fees are collected and no availability is promised. Community services can change rules, rate-limit, or shut down at any time.',
       '- Do not hand production keys, private data, or company code to relay services of unknown origin; use official APIs for anything important.',
       '- Follow each service and upstream provider terms of use. Bulk registration, traffic farming, and reselling credits are prohibited — bans are on you.',
@@ -400,7 +400,7 @@ const zh = {
   quickstart: {
     lead: '**只想快点用上 Claude Code？** 三步：',
     steps: [
-      '点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等），额度是按邀请链接发放的，别走裸链',
+      '点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准',
       '后台「令牌 / API Keys」新建一个 Key',
       '跑一键脚本，或手抄下面对应站点的环境变量',
     ],
@@ -593,7 +593,7 @@ const zh = {
   disclaimer: {
     title: '⚠️ 免责声明',
     items: [
-      '- 本页注册链接为**邀请链接**，通过它注册双方都会获得站点发放的额度；不影响你的注册流程与额度多少。',
+      '- 本页部分注册链接带有**邀请参数**；是否赠送额度、邀请双方能否获得奖励，以各站当前规则为准。',
       '- 本仓库只做信息聚合，**与各站点无隶属关系**，不代收费用、不承诺可用性。公益站随时可能改规则、限速或关站。',
       '- 请勿把生产密钥、隐私数据、企业代码丢给来源不明的中转服务；重要项目请用官方 API。',
       '- 请遵守各站点与上游模型服务商的使用条款，禁止批量注册、刷量、转售额度等行为，封号自负。',

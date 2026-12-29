@@ -7,6 +7,7 @@ import { coverage } from './history.mjs';
 import { pack, siteCopy, loginMethod, unitStyle, DEFAULT_LANG } from './i18n.mjs';
 import { archivedAt, archivedReason } from './archived.mjs';
 import { communityReadme } from './community.mjs';
+import { registrationTerms, signupState as statusFromSub2 } from './arcabox.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
 const shield = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
@@ -54,7 +55,7 @@ function overviewTable(sites, liveById, lang) {
     const l = liveById.get(s.id) ?? {};
     const copy = siteCopy(s, lang);
     const plan = creditPlan(s, l);
-    const route = signupRoute(l, lang);
+    const route = s.panel === 'arcabox' ? statusFromSub2(l) : signupRoute(l, lang);
     // 「在线」和「收不收新用户」是两件事：站点活得好好的但停注了，对新用户就是死路，
     // 状态栏必须说出来，否则下面那个「首日可得 $120」是在骗人点链接
     const state = l.online ? (route.state === 'closed' ? t.stateShut : t.stateOnline) : t.stateDown;
@@ -65,7 +66,7 @@ function overviewTable(sites, liveById, lang) {
           ? route.state === 'closed'
             ? `~~${usd(plan.firstDay, plan.approx, plan.unit, lang)}~~`
             : `**${usd(plan.firstDay, plan.approx, plan.unit, lang)}**`
-          : t.announced;
+          : s.panel === 'arcabox' || l?.quotaPublic === false ? (lang === DEFAULT_LANG ? '以站内为准' : 'Check the dashboard') : t.announced;
     const checkin =
       perDay(plan, lang) ??
       (l.checkinEnabled ? t.checkinYes : l.checkinEnabled === false ? t.checkinNo : '—');
@@ -218,7 +219,7 @@ function siteSection(site, snap, lang, meta) {
     '',
     t.requirements,
     '',
-    [...(copy.register?.requirements ?? []).map((r) => `- ${r}`)].join('\n') || t.requirementsNone,
+    [...(copy.register?.requirements ?? []), ...(lang === DEFAULT_LANG && snap?.signupRequirements?.length ? [registrationTerms(snap, lang)] : [])].map((r) => `- ${r}`).join('\n') || t.requirementsNone,
     '',
     (site.endpoints?.anthropic || site.endpoints?.openai) ? t.setup : t.usage,
     '',
@@ -308,7 +309,7 @@ function codeBlocks(site, claude, openai, lang, name) {
       `name = "${name}"`,
       `base_url = "${oai}"`,
       `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-      'wire_api = "chat"',
+      `wire_api = "${site.codexWireApi ?? 'chat'}"`,
       F,
       '',
       '</details>',

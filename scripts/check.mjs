@@ -47,7 +47,7 @@ if (typeof globalThis.fetch === 'undefined') {
   globalThis.fetch = async () => ({ ok: true, status: 200, headers: new globalThis.Headers(), url: '' });
 }
 
-async function probe(url) {
+async function probe(url, { json = false } = {}) {
   const t = Date.now();
   // 和 lib/newapi.mjs 同一条口径：sites.json 里的 URL 只允许 https。
   if (!isHttpsUrl(url)) {
@@ -70,7 +70,9 @@ async function probe(url) {
       headers: { 'user-agent': 'ai-coding-welfare/1.0 health-check' },
       signal: AbortSignal.timeout(20_000),
     });
-    return { ok: res.ok, status: res.status, ms: Date.now() - t };
+    if (!json) return { ok: res.ok, status: res.status, ms: Date.now() - t };
+    const body = await res.json().catch(() => null);
+    return { ok: res.ok && Boolean(body), status: res.status, ms: Date.now() - t, error: body ? undefined : 'invalid json' };
   } catch (err) {
     return { ok: false, status: 0, ms: Date.now() - t, error: String(err.message || err) };
   }
@@ -101,6 +103,9 @@ for (const s of sites) {
 const results = await Promise.all(
   targets.map(async (t) => {
     let res = await probe(t.url);
+    if (res.ok && t.kind === '状态接口') {
+      res = await probe(t.url, { json: true });
+    }
     // 关键链接失败先重试一次：偶尔的 TLS/超时抖动不该直接开一条 Issue
     if (!res.ok && !res.skipped && t.critical) {
       await new Promise((r) => setTimeout(r, 1200));
@@ -148,4 +153,3 @@ if (failed) {
   console.error('\n关键链接不可用，请核对 data/sites.json 里的推广链接是否已失效或换域名。');
   process.exit(1);
 }
-

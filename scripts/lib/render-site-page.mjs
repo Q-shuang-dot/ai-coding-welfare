@@ -12,6 +12,7 @@ import { staleHours } from './newapi.mjs';
 import { esc, fmt, pageShell, breadcrumb, faqLd } from './layout.mjs';
 import { uptime } from './history.mjs';
 import { archivedAt, archivedReason } from './archived.mjs';
+import { registrationTerms, signupState } from './arcabox.mjs';
 
 const yes = (v) => (v === true ? '✅' : v === false ? '❌' : '—');
 
@@ -38,7 +39,8 @@ function factRows(site, snap) {
     snap?.loginMethods?.length ? ['登录方式', esc(snap.loginMethods.join(' / '))] : null,
     snap?.githubMinAccountAgeDays ? ['账号门槛', `GitHub 满 ${snap.githubMinAccountAgeDays} 天`] : null,
     snap?.latencyMs != null ? ['接口延迟', `${snap.latencyMs} ms`] : null,
-    ['数据快照', esc(fmt(snap?.staleFrom ?? snap?.checkedAt))],
+    ...(snap?.signupRequirements?.length ? [['注册要求', esc(registrationTerms(snap))]] : []),
+    snap?.checkedAt ? ['数据快照', esc(fmt(snap?.staleFrom ?? snap?.checkedAt))] : null,
   ].filter(Boolean);
 }
 
@@ -103,7 +105,7 @@ function configBlocks(site, snap) {
           `name = "${site.name}"`,
           `base_url = "${oai}"`,
           `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-          'wire_api = "chat"',
+          `wire_api = "${site.codexWireApi ?? 'chat'}"`,
         ].join('\n'),
       )}</code></pre><button class="copy" type="button">复制配置</button>
       <h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3>
@@ -203,29 +205,40 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
   const p = creditPlan(site, snap);
   const up = Boolean(snap?.online);
   const route = signupRoute(snap);
-  const shut = route.state === 'closed';
+  const shut = route.state === 'closed' && Boolean(snap);
+  const payment = site.panel === 'arcabox' ? Boolean(snap && (snap.paymentEnabled === true || snap.subscriptionEnabled === true)) : site.paid === true;
+  const unknownQuota = site.panel === 'arcabox' || snap?.quotaPublic === false;
   const reviewed = site.reviewedAt ? String(site.reviewedAt) : null;
   const reviewStale = reviewed ? Date.now() - new Date(reviewed).getTime() > 90 * 86_400_000 : false;
   const url = `${meta.pagesUrl}sites/${site.id}/`;
   const hasApi = Boolean(site.endpoints?.anthropic || site.endpoints?.openai);
-  const title = `${site.name} 免费额度 / 邀请链接${hasApi ? ' / Claude Code 配置' : ' / 使用说明'} — ${meta.title}`;
+  const title = unknownQuota
+    ? `${site.name} 注册入口 / 使用说明 — ${meta.title}`
+    : `${site.name} 免费额度 / 邀请链接${hasApi ? ' / Claude Code 配置' : ' / 使用说明'} — ${meta.title}`;
   const desc = `${site.name}：${site.subtitle}${
     shut ? '。⚠ 站点接口自报已暂停新用户注册' : p.unit === 'free' ? '。首日可得 免费' : p.firstDay != null ? `。首日可得 ${usd(p.firstDay, p.approx, p.unit)}${breakdown(p) ? `（${breakdown(p)}）` : ''}` : ''
-  }。含实时在线状态${hasApi ? '、模型价格、Claude Code / Codex 接入配置' : '、注册与使用说明'}、踩坑清单，数据快照 ${fmt(snap?.checkedAt)}。`;
+  }。含实时在线状态${unknownQuota ? '、注册与接入说明、注意事项' : hasApi ? '、模型价格、Claude Code / Codex 接入配置' : '、注册与使用说明'}、踩坑清单，数据快照 ${fmt(snap?.checkedAt)}。`;
 
   // 站点自己写了的问答优先：能答「这家多少钱 / 支持 Claude Code 吗」这类长尾问题，
   // 通用那三条只在没写 faq 时兜底。
-  const faq = site.faq ?? [
-    [`${site.name} 注册完为什么看不到额度？`, '公益站额度多在登录时结算，退出登录再重新登录一次通常就到账；余额短暂显示 $0 属于前端展示问题，稍后刷新即可。'],
+  const faq = Array.isArray(site.faq) ? site.faq : [
+    ...(p.firstDay != null ? [
+      [`${site.name} 注册完为什么看不到额度？`, '公益站额度多在登录时结算，退出登录再重新登录一次通常就到账；余额短暂显示 $0 属于前端展示问题，稍后刷新即可。'],
+      ['从别的链接注册 ' + site.name + ' 有区别吗？', '有。' + (p.invite != null ? '邀请额度 ' + usd(p.invite, false, p.unit) + ' 是在注册那一刻结算的，走裸链拿不到，事后也补不上。' : '邀请额度在注册那一刻结算，走裸链拿不到，事后补不上。')],
+    ] : site.panel === 'arcabox' ? [
+      [`${site.name} 注册赠送和邀请返利是多少？`, '公开设置未提供注册赠送、邀请奖励或签到的具体数值，因此不填估算数字。注册后查看站内公告、活动或邀请页确认；注册链接里带了推广参数 aff。'],
+      ['从别的注册链接进入有什么不同？', '本页注册链接带有 aff=X4XF2GT45H5K 推广参数。其他邀请链接的归属，以及返利和提现规则，以站内页面为准。'],
+    ] : []),
     [`${site.name} 的 Claude Code 报 401 怎么办？`, 'Anthropic 协议的 Base URL 不要带 /v1；再确认 Key 复制完整、模型名在站内可用清单里、客户端属于该站支持的类型。'],
-    ['从别的链接注册 ' + site.name + ' 有区别吗？', '有。' + (p.invite != null ? '邀请额度 ' + usd(p.invite, false, p.unit) + ' 是在注册那一刻结算的，走裸链拿不到，事后也补不上。' : '邀请额度在注册那一刻结算，走裸链拿不到，事后补不上。')],
   ];
 
   const body = `  <header class="hero">
     <p class="crumb"><a href="../../">${esc(meta.title)}</a> › ${esc(site.name)}</p>
     <h1>${esc(site.name)}</h1>
     <p class="sub">${esc(site.subtitle)}</p>
-    ${site.paid ? '<p class="notice">💳 这是付费站：赠送 / 体验额度用完要自己充值，按站内单价计费。</p>' : ''}
+    ${payment ? (site.panel === 'arcabox'
+      ? '<p class="notice">💳 站点有订阅或付费入口；价格、额度和计费方式以登录后的站内公示为准。</p>'
+      : '<p class="notice">💳 这是付费站：赠送 / 体验额度用完要自己充值，按站内单价计费。</p>') : ''}
     <div class="pills">
       <span class="pill"><span class="dot ${up ? 'up' : 'down'}"></span> ${up ? '在线' : '探测异常'}</span>
       ${shut ? '<span class="pill warn">暂停注册</span>' : ''}
@@ -235,7 +248,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
     </div>
     <div class="cta-row">
       <a class="btn ${shut ? 'btn-ghost' : 'btn-primary'}" href="${esc(site.signupUrl)}" target="_blank" rel="noopener">${
-        shut ? `打开 ${esc(site.name)}（已停注）→` : `免费注册 ${esc(site.name)} →`
+        shut ? `打开 ${esc(site.name)}（已停注）→` : `${p.unit === 'free' || p.firstDay > 0 || !unknownQuota ? '免费注册' : ''} ${esc(site.name)} →`
       }</a>
       <a class="btn btn-ghost" href="#config">${hasApi ? '直接看接入配置' : '直接看使用说明'}</a>
     </div>
@@ -251,7 +264,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
     <div class="rows"><div class="row head"><div>项目</div><div>数值</div></div>${
       factRows(site, snap).map(([k, v]) => `<div class="row"><div>${esc(k)}</div><div>${v}</div></div>`).join('')
     }</div>
-    <p class="hint">来源：额度为站方公示 + 人工登记（邀请额度由接口核对）；模型与价格为接口实测；可用性为自动探测。${
+    <p class="hint">来源：额度为站方公示 + 人工登记；公开接口有对应字段时才会和接口核对，未公示的额度不推算。模型与价格为公开接口实测；可用性为自动探测。${
       reviewed
         ? `手工字段最后核对 <b>${esc(reviewed)}</b>${reviewStale ? '，已超过 90 天，信息可能过期。' : '。'}`
         : ''
