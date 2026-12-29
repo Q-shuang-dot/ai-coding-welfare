@@ -5,15 +5,14 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%24175-success" alt="Best first day">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--29%2006.50%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--12--29%2007.03%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode sign up</b></a> ·
-  <a href="https://maas.antdigital.com/invite/QMYCGMZK"><b>Ant Digital MaaS (DTMaaS) sign up</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter sign up</b></a> ·
   <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI sign up</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi sign up</b></a> ·
@@ -44,7 +43,6 @@
 | Service | Status | First day | After that | Protocols | Sign up | Invite code | Notes |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
-| **Ant Digital MaaS (DTMaaS)** 💳 | 🟢 Online | **3000 pts** | — | Anthropic + OpenAI | <a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener">Sign up →</a> | `QMYCGMZK` | Referral link / code QMYCGMZK; bind within 24 hours of signing up, both sides get 2000 Credits |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **OmniAI** | 🟢 Online | **376 site-USD** | 288 site-USD/day | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a> | — | Invite code from a Telegram bot; check-in pays $10 more each consecutive day |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
@@ -58,11 +56,11 @@
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-29 06:50 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-29 07:03 UTC`.
 >
-> Services with a code in the "Invite code" column (DoCode `1Qof`, Ant Digital MaaS (DTMaaS) `QMYCGMZK`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
+> Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$277** on day one; DoCode separately credits 300 site-USD, Ant Digital MaaS (DTMaaS) separately credits 3000 pts, OmniAI separately credits 376 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$277** on day one; DoCode separately credits 300 site-USD, OmniAI separately credits 376 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 2 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
@@ -117,7 +115,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1805 ms
+- API latency: 832 ms
 
 **Mirrors / alternate entry points**
 
@@ -213,128 +211,6 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ---
 
-<a id="site-dtmaas"></a>
-<details><summary><b>🟢 Ant Digital MaaS (DTMaaS) 💳</b></summary>
-
-> Ant Digital's official model platform (DTMaaS) · 1,000 free Credits for new users, 2,000 more each when a referral binds; OpenAI and Anthropic-compatible routes for Claude Code / Codex, with domestic models
-
-> 📝 Referral link / code QMYCGMZK; bind within 24 hours of signing up, both sides get 2000 Credits
-
-<a href="https://maas.antdigital.com/invite/QMYCGMZK" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Ant%20Digital%20MaaS%20(DTMaaS)-brightgreen?style=for-the-badge" alt="Sign up for Ant Digital MaaS (DTMaaS)"></a>
-
-**Why sign up**
-
-- Official Ant Digital model platform (DTMaaS), not a third-party relay: Alipay sign-in, with the public model list and pay-as-you-go prices served by its own public API
-- New users can claim 1,000 free Credits (Token Plan for Agent Free, ¥0/month); sign up through this page’s referral link and bind the referral and both sides get another 2,000 Credits — up to 3,000 Credits on day one. Eligibility and crediting are subject to the console
-- Referral rules: the invited user must bind within 24 hours of registering; each referrer is limited to 10 valid referrals per day; rewards stay valid for 30 days; the campaign ends 2026-12-31 23:59:59
-- Both OpenAI- and Anthropic-compatible routes are live (2026-12-21: keyless calls to /v1/chat/completions, /v1/messages and /v1/responses all return 401): Claude Code uses https://maas-api.antdigital.com (no /v1), Codex CLI / SDK uses https://maas-api.antdigital.com/v1
-- The public list has 141 models, mostly domestic: Qwen3.8 / Qwen3.7, DeepSeek V4 / V4.1, Kimi K3 / K2.7 Code, GLM-5.4, MiniMax M4, Ling-3.2 and more; 44 are marked compatible with both Anthropic Messages and OpenAI Chat Completions
-- There is no Claude or GPT on the platform: Claude Code / Codex are only protocol entry points and actually call the domestic models listed here. API keys come in two types — Token Plan for Agent (deducts package Credits) and pay-as-you-go (requires top-up); pick the right one
-
-**How much you get**
-
-- Signup bonus: **1000 pts**
-- Extra via this page's invite link: **2000 pts**
-- First day total: **3000 pts** (signup 1000 pts + this page's invite 2000 pts)
-
-**Live data** (scraped from public APIs)
-
-- API latency: 1937 ms
-
-> The public model list had 141 entries on 2026-12-21, covering domestic families such as Qwen, DeepSeek, Kimi, GLM, MiniMax, Ling, Step and MiMo, plus image, video, speech and embedding models; there is no Claude or GPT. 44 models support both Anthropic Messages and OpenAI Chat Completions, so Claude Code / Codex can connect, but they will be calling these domestic models. Model availability, context and pricing change over time — check the official model page / console for the live list.
-
-**Signup requirements**
-
-- Enter through this page’s referral link, or add referral code QMYCGMZK within 24 hours of registering; the binding window closes after 24 hours
-- New users only; each invited user can bind to one referrer, based on the first successful binding
-- Sign-in goes through Alipay OAuth (the site’s authUrl endpoint redirects to auth.cloud.alipay.com); there is no email + password or GitHub OAuth route
-- Claim the Token Plan for Agent Free plan (1,000 Credits) first, then create a Token Plan for Agent API key in the console; pay-as-you-go keys do not draw on package credit
-- Each referrer can earn rewards for up to 10 valid referrals per day; rewards are valid for 30 days; the campaign ends 2026-12-31 23:59:59
-
-**Client setup**
-
-<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL=https://maas-api.antdigital.com
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<sign in to see available model names>
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://maas-api.antdigital.com"
-$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
-$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
-claude
-```
-
-</details>
-
-<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
-
-```toml
-model = "<sign in to see available model names>"
-model_provider = "dtmaas"
-
-[model_providers.dtmaas]
-name = "Ant Digital MaaS (DTMaaS)"
-base_url = "https://maas-api.antdigital.com/v1"
-env_key = "DTMAAS_API_KEY"
-wire_api = "chat"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="YOUR_API_KEY", base_url="https://maas-api.antdigital.com/v1")
-resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Generic clients need two fields: **Base URL** = `https://maas-api.antdigital.com/v1`, **API Key** = the key you created in the dashboard.
-
-</details>
-
-<details><summary><b>Connectivity self-test</b></summary>
-
-```bash
-curl -s https://maas-api.antdigital.com/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
-```
-
-</details>
-
-**How to keep earning credits**
-
-- Token Plan for Agent Free for new users: 1,000 Credits at ¥0/month, claimed in the console
-- Refer a new user: once registration and binding succeed, both sides get 2,000 Credits, valid for 30 days
-- Paid plans (public specs API, 2026-12-21): Go 3,750 Credits ¥29/month, Build 27,500 Credits ¥189/month, Advance 100,000 Credits ¥689/month, Scale 200,000 Credits ¥1,289/month
-- A single Token Plan for Agent API key covers the package’s text, code, image, video, speech and embedding models
-- No daily check-in; once free credit runs out, buy a plan or enable pay-as-you-go
-
-**⚠️ Read before use**
-
-- Credits are the platform’s internal billing unit, not USD; no fixed Credits-to-CNY conversion is published, so this page lists them separately and excludes them from USD totals. Pay-as-you-go prices are quoted in CNY per million tokens, while packages deduct Credits by model multiplier
-- Whether the 1,000 free-plan Credits and the 2,000 referral reward stack, who qualifies and when credit lands are subject to the console / campaign page; referral rewards expire 30 days after binding
-- The referral campaign closes 2026-12-31 23:59:59, is for new users only and allows 10 valid referrals per referrer per day; the invited user must bind within 24 hours of registering or cannot add the code later
-- There is no Claude or GPT here: Anthropic / OpenAI protocol compatibility does not mean Claude or GPT models. Do not sign up expecting either
-- This is an official paid platform from Ant Digital, not a community free service: paid plans and pay-as-you-go are both sold, and free Credits are trial credit; unused package Credits expire
-- Two kinds of API key: a Token Plan for Agent key is required to spend package credit; other key types will not draw on the package. Pay-as-you-go keys require a top-up and enabling postpaid billing
-- The catalogue is broad (video, image and speech included): copy the exact model code from the console; some models only support OpenAI Chat or DashScope and cannot be used directly from Claude Code
-- Billing follows the actual statement: the docs note that per-call Credits depend on model, input/output, cache, reasoning mode and tool calls, and the published multipliers are only estimates for similar tasks
-
-</details>
-
----
-
 <a id="site-agentrouter"></a>
 <details open><summary><b>🟢 AgentRouter 🔥</b></summary>
 
@@ -363,7 +239,7 @@ curl -s https://maas-api.antdigital.com/v1/chat/completions \
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 318 ms
+- API latency: 411 ms
 
 **Mirrors / alternate entry points**
 
@@ -495,8 +371,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-29 06:50 UTC`
-- API latency: 835 ms
+- API latency: 4264 ms
 
 > The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
 
@@ -618,7 +493,7 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 781 ms
+- API latency: 823 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -730,7 +605,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - Panel version: `0.2.30`
 - Open signups: ✅
 - Login methods: Email + password / GitHub
-- API latency: 1015 ms
+- API latency: 1101 ms
 
 > The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.
 
@@ -831,21 +706,14 @@ curl -s https://arcabox.org/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 637 ms
+- API latency: 1402 ms
 
 **Available models**
 
 | Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
 | :-- | :--: | :--: | :--: | :--: |
-| `ais-8-gemini-helium` | per call | **8 credit / call** | — | openai |
-| `ais-8-gemini-helium-联网` | per call | **8 credit / call** | — | openai |
-| `gpt-5.6-sol` | 0.0005439 | 0.001 credit | 0.007 credit | openai |
-| `gpt-5.6-terra` | 0.0002156 | 0 credit | 0.003 credit | openai |
-| `gpt-6-astra` | 0.002001 | 0.004 credit | 0.02 credit | openai |
-| `gpt-6-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
-| `gpt-6.1-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
-| `gpt-6.3-astra` | 0.0008736 | 0.002 credit | 0.009 credit | openai |
 | `按量模型是根据输入输出字数算额度的~要控制字数喔` | per call | **4 credit / call** | — | openai |
+| `随时看 look.api520.pro  监控网站  ～所有模型都超稳` | per call | **1 credit / call** | — | openai |
 | `熊猫-10-deepseek-v4-pro` | per call | **10 credit / call** | — | openai |
 | `熊猫-10-glm-5.3` | per call | **10 credit / call** | — | openai |
 | `熊猫-13-glm-5.2` | per call | **13 credit / call** | — | openai |
@@ -859,6 +727,74 @@ curl -s https://arcabox.org/v1/chat/completions \
 | `熊猫-8-qwen3.8-max` | per call | **8 credit / call** | — | openai |
 | `熊猫-9-gemini-3.8-flash-反重力联调` | per call | **9 credit / call** | — | openai |
 | `熊猫-9-gemini-4-hydrogen-反重力联调` | per call | **9 credit / call** | — | openai |
+| `熊猫-按量-顶级特供-官max-claude-fable-5-1` | 0.009 | 0.018 credit | 0.09 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-fable-5-神话模型` | 0.009 | 0.018 credit | 0.09 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-haiku-4.5` | 0.00075 | 0.002 credit | 0.008 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-opus-4.6` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-opus-4.6-thinking` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-opus-4.7` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-opus-4.8` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-opus-5` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-opus-5.5` | 0.00336 | 0.007 credit | 0.034 credit | anthropic / openai |
+| `熊猫-按量-顶级特供-官max-claude-sonnet-4.6` | 0.00225 | 0.005 credit | 0.023 credit | anthropic / openai |
+| `熊猫-按量-满血非量化-deepseek-v4-pro` | 0.0004554 | 0.001 credit | 0.002 credit | openai |
+| `熊猫-按量-满血非量化-glm-5.2` | 0.0012144 | 0.002 credit | 0.009 credit | openai |
+| `熊猫-按量-满血非量化-kimi-k3` | 0.003036 | 0.006 credit | 0.03 credit | openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-fable-5-神话模型` | 0.009 | 0.018 credit | 0.09 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-haiku-4.5` | 0.00075 | 0.002 credit | 0.008 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.6` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.6-thinking` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.7` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.8` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-sonnet-4.6` | 0.00225 | 0.005 credit | 0.023 credit | anthropic / openai |
+| `熊猫-按量-特供顶级-官方正向满血-claude-sonnet-4.6-thinking` | 0.00225 | 0.005 credit | 0.023 credit | anthropic / openai |
+| `熊猫-按量-gpt-5.4` | 0.00036875 | 0.001 credit | 0.006 credit | openai |
+| `熊猫-按量-gpt-5.6-terra` | 0.000245 | 0 credit | 0.003 credit | openai |
+| `熊猫-按量-gpt-6-astra` | 0.002001 | 0.004 credit | 0.02 credit | openai |
+| `熊猫-按量-gpt-6-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
+| `熊猫-按量-gpt-6.1-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
+| `熊猫-按量-gpt-6.1-terra` | 0.0001225 | 0 credit | 0 credit | openai |
+| `熊猫-按量-gpt-6.2-astra` | 0.00098 | 0.002 credit | 0.01 credit | openai |
+| `熊猫-按量-gpt-6.2-sol` | 0.000245 | 0 credit | 0 credit | openai |
+| `熊猫-按量-gpt-6.3-astra` | 0.0008736 | 0.002 credit | 0.009 credit | openai |
+| `熊猫-按量-vertex官-gemini-2.5-pro` | 0.0010125 | 0.002 credit | 0.016 credit | openai |
+| `熊猫-按量-vertex官-gemini-3.1-pro-preview` | 0.00162 | 0.003 credit | 0.013 credit | openai |
+| `熊猫-按量-vertex官-gemini-4-argon` | 0.00162 | 0.003 credit | 0.016 credit | openai |
+| `熊猫-第三方逆-22-gemini-4-carbon` | per call | **22 credit / call** | — | openai |
+| `熊猫-顶级-21-vertex逆-gemini-2.5-pro` | per call | **21 credit / call** | — | openai |
+| `熊猫-顶级-25-vertex逆-gemini-3.1-pro-preview` | per call | **25 credit / call** | — | openai |
+| `熊猫-顶级-X-25-不截断-claude-sonnet-4.6` | per call | **25 credit / call** | — | openai |
+| `熊猫-顶级-X-25-不截断-claude-sonnet-4.6-thinking` | per call | **25 credit / call** | — | openai |
+| `熊猫-官逆-12-gemini-4-hydrogen` | per call | **12 credit / call** | — | openai |
+| `熊猫-官逆-14-gemini-4-carbon` | per call | **14 credit / call** | — | openai |
+| `熊猫-官逆-14-gemini-4-pro-argon` | per call | **14 credit / call** | — | openai |
+| `熊猫-官逆-7-gemini-3.6-flash` | per call | **7 credit / call** | — | openai |
+| `熊猫-官逆-7-gemini-3.6-flash-thinking` | per call | **7 credit / call** | — | openai |
+| `熊猫-官逆-7-gemini-3.7-flash` | per call | **7 credit / call** | — | openai |
+| `熊猫-官逆-7-gemini-3.7-flash-thinking` | per call | **7 credit / call** | — | openai |
+| `熊猫-官逆-7-gemini-3.8-flash` | per call | **7 credit / call** | — | openai |
+| `熊猫-官key-按量-SSS-gemini-4-carbon` | 0.00168 | 0.003 credit | 0.017 credit | openai |
+| `熊猫-官key-按量-SSS-gemini-4-hydrogen` | 0.00168 | 0.003 credit | 0.017 credit | openai |
+| `熊猫-官key质量-88-claude-opus-5.5` | per call | **88 credit / call** | — | openai |
+| `熊猫-逆向-66-claude-opus-4.6` | per call | **66 credit / call** | — | openai |
+| `熊猫-生图-8-gemini-nano-banana-3` | per call | **8 credit / call** | — | openai |
+| `熊猫-特供-7-claude-haiku-4.5-20251001-满血速度快` | per call | **7 credit / call** | — | openai |
+| `熊猫-特供-按量-满血逆-claude-opus-4-6` | 0.001035 | 0.002 credit | 0.01 credit | anthropic / openai |
+| `熊猫-特供-按量-满血逆-claude-opus-4-7` | 0.001035 | 0.002 credit | 0.01 credit | anthropic / openai |
+| `熊猫-特供-按量-满血逆-claude-opus-4-8` | 0.001035 | 0.002 credit | 0.01 credit | anthropic / openai |
+| `熊猫-特供-按量-满血逆-claude-opus-5.5` | 0.0007728 | 0.002 credit | 0.008 credit | anthropic / openai |
+| `熊猫-特供-按量-满血逆-claude-sonnet-4-6` | 0.000621 | 0.001 credit | 0.006 credit | anthropic / openai |
+| `熊猫-特供-按量-满血逆-claude-sonnet-4.6` | 0.000531 | 0.001 credit | 0.005 credit | anthropic / openai |
+| `熊猫-特供-A-55-claude-opus-4.5-thinking` | per call | **55 credit / call** | — | openai |
+| `熊猫-特供-A-55-claude-opus-4.6` | per call | **55 credit / call** | — | openai |
+| `熊猫-特供-A-55-claude-opus-4.6-thinking` | per call | **55 credit / call** | — | openai |
+| `熊猫-特供-X-10-gpt-5.5` | per call | **10 credit / call** | — | openai |
+| `熊猫-特供-X-19-gpt-5.6-terra` | per call | **19 credit / call** | — | openai |
+| `熊猫-特供-X-22-gpt-5.6-sol` | per call | **22 credit / call** | — | openai |
+| `熊猫-限时官key-88-claude-opus-4.6` | per call | **88 credit / call** | — | openai |
+| `熊猫-限时官key-88-claude-opus-4.7` | per call | **88 credit / call** | — | openai |
+| `熊猫-限时官key-88-claude-opus-4.8` | per call | **88 credit / call** | — | openai |
+| `熊猫-限时官key质量-88-claude-opus-5` | per call | **88 credit / call** | — | openai |
 | `熊猫-A-10-grok-4.5` | per call | **10 credit / call** | — | openai |
 | `熊猫-A-10-grok-4.6` | per call | **10 credit / call** | — | openai |
 | `熊猫-A-10-grok-4.7` | per call | **10 credit / call** | — | openai |
@@ -879,8 +815,8 @@ curl -s https://arcabox.org/v1/chat/completions \
 | `熊猫-A-3-gemini-3.1-flash-lite` | per call | **3 credit / call** | — | openai |
 | `熊猫-A-5-gemini-3.6-flash-高质量-特价` | per call | **5 credit / call** | — | openai |
 | `熊猫-A-8-kimi-k2.6` | per call | **8 credit / call** | — | openai |
-| `熊猫-A-9-gemini-3.8-flash-search` | per call | **9 credit / call** | — | openai |
 | `熊猫-A-9-gemini-3.8-flash-反重力-tob` | per call | **9 credit / call** | — | openai |
+| `熊猫-A-9-gemini-3.8-flash-search` | per call | **9 credit / call** | — | openai |
 | `熊猫-ais-1-gemini-3.8-flash-tts-音频` | per call | **1 credit / call** | — | openai |
 | `熊猫-ais-10-gemini-4-hydrogen` | per call | **10 credit / call** | — | openai |
 | `熊猫-ais-29-gemini-4-neon` | per call | **29 credit / call** | — | openai |
@@ -888,8 +824,8 @@ curl -s https://arcabox.org/v1/chat/completions \
 | `熊猫-ais-9-gemini-3.8-flash-联网` | per call | **9 credit / call** | — | openai |
 | `熊猫-ais-ultra-38-gemini-4-carbon` | per call | **38 credit / call** | — | openai |
 | `熊猫-aiStudio官-X-20-gemini-3.1-pro-preview` | per call | **20 credit / call** | — | openai |
-| `熊猫-aiStudio官-X-20-gemini-3.1-pro-preview-thinking` | per call | **20 credit / call** | — | openai |
 | `熊猫-aiStudio官-X-20-gemini-3.1-pro-preview-联网` | per call | **20 credit / call** | — | openai |
+| `熊猫-aiStudio官-X-20-gemini-3.1-pro-preview-thinking` | per call | **20 credit / call** | — | openai |
 | `熊猫-awsq-12-claude-sonnet-5-5` | per call | **12 credit / call** | — | openai |
 | `熊猫-awsq-13-claude-opus-5-5` | per call | **13 credit / call** | — | openai |
 | `熊猫-B-10-gemini-3.7-flash` | per call | **10 credit / call** | — | openai |
@@ -912,78 +848,8 @@ curl -s https://arcabox.org/v1/chat/completions \
 | `熊猫-X-24-kiro-claude-opus-5.6` | per call | **24 credit / call** | — | openai |
 | `熊猫-X-25-企业vertex逆-gemini-2.5-pro` | per call | **25 credit / call** | — | openai |
 | `熊猫-x-25-最强生图-gpt-image-2.6` | per call | **25 credit / call** | — | openai |
-| `熊猫-X-29-claude-opus-5` | per call | **29 credit / call** | — | openai |
 | `熊猫-x-29-最强生图-gpt-image-2.5` | per call | **29 credit / call** | — | openai |
-| `熊猫-官key-按量-SSS-gemini-4-carbon` | 0.00168 | 0.003 credit | 0.017 credit | openai |
-| `熊猫-官key-按量-SSS-gemini-4-hydrogen` | 0.00168 | 0.003 credit | 0.017 credit | openai |
-| `熊猫-官key质量-88-claude-opus-5.5` | per call | **88 credit / call** | — | openai |
-| `熊猫-官逆-12-gemini-4-hydrogen` | per call | **12 credit / call** | — | openai |
-| `熊猫-官逆-14-gemini-4-carbon` | per call | **14 credit / call** | — | openai |
-| `熊猫-官逆-14-gemini-4-pro-argon` | per call | **14 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.6-flash` | per call | **7 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.6-flash-thinking` | per call | **7 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.7-flash` | per call | **7 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.7-flash-thinking` | per call | **7 credit / call** | — | openai |
-| `熊猫-官逆-7-gemini-3.8-flash` | per call | **7 credit / call** | — | openai |
-| `熊猫-按量-gpt-5.4` | 0.00036875 | 0.001 credit | 0.006 credit | openai |
-| `熊猫-按量-gpt-5.6-terra` | 0.000245 | 0 credit | 0.003 credit | openai |
-| `熊猫-按量-gpt-6-astra` | 0.002001 | 0.004 credit | 0.02 credit | openai |
-| `熊猫-按量-gpt-6-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
-| `熊猫-按量-gpt-6.1-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
-| `熊猫-按量-gpt-6.1-terra` | 0.0001225 | 0 credit | 0 credit | openai |
-| `熊猫-按量-gpt-6.2-astra` | 0.00098 | 0.002 credit | 0.01 credit | openai |
-| `熊猫-按量-gpt-6.2-sol` | 0.000245 | 0 credit | 0 credit | openai |
-| `熊猫-按量-gpt-6.3-astra` | 0.0008736 | 0.002 credit | 0.009 credit | openai |
-| `熊猫-按量-vertex官-gemini-2.5-pro` | 0.0010125 | 0.002 credit | 0.016 credit | openai |
-| `熊猫-按量-vertex官-gemini-3.1-pro-preview` | 0.00162 | 0.003 credit | 0.013 credit | openai |
-| `熊猫-按量-vertex官-gemini-4-argon` | 0.00162 | 0.003 credit | 0.016 credit | openai |
-| `熊猫-按量-满血非量化-deepseek-v4-pro` | 0.0004554 | 0.001 credit | 0.002 credit | openai |
-| `熊猫-按量-满血非量化-glm-5.2` | 0.0012144 | 0.002 credit | 0.009 credit | openai |
-| `熊猫-按量-满血非量化-kimi-k3` | 0.003036 | 0.006 credit | 0.03 credit | openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-fable-5-神话模型` | 0.009 | 0.018 credit | 0.09 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-haiku-4.5` | 0.00075 | 0.002 credit | 0.008 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.6` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.6-thinking` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.7` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-opus-4.8` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-sonnet-4.6` | 0.00225 | 0.005 credit | 0.023 credit | anthropic / openai |
-| `熊猫-按量-特供顶级-官方正向满血-claude-sonnet-4.6-thinking` | 0.00225 | 0.005 credit | 0.023 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-fable-5-1` | 0.009 | 0.018 credit | 0.09 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-fable-5-神话模型` | 0.009 | 0.018 credit | 0.09 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-haiku-4.5` | 0.00075 | 0.002 credit | 0.008 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-opus-4.6` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-opus-4.6-thinking` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-opus-4.7` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-opus-4.8` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-opus-5` | 0.00375 | 0.008 credit | 0.038 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-opus-5.5` | 0.00336 | 0.007 credit | 0.034 credit | anthropic / openai |
-| `熊猫-按量-顶级特供-官max-claude-sonnet-4.6` | 0.00225 | 0.005 credit | 0.023 credit | anthropic / openai |
-| `熊猫-特供-7-claude-haiku-4.5-20251001-满血速度快` | per call | **7 credit / call** | — | openai |
-| `熊猫-特供-A-55-claude-opus-4.5-thinking` | per call | **55 credit / call** | — | openai |
-| `熊猫-特供-A-55-claude-opus-4.6` | per call | **55 credit / call** | — | openai |
-| `熊猫-特供-A-55-claude-opus-4.6-thinking` | per call | **55 credit / call** | — | openai |
-| `熊猫-特供-X-10-gpt-5.5` | per call | **10 credit / call** | — | openai |
-| `熊猫-特供-X-19-gpt-5.6-terra` | per call | **19 credit / call** | — | openai |
-| `熊猫-特供-X-22-gpt-5.6-sol` | per call | **22 credit / call** | — | openai |
-| `熊猫-特供-按量-满血逆-claude-opus-4-6` | 0.001035 | 0.002 credit | 0.01 credit | anthropic / openai |
-| `熊猫-特供-按量-满血逆-claude-opus-4-7` | 0.001035 | 0.002 credit | 0.01 credit | anthropic / openai |
-| `熊猫-特供-按量-满血逆-claude-opus-4-8` | 0.001035 | 0.002 credit | 0.01 credit | anthropic / openai |
-| `熊猫-特供-按量-满血逆-claude-opus-5.5` | 0.0007728 | 0.002 credit | 0.008 credit | anthropic / openai |
-| `熊猫-特供-按量-满血逆-claude-sonnet-4-6` | 0.000621 | 0.001 credit | 0.006 credit | anthropic / openai |
-| `熊猫-特供-按量-满血逆-claude-sonnet-4.6` | 0.000531 | 0.001 credit | 0.005 credit | anthropic / openai |
-| `熊猫-生图-8-gemini-nano-banana-3` | per call | **8 credit / call** | — | openai |
-| `熊猫-第三方逆-22-gemini-4-carbon` | per call | **22 credit / call** | — | openai |
-| `熊猫-逆向-66-claude-opus-4.6` | per call | **66 credit / call** | — | openai |
-| `熊猫-限时官key-88-claude-opus-4.6` | per call | **88 credit / call** | — | openai |
-| `熊猫-限时官key-88-claude-opus-4.7` | per call | **88 credit / call** | — | openai |
-| `熊猫-限时官key-88-claude-opus-4.8` | per call | **88 credit / call** | — | openai |
-| `熊猫-限时官key质量-88-claude-opus-5` | per call | **88 credit / call** | — | openai |
-| `熊猫-顶级-21-vertex逆-gemini-2.5-pro` | per call | **21 credit / call** | — | openai |
-| `熊猫-顶级-25-vertex逆-gemini-3.1-pro-preview` | per call | **25 credit / call** | — | openai |
-| `熊猫-顶级-X-25-不截断-claude-sonnet-4.6` | per call | **25 credit / call** | — | openai |
-| `熊猫-顶级-X-25-不截断-claude-sonnet-4.6-thinking` | per call | **25 credit / call** | — | openai |
-| `熊猫特供-anti-99-claude-opus-4.6` | per call | **99 credit / call** | — | openai |
-| `熊猫特供-anti-99-claude-opus-4.6-thinking` | per call | **99 credit / call** | — | openai |
+| `熊猫-X-29-claude-opus-5` | per call | **29 credit / call** | — | openai |
 | `熊猫特供-按量-SSS-gemini-3.1-pro-preview` | 0.00075 | 0.002 credit | 0.009 credit | openai |
 | `熊猫特供-按量-SSS-gemini-3.1-pro-preview-thinking` | 0.00075 | 0.002 credit | 0.009 credit | openai |
 | `熊猫特供-按量-SSS-gemini-3.6-flash` | 0.0000711 | 0 credit | 0.001 credit | openai |
@@ -994,8 +860,17 @@ curl -s https://arcabox.org/v1/chat/completions \
 | `熊猫特供-超纯满血-99额度-claude-opus-4.6-thinking` | per call | **99 credit / call** | — | openai |
 | `熊猫特供-超纯满血-99额度-claude-opus-4.7` | per call | **99 credit / call** | — | openai |
 | `熊猫特供-超纯满血-99额度-claude-opus-4.7-thinking` | per call | **99 credit / call** | — | openai |
+| `熊猫特供-anti-99-claude-opus-4.6` | per call | **99 credit / call** | — | openai |
+| `熊猫特供-anti-99-claude-opus-4.6-thinking` | per call | **99 credit / call** | — | openai |
 | `熊猫特供S-按量-gemini-3-flash-preview` | 0.0000675 | 0 credit | 0.001 credit | openai |
-| `随时看 look.api520.pro  监控网站  ～所有模型都超稳` | per call | **1 credit / call** | — | openai |
+| `ais-8-gemini-helium` | per call | **8 credit / call** | — | openai |
+| `ais-8-gemini-helium-联网` | per call | **8 credit / call** | — | openai |
+| `gpt-5.6-sol` | 0.0005439 | 0.001 credit | 0.007 credit | openai |
+| `gpt-5.6-terra` | 0.0002156 | 0 credit | 0.003 credit | openai |
+| `gpt-6-astra` | 0.002001 | 0.004 credit | 0.02 credit | openai |
+| `gpt-6-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
+| `gpt-6.1-sol` | 0.0003864 | 0.001 credit | 0.004 credit | openai |
+| `gpt-6.3-astra` | 0.0008736 | 0.002 credit | 0.009 credit | openai |
 
 <sub>Rows marked "per call" are billed per request regardless of token usage; the rest are converted from ratios and settled in the site's own unit (credit), on top of the group ratio. Always confirm against in-site pricing.</sub>
 
@@ -1125,7 +1000,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1576 ms
+- API latency: 899 ms
 
 **Mirrors / alternate entry points**
 
@@ -1252,7 +1127,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 884 ms
+- API latency: 871 ms
 
 **Mirrors / alternate entry points**
 
@@ -1394,7 +1269,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1057 ms
+- API latency: 867 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1508,7 +1383,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 936 ms
+- API latency: 567 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1595,7 +1470,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1089 ms
+- API latency: 107 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1661,12 +1536,12 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 1032 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 1033 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 972 ms
+- API latency: 1191 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1789,7 +1664,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 2542 ms
+- API latency: 449 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1891,6 +1766,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 These services are confirmed down or withdrawn. The names and reasons stay on record: they are no longer recommended, no credits are advertised and the probes no longer run. History is in the changelog; a recovered service can be relisted.
 
+- **蚂蚁数科 MaaS** (archived `2026-12-29`) — 用户反馈新用户不再赠送积分；已从在架列表下掉，原登记的注册及邀请奖励未重新核实。
 - **星驰管家** (archived `2026-12-29`) — 用户反馈邀请新用户不再给额度；已由 ArcaBox（方舟 Ai）替换。此前登记的奖励未重新核实。
 - **Hey Momo** (archived `2026-12-25`) — 按维护者要求下架（2026-12-25）；邀请链接已撤销（POST /api/auth/invite 返回 revoked），站点已改为邀请制注册（signup=invite），原「不强制走邀请链接」的说明失效；移入历史区，恢复后可重新收录
 - **SeekAi** (archived `2026-12-21`) — 按维护者要求下架（2026-12-21）；注册页与公开接口当前连续返回 HTTP 526、已超过 48 小时无成功探测，移入历史区；站点恢复后可重新收录
@@ -1902,7 +1778,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 139 samples covering about 92.4 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 140 samples covering about 92.4 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 
