@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2026-12-30
 
+- ➕ 熊猫API 上线模型：熊猫-反重力-8-gemini-4-hydrogen、熊猫-反重力-8-gemini-helium <sub>08:37 UTC</sub>
 - ➕ 大汉 API 上线模型：gpt-image-2-5 <sub>06:25 UTC</sub>
 
 ## 2026-12-29
