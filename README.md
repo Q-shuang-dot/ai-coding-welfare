@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
   <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen" alt="在线">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30%2007.36%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30%2007.46%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -126,7 +126,7 @@
 
 <details><summary>额度计算与数据说明</summary>
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-30 07:36 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-30 07:46 UTC`。
 >
 > 卡片标注了邀请码的站（DoCode `1Qof`、Picode `4726dd7d`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。
 >
@@ -173,7 +173,7 @@
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1098 ms
+- 接口延迟：720 ms
 
 **镜像 / 备用入口**
 
@@ -307,7 +307,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - 面板版本：`init-20261216-54e56f1d`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：228 ms
+- 接口延迟：317 ms
 
 **镜像 / 备用入口**
 
@@ -448,7 +448,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：74 ms
+- 接口延迟：89 ms
 
 > 公开模型列表接口在未登录且不带 Key 时返回 401 用户验证未通过；本页不列出模型、上下文长度、倍率和余额。具体可用模型及调用权限以站方控制台为准。
 
@@ -557,7 +557,7 @@ curl -s https://api.picode.ai/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：897 ms
+- 接口延迟：559 ms
 
 > 模型清单要登录后才拿得到：公开的 /api/v1/model-plaza 返回 404（面板 model_plaza_enabled = false），/v1/models 匿名请求只回 401。首页自报接入 OpenAI、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 八个家族，具体模型名、倍率与分组价以登录后的控制台为准。
 
@@ -674,7 +674,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - 面板版本：`0.2.30`
 - 开放注册：✅
 - 登录方式：账号密码 / GitHub / LinuxDO
-- 接口延迟：1063 ms
+- 接口延迟：703 ms
 
 > 公开模型接口需要 API Key（匿名请求返回 401）；注册页与公开设置不提供模型清单、价格或倍率。注册后在控制台「模型广场」「定价」查看自己权限范围内的模型与协议，不猜默认模型。
 
@@ -780,7 +780,7 @@ curl -s https://arcabox.org/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：761 ms
+- 接口延迟：470 ms
 
 **当前可用模型**
 
@@ -1068,13 +1068,13 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 57 小时没抓到新数据，下列信息为 `2026-12-27 22:16 UTC` 的快照
+- ⚠ 接口已连续 58 小时没抓到新数据，下列信息为 `2026-12-27 22:16 UTC` 的快照
 - 站点名称：**哈吉米 API**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：872 ms
+- 接口延迟：391 ms
 
 **镜像 / 备用入口**
 
@@ -1211,7 +1211,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：577 ms
+- 接口延迟：2233 ms
 
 **镜像 / 备用入口**
 
@@ -1362,7 +1362,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：614 ms
+- 接口延迟：271 ms
 
 > 2026-09-20 公开定价页返回 191 个模型，含 stepfun、deepseek-v4.1-flash、gpt-5.5、gemini-2.5-flash、claude-sonnet-4-6、kimi-k2.5 等。注意返回里同时混有大量免费与付费条目，模型可用性与倍率以控制台为准。
 
@@ -1479,7 +1479,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：638 ms
+- 接口延迟：309 ms
 
 > 模型清单与价格需登录后在控制台查看（/api/pricing 匿名请求需登录），本页不列模型表。
 
@@ -1575,7 +1575,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：634 ms
+- 接口延迟：752 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1649,7 +1649,7 @@ curl -s https://api456.me/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅（站点关掉了邮箱密码注册，得用 GitHub 登录建号（防批量注册的常规做法）。）
 - 登录方式：GitHub
-- 接口延迟：633 ms
+- 接口延迟：190 ms
 
 > 站点的模型价格接口不公开（/api/pricing 匿名请求返回 401，要登录管理页才看得到），白嫖分组的模型来源公示在 https://aaawinn.xyz/public-pool；站方公告提到白嫖分组的 GPT 系模型只支持 Anthropic 协议对接，OpenAI 协议有兼容问题。
 
@@ -1783,7 +1783,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：Passkey / 账号密码
-- 接口延迟：1654 ms
+- 接口延迟：1007 ms
 
 > 模型价格页需要登录（/api/pricing 匿名请求返回 401），不过站内公告里的名字可以直接抄：Qwen3.8-Flash-Next（0 元一次）、DeepSeek-V4.1-Flash 系（付费分组约 2 元一次，vision-exp 版本免费用户可用）、longcat-2.0（一次 1 元）、glm-5.3-flash、qwen3.8-27b、step 系、spark-x2.5、Qwen3.6-35B-A3B，站方还开源了 SparkMuse-4B 与 Qing-Sec-20B，均可在 ModelScope 搜到（hcnote/SparkMuse-4B）。
 
@@ -1915,8 +1915,8 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 `2026-12-30 07:36 UTC` 的成功快照
-- 接口延迟：594 ms
+- ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 `2026-12-30 07:46 UTC` 的成功快照
+- 接口延迟：145 ms
 
 > 模型清单要登录后在控制台看：公开配置里模型广场关了（model_plaza_enabled=false），也没有 /api/pricing（404），/v1/models 匿名只回 401，本页不列模型表。投稿人点名「满血 GPT-6.3」，实际在架的模型、分组与倍率以登录后的控制台为准。
 
@@ -2055,7 +2055,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 152 个样本、覆盖约 93.4 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 153 个样本、覆盖约 93.4 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 
