@@ -63,12 +63,13 @@ const en = {
     navigation: [['platforms', 'Overview'], ['platform-details', 'Claim & configure'], ['getting-started', 'Getting started'], ['contributing', 'Suggest a service']],
     creditNotes: 'Credit calculation & data notes',
     detailsNote: 'Expand a service for claiming steps, signup requirements and client configuration. Advantages and promotions are shown in the overview above.',
-    note: '> The table below lists third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.',
+    note: '> The cards below list third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.',
   },
 
   table: {
-    overviewHeaders: ['Service & credits', 'Advantages & promotions', 'Sign up'],
-    firstDayLabel: 'First day:',
+    advantagesLabel: 'Advantages & promotions',
+    cardDetails: 'Claim & configure',
+    firstDayLabel: 'First-day credits:',
     dailyLabel: 'Daily:',
     headers: ['Service', 'Status', 'First day', 'How it adds up', 'After that', 'Protocols', 'Models', 'Sign up', 'Invite code'],
     remarks: 'Notes',
@@ -116,7 +117,7 @@ const en = {
     scriptsTitle: 'Helper scripts for macOS / Linux / Windows',
     lead: '**Just want to use Claude Code right now?** Three steps:',
     steps: [
-      'Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Any signup or referral bonus depends on the service and its current terms.',
+      'Open a signup link from a platform card above and log in however that service allows (GitHub / email / Alipay, etc.). Any signup or referral bonus depends on the service and its current terms.',
       'In the dashboard, create a key under "Tokens / API Keys".',
       "Run the helper script below, or copy the environment variables from that service's section.",
     ],
@@ -318,7 +319,7 @@ const en = {
     pr: '- Or send a PR: add an entry to `data/sites.json`, run `npm run refresh && npm run build`, then commit',
     tipTitle: (url) => `📣 Want to be listed? The [Issue tab](${url}/issues) is free advertising`,
     tipBody: (url) =>
-      `Found a service worth listing, or run one yourself? [Open an Issue](${url}/issues/new/choose) with your invite link. Issues are public, so the Issue tab is a promotion channel in itself; services that check out get added to the table.`,
+      `Found a service worth listing, or run one yourself? [Open an Issue](${url}/issues/new/choose) with your invite link. Issues are public, so the Issue tab is a promotion channel in itself; services that check out get added to the directory.`,
     tipLink: '📋 Browse every Issue →',
     criteria:
       'Criteria: **credits are genuinely free** — paid relays are fine only if they publish a clear signup / trial credit and the page states it is a paid service. Signup is not an endless chain, and the service exposes a public API that can be probed.',
@@ -366,13 +367,14 @@ const zh = {
     quickTitle: '平台速览',
     navigation: [['platforms', '平台速览'], ['platform-details', '领取与配置'], ['getting-started', '新手入门'], ['contributing', '投稿收录']],
     creditNotes: '额度计算与数据说明',
-    detailsNote: '展开对应平台，查看领取步骤、注册要求和接入配置；平台优势与活动已在上表直接展示。',
-    note: '> 下表以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。',
+    detailsNote: '展开对应平台，查看领取步骤、注册要求和接入配置；平台优势与活动已在上方卡片直接展示。',
+    note: '> 以下平台以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。',
   },
 
   table: {
-    overviewHeaders: ['平台与福利', '优势与活动', '入口'],
-    firstDayLabel: '首日',
+    advantagesLabel: '优势与活动',
+    cardDetails: '领取与配置',
+    firstDayLabel: '首日福利',
     dailyLabel: '日常',
     headers: ['站点', '状态', '首日可得', '额度构成', '之后每天', '兼容协议', '模型', '注册', '邀请码'],
     remarks: '备注',
@@ -387,7 +389,7 @@ const zh = {
     modelsKnown: (n) => `${n} 个可查`,
     modelsLogin: '需登录查看',
     signupDefault: '登录后台配置',
-    ctaRegister: '点此注册 →',
+    ctaRegister: '注册领取 →',
     ctaClosed: '已停注 · 仍可打开 →',
     ctaOauth: (m) => `${m} 注册 →`,
     signupSuffix: '注册',
@@ -397,7 +399,7 @@ const zh = {
     firstDay: (time) =>
       `> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：\`${time}\`。`,
     inviteCode: (list) =>
-      `> 速览表标注了邀请码的站（${list}），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。`,
+      `> 卡片标注了邀请码的站（${list}），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。`,
     totals: (scope, total, resetting, extra) =>
       `> ${scope}全注册一遍，第一天手上大约有 **$${total}** 额度可用${
         resetting ? '（其中每日重置的额度池次日会回满，但不累积）' : ''
@@ -416,7 +418,7 @@ const zh = {
     scriptsTitle: '一键配置脚本（macOS / Linux / Windows）',
     lead: '**只想快点用上 Claude Code？** 三步：',
     steps: [
-      '点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准',
+      '点平台卡片的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准',
       '后台「令牌 / API Keys」新建一个 Key',
       '跑一键脚本，或手抄下面对应站点的环境变量',
     ],

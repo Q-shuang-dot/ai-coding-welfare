@@ -30,81 +30,240 @@
 
 ## 平台速览
 
-> 下表以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。
+> 以下平台以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。
 
 <table width="100%">
-<thead><tr><th align="left" width="27%">平台与福利</th><th align="left" width="60%">优势与活动</th><th align="center" width="13%">入口</th></tr></thead>
 <tbody>
-<tr>
-<td valign="top"><strong><a href="#site-docode">DoCode</a></strong> <sub>🟢 在线</sub><br>首日 <strong>300 站内刀</strong></td>
-<td valign="top">表单要手填邀请码 1Qof，漏填只有 50 刀<br>邀请码: <code>1Qof</code></td>
-<td valign="top" align="center"><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-agentrouter">AgentRouter</a></strong> 🔥 <sub>🟢 在线</sub><br>首日 <strong>$175</strong><br><sub>日常 $25/天</sub></td>
-<td valign="top">额度没到账先退出重登一次</td>
-<td valign="top" align="center"><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-picode">Picode</a></strong> <sub>🟢 在线</sub><br>首日 <strong>$5</strong></td>
-<td valign="top"><strong>与 Claude、OpenAI 官方同步上线最新模型</strong><br>模型纯血<strong>100%</strong>；注册添加客服送 <strong>$5</strong>；学生送 <strong>$15</strong>；所有人邀请返利 <strong>3%</strong>；技术博客博主来联系合作，返利 <strong>5%</strong> + <strong>$50</strong> 试用（以站方规则为准）<br>邀请码: <code>4726dd7d</code></td>
-<td valign="top" align="center"><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-redapi">Redapi</a></strong> <sub>🟢 在线</sub><br>首日 <strong>$50</strong></td>
-<td valign="top">进群：894796942绑定账号送50$</td>
-<td valign="top" align="center"><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-arcabox">ArcaBox（方舟 Ai）</a></strong> <sub>🟢 在线</sub><br>首日 以站内为准</td>
-<td valign="top">ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。</td>
-<td valign="top" align="center"><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-api520">熊猫API</a></strong> 💳 <sub>🟢 在线</sub><br>首日 <strong>200 额度</strong></td>
-<td valign="top">付费站：200 额度≈¥0.9，无签到</td>
-<td valign="top" align="center"><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-hajimi">哈吉米 API</a></strong> <sub>🟢 在线</sub><br>首日 <strong>$2</strong></td>
-<td valign="top"><strong>充值比例 ¥1=$1</strong><br>注册送 1 刀 + 进群：301531092 送 1 刀</td>
-<td valign="top" align="center"><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-dahanxingbang">大汉 API</a></strong> <sub>🟢 在线</sub><br>首日 站内公示<br><sub>日常 支持签到</sub></td>
-<td valign="top">免费额度靠每日签到，注册赠送数字未公开</td>
-<td valign="top" align="center"><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-supxh">肖恩AI</a></strong> <sub>🟢 在线</sub><br>首日 <strong>≈14000 积分</strong><br><sub>日常 ≈2000 积分/天</sub></td>
-<td valign="top"><strong>仅 QQ 邮箱</strong><br>邀请码填 MVU8GX 多 5000<br>邀请码: <code>MVU8GX</code></td>
-<td valign="top" align="center"><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-api456">api456.me</a></strong> <sub>🟢 在线</sub><br>首日 <strong>$50</strong><br><sub>日常 $10/天</sub></td>
-<td valign="top"><strong>只能 GitHub 登录</strong><br>额度进后台核对<br>邀请码: <code>zmza</code></td>
-<td valign="top" align="center"><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-matrix">Matrix</a></strong> <sub>🟢 在线</sub><br>首日 <strong>2600 积分</strong></td>
-<td valign="top">无 Anthropic 协议，Claude Code 不能直连</td>
-<td valign="top" align="center"><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-aaawinn">Long的AI</a></strong> <sub>🟢 在线</sub><br>首日 免费</td>
-<td valign="top">GitHub 账号需满 120 天<br>邀请码: <code>ijFL</code></td>
-<td valign="top" align="center"><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-hcnsec">新疆幻城网安</a></strong> <sub>🟢 在线</sub><br>首日 <strong>30000 站内刀</strong><br><sub>日常 支持签到</sub></td>
-<td valign="top">邀请额度转钱包要填 49990<br>邀请码: <code>3J8z</code></td>
-<td valign="top" align="center"><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
-<tr>
-<td valign="top"><strong><a href="#site-omniai">OmniAI</a></strong> <sub>🟢 在线</sub><br>首日 <strong>376 站内刀</strong><br><sub>日常 288 站内刀/天</sub></td>
-<td valign="top"><strong>注册要 TG 机器人发邀请码</strong><br>签到每天 +<strong>$10</strong></td>
-<td valign="top" align="center"><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">点此注册 →</a></td>
-</tr>
+<tr><td width="10000" valign="top">
+<h3>DoCode　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>300 站内刀</strong></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>表单要手填邀请码 1Qof，漏填只有 50 刀</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-docode">领取与配置</a></p>
+<p>邀请码: <code>1Qof</code></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>AgentRouter 🔥　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>$175</strong>　·　<sub>日常 $25/天</sub></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>额度没到账先退出重登一次</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-agentrouter">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>Picode　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>$5</strong></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p><strong>与 Claude、OpenAI 官方同步上线最新模型</strong></p>
+<ul><li>模型纯血<strong>100%</strong></li><li>注册添加客服送 <strong>$5</strong></li><li>学生送 <strong>$15</strong></li><li>所有人邀请返利 <strong>3%</strong></li><li>技术博客博主来联系合作，返利 <strong>5%</strong> + <strong>$50</strong> 试用（以站方规则为准）</li></ul>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-picode">领取与配置</a></p>
+<p>邀请码: <code>4726dd7d</code></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>Redapi　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>$50</strong></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>进群：894796942绑定账号送50$</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-redapi">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>ArcaBox（方舟 Ai）　<sub>🟢 在线</sub></h3>
+<p>首日福利 以站内为准</p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-arcabox">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>熊猫API 💳　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>200 额度</strong></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>付费站：200 额度≈¥0.9，无签到</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-api520">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>哈吉米 API　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>$2</strong></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p><strong>充值比例 ¥1=$1</strong></p>
+<ul><li>注册送 1 刀 + 进群：301531092 送 1 刀</li></ul>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-hajimi">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>大汉 API　<sub>🟢 在线</sub></h3>
+<p>首日福利 站内公示　·　<sub>日常 支持签到</sub></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>免费额度靠每日签到，注册赠送数字未公开</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-dahanxingbang">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>肖恩AI　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>≈14000 积分</strong>　·　<sub>日常 ≈2000 积分/天</sub></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p><strong>仅 QQ 邮箱</strong></p>
+<ul><li>邀请码填 MVU8GX 多 5000</li></ul>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-supxh">领取与配置</a></p>
+<p>邀请码: <code>MVU8GX</code></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>api456.me　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>$50</strong>　·　<sub>日常 $10/天</sub></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p><strong>只能 GitHub 登录</strong></p>
+<ul><li>额度进后台核对</li></ul>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-api456">领取与配置</a></p>
+<p>邀请码: <code>zmza</code></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>Matrix　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>2600 积分</strong></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>无 Anthropic 协议，Claude Code 不能直连</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-matrix">领取与配置</a></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>Long的AI　<sub>🟢 在线</sub></h3>
+<p>首日福利 免费</p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>GitHub 账号需满 120 天</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a></strong>　·　<a href="#site-aaawinn">领取与配置</a></p>
+<p>邀请码: <code>ijFL</code></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>新疆幻城网安　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>30000 站内刀</strong>　·　<sub>日常 支持签到</sub></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p>邀请额度转钱包要填 49990</p>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-hcnsec">领取与配置</a></p>
+<p>邀请码: <code>3J8z</code></p>
+</td></tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr><td width="10000" valign="top">
+<h3>OmniAI　<sub>🟢 在线</sub></h3>
+<p>首日福利 <strong>376 站内刀</strong>　·　<sub>日常 288 站内刀/天</sub></p>
+</td></tr>
+<tr><td valign="top">
+<p><sub>优势与活动</sub></p>
+<p><strong>注册要 TG 机器人发邀请码</strong></p>
+<ul><li>签到每天 +<strong>$10</strong></li></ul>
+</td></tr>
+<tr><td valign="top">
+<p><strong><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">注册领取 →</a></strong>　·　<a href="#site-omniai">领取与配置</a></p>
+</td></tr>
 </tbody>
 </table>
 
@@ -115,7 +274,7 @@
 
 > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-30 07:16 UTC`。
 >
-> 速览表标注了邀请码的站（DoCode `1Qof`、Picode `4726dd7d`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。
+> 卡片标注了邀请码的站（DoCode `1Qof`、Picode `4726dd7d`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。
 >
 > 7 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$282** 额度可用；DoCode 另发 300 站内刀，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，OmniAI 另发 376 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
 
@@ -127,7 +286,7 @@
 
 ## 📚 福利站详情
 
-展开对应平台，查看领取步骤、注册要求和接入配置；平台优势与活动已在上表直接展示。
+展开对应平台，查看领取步骤、注册要求和接入配置；平台优势与活动已在上方卡片直接展示。
 
 
 <a id="site-docode"></a>
@@ -2006,7 +2165,7 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 **只想快点用上 Claude Code？** 三步：
 
-1. 点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准
+1. 点平台卡片的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准
 2. 后台「令牌 / API Keys」新建一个 Key
 3. 跑一键脚本，或手抄下面对应站点的环境变量
 

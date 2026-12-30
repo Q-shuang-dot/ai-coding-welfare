@@ -46,25 +46,23 @@ function openaiModel(snap, t) {
   return snap?.defaults?.openai ?? t.setup.pickModel;
 }
 
-// Native HTML keeps cells aligned at the top on GitHub, without custom CSS.
+// GitHub-native HTML keeps all three card sections visible without custom CSS.
 const tableText = (value) => String(value ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;').replace(/\r?\n/g, ' ');
 
-function overviewRemarks(copy, lang) {
+function overviewRemarks(copy) {
   const text = copy.remarks ?? copy.subtitle;
-  if (!text) return '—';
+  if (!text) return '<p>—</p>';
   const parts = String(text).split(/[；;]\s*|\s+·\s+|\r?\n/).map((part) => part.trim()).filter(Boolean);
   const emphasize = (part) => tableText(part).replace(/(\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%)/g, '<strong>$1</strong>');
-  if (parts.length <= 1) return emphasize(parts[0] ?? '—');
-  // Keep the lead benefit on its own line; secondary benefits flow naturally
-  // instead of making every short phrase a separate bullet and a taller row.
-  return `<strong>${tableText(parts[0])}</strong><br>${parts.slice(1).map(emphasize).join(lang === DEFAULT_LANG ? '；' : '; ')}`;
+  if (parts.length <= 1) return `<p>${emphasize(parts[0] ?? '—')}</p>`;
+  return `<p><strong>${tableText(parts[0])}</strong></p>\n<ul>${parts.slice(1).map((part) => `<li>${emphasize(part)}</li>`).join('')}</ul>`;
 }
 
-function overviewTable(sites, liveById, lang) {
+function overviewCards(sites, liveById, lang) {
   const t = pack(lang).table;
-  const rows = sites.map((s) => {
+  return sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const copy = siteCopy(s, lang);
     const plan = creditPlan(s, l);
@@ -89,25 +87,27 @@ function overviewTable(sites, liveById, lang) {
         : route.state === 'oauth'
           ? ext(t.ctaOauth(route.oauth[0]), s.signupUrl)
           : ext(t.ctaRegister, s.signupUrl);
-    const service = `<strong><a href="#site-${s.id}">${tableText(copy.name)}</a></strong>${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} <sub>${state}</sub>`;
-    const credits = `${t.firstDayLabel} ${first}${checkin !== '—' && checkin !== t.checkinNo ? `<br><sub>${t.dailyLabel} ${tableText(checkin)}</sub>` : ''}`;
-    const code = s.inviteCode ? `<br>${t.headers[8]}: <code>${tableText(s.inviteCode)}</code>` : '';
+    const service = `${tableText(copy.name)}${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''}　<sub>${state}</sub>`;
+    const credits = `${t.firstDayLabel} ${first}${checkin !== '—' && checkin !== t.checkinNo ? `　·　<sub>${t.dailyLabel} ${tableText(checkin)}</sub>` : ''}`;
     return [
-      '<tr>',
-      `<td valign="top">${service}<br>${credits}</td>`,
-      `<td valign="top">${overviewRemarks(copy, lang)}${code}</td>`,
-      `<td valign="top" align="center">${cta}</td>`,
-      '</tr>',
-    ].join('\n');
-  });
-  return [
-    '<table width="100%">',
-    `<thead><tr>${t.overviewHeaders.map((label, i) => `<th align="${i === 2 ? 'center' : 'left'}" width="${[27, 60, 13][i]}%">${tableText(label)}</th>`).join('')}</tr></thead>`,
-    '<tbody>',
-    ...rows,
-    '</tbody>',
-    '</table>',
-  ].join('\n');
+      '<table width="100%">',
+      '<tbody>',
+      '<tr><td width="10000" valign="top">',
+      `<h3>${service}</h3>`,
+      `<p>${credits}</p>`,
+      '</td></tr>',
+      '<tr><td valign="top">',
+      `<p><sub>${tableText(t.advantagesLabel)}</sub></p>`,
+      overviewRemarks(copy),
+      '</td></tr>',
+      '<tr><td valign="top">',
+      `<p><strong>${cta}</strong>　·　<a href="#site-${s.id}">${tableText(t.cardDetails)}</a></p>`,
+      s.inviteCode ? `<p>${t.headers[8]}: <code>${tableText(s.inviteCode)}</code></p>` : null,
+      '</td></tr>',
+      '</tbody>',
+      '</table>',
+    ].filter((line) => line !== null).join('\n');
+  }).join('\n\n');
 }
 
 function modelTable(snap, lang, unit = DEFAULT_UNIT) {
@@ -410,7 +410,7 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
     '',
     t.hero.note,
     '',
-    overviewTable(welfare, byId, lang),
+    overviewCards(welfare, byId, lang),
     '',
     paidSites.length ? t.callouts.paid : null,
     staleCount > 0 ? t.callouts.stale(staleCount) : null,
