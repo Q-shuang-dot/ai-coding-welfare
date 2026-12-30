@@ -5,8 +5,8 @@
 <p align="center">Free credits · a collection of relay and community services for free Claude Code / Codex / Cursor quota · daily check-ins</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tracked%20services-13-blue" alt="Tracked services">
-  <img src="https://img.shields.io/badge/Online-13%2F13-brightgreen" alt="Online">
+  <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
+  <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%24175-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--29%2019.57%20UTC-informational" alt="Data updated">
 </p>
@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://docode.cc/register?aff=1Qof"><b>DoCode sign up</b></a> ·
   <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter sign up</b></a> ·
-  <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI sign up</b></a> ·
+  <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register"><b>Picode sign up</b></a> ·
   <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi sign up</b></a> ·
   <a href="https://arcabox.org/register?aff=X4XF2GT45H5K"><b>ArcaBox sign up</b></a> ·
   <a href="https://api520.pro/register?aff=3pox"><b>Panda API sign up</b></a> ·
@@ -24,7 +24,8 @@
   <a href="https://api456.me/register?aff=zmza"><b>api456.me sign up</b></a> ·
   <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix sign up</b></a> ·
   <a href="https://aaawinn.xyz/sign-up?aff=ijFL"><b>Long's AI sign up</b></a> ·
-  <a href="https://api.hcnsec.cn/sign-up?aff=3J8z"><b>Xinjiang Huancheng Security sign up</b></a>
+  <a href="https://api.hcnsec.cn/sign-up?aff=3J8z"><b>Xinjiang Huancheng Security sign up</b></a> ·
+  <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI sign up</b></a>
 </p>
 
 ---
@@ -44,9 +45,9 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **OmniAI** | 🟢 Online | **376 site-USD** | 288 site-USD/day | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a> | — | Invite code from a Telegram bot; check-in pays $10 more each consecutive day |
+| **Picode** | 🟢 Online | Posted on site | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
-| **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox now occupies Xingchi's former position. Credit amount is unpublished; check your account before paying. |
+| **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering. |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **哈吉米 API** | 🟢 Online | **$2** | No check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 301531092 |
 | **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -55,14 +56,15 @@
 | **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | — |
 | **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
+| **OmniAI** | 🟢 Online | **376 site-USD** | 288 site-USD/day | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a> | — | Invite code from a Telegram bot; check-in pays $10 more each consecutive day |
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-29 19:57 UTC`.
 >
-> Services with a code in the "Invite code" column (DoCode `1Qof`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
+> Services with a code in the "Invite code" column (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 6 USD-priced services that still accept new users gets you roughly **$277** on day one; DoCode separately credits 300 site-USD, OmniAI separately credits 376 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$277** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD, OmniAI separately credits 376 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
-> 🟡 2 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
+> 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
 💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
 
@@ -234,7 +236,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 1193 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 1200 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
@@ -345,77 +347,46 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 ---
 
-<a id="site-omniai"></a>
-<details><summary><b>🟢 OmniAI</b></summary>
+<a id="site-picode"></a>
+<details><summary><b>🟢 Picode</b></summary>
 
-> Sub2API gateway · 88 site credits on signup, daily check-in that grows by $10 a day, Telegram-bot invite code required, works with Claude Code and Codex
+> Registration + contact support: $5; students: $15; invite rebate: 3%. Technical bloggers can contact the provider for a 5% rebate + $50 trial.
 
-> 📝 Invite code from a Telegram bot; check-in pays $10 more each consecutive day
+> 📝 Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
 
-<a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-OmniAI-brightgreen?style=for-the-badge" alt="Sign up for OmniAI"></a>
+<a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Picode-brightgreen?style=for-the-badge" alt="Sign up for Picode"></a>
 
 **Why sign up**
 
-- 88 site credits on signup; daily check-in adds credit — the rules page says the first claim pays a base amount, each consecutive day pays $10 more than the previous day, and the streak resets to the base on the 1st of each month. The submitter claimed 288 on 2026-12-25 (figures are the submitter’s own; the public API does not expose them, so verify in the console)
-- Not New API: /api/status and /api/pricing both return 404 and the panel reports Sub2API 0.2.18-upstreamhdr-keylimit. This page registers it as a relay panel and probes GET /v1/models, which returns 401 without a key; the public config at GET /api/v1/settings/public is readable anonymously
-- Both native routes are live: on 2026-12-25 POST /v1/messages, /v1/chat/completions, /v1/responses and /v1/messages/count_tokens all returned 401 INVALID_API_KEY rather than 404, so Claude Code can use the Base URL and Codex CLI can use /v1
-- No payment required: payment_enabled=false in the public config. Signup needs no email verification (email_verify_enabled=false) and has no Turnstile, Tencent or Aliyun captcha
-- An invite code is required: invitation_code_enabled=true and the signup form field is mandatory — get one free from the Telegram bot @OmniAI_cc_Assistant_Bot as the submitter explains. There is no GitHub / Google / LinuxDO / WeChat / OIDC login
-- Daily check-in is a separate page at https://sub.omniai.cc/checkin/ (linked from the site menu): log in and claim once a day, the amount grows with the streak and a missed day drops you back to the base amount
-
-**How much you get**
-
-- Signup bonus: **88 site-USD**
-- Daily check-in: **288 site-USD/day** (what keeps the free tier alive)
-- First day total: **376 site-USD** (signup 88 site-USD + first check-in 288 site-USD)
+- After registration, follow the provider's instructions to claim promotional credit.
+- Helps you get started with Picode. Promotional terms below are user-supplied; verify eligibility and credit rules with the provider.
+- Registration and adding support: $5 promotional credit per submitted terms. Confirm the support contact and claiming steps in the product.
+- Student promotion: $15; eligibility and claiming requirements are subject to the provider's terms.
+- Invite rebate: 3% for everyone.
+- Technical bloggers: contact the provider to arrange cooperation, a 5% invite rebate and $50 in trial credit. Eligibility and terms require confirmation.
 
 **Live data** (scraped from public APIs)
 
-- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-29 19:57 UTC`
-- API latency: 879 ms
+- API latency: 311 ms
 
-> The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
+> This service does not publish a model list; sign in to see available models and their pricing.
 
 **Signup requirements**
 
-- An invite code is required (invitation_code_enabled=true, the form field is mandatory): get one free from the Telegram bot @OmniAI_cc_Assistant_Bot as the submitter explains — do not buy codes
-- Enter through this page’s invite link (?aff=077c57ad5a28). aff is a referral parameter applied automatically; it is not the same as the invite code you type into the form
-- No email verification code (email_verify_enabled=false) and no Turnstile / Tencent / Aliyun captcha; GitHub / Google / LinuxDO / WeChat / OIDC / DingTalk / Telegram logins are all off, leaving email + password only
-- The site asks users not to use shared proxy pools: it checks IP and device fingerprints and may review accounts on dirty network environments. One account per person, no multi-accounting or bulk registration
-- Password reset is off (password_reset_enabled=false), so a forgotten password means contacting the operator
+- No special requirements
 
 **Client setup**
-
-<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
-
-```bash
-# macOS / Linux
-export ANTHROPIC_BASE_URL=https://sub.omniai.cc
-export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
-export ANTHROPIC_MODEL=<sign in to see available model names>
-npm install -g @anthropic-ai/claude-code@latest && claude
-```
-
-```powershell
-# Windows PowerShell
-$env:ANTHROPIC_BASE_URL = "https://sub.omniai.cc"
-$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
-$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
-claude
-```
-
-</details>
 
 <details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
 
 ```toml
 model = "<sign in to see available model names>"
-model_provider = "omniai"
+model_provider = "picode"
 
-[model_providers.omniai]
-name = "OmniAI"
-base_url = "https://sub.omniai.cc/v1"
-env_key = "OMNIAI_API_KEY"
+[model_providers.picode]
+name = "Picode"
+base_url = "https://api.picode.ai/v1"
+env_key = "PICODE_API_KEY"
 wire_api = "chat"
 ```
 
@@ -426,19 +397,19 @@ wire_api = "chat"
 ```python
 from openai import OpenAI
 
-client = OpenAI(api_key="YOUR_API_KEY", base_url="https://sub.omniai.cc/v1")
+client = OpenAI(api_key="YOUR_API_KEY", base_url="https://api.picode.ai/v1")
 resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
 print(resp.choices[0].message.content)
 ```
 
-Generic clients need two fields: **Base URL** = `https://sub.omniai.cc/v1`, **API Key** = the key you created in the dashboard.
+Generic clients need two fields: **Base URL** = `https://api.picode.ai/v1`, **API Key** = the key you created in the dashboard.
 
 </details>
 
 <details><summary><b>Connectivity self-test</b></summary>
 
 ```bash
-curl -s https://sub.omniai.cc/v1/chat/completions \
+curl -s https://api.picode.ai/v1/chat/completions \
   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
 ```
@@ -447,23 +418,13 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 **How to keep earning credits**
 
-- Daily check-in: open the site’s check-in page (https://sub.omniai.cc/checkin/) after logging in; the first claim pays the base amount, each consecutive day pays $10 more than the previous day, and the streak resets to the base on the 1st of each month
-- Referrals: the submitter says the referrer gets 1000 site credits once the invitee has spent 200, but the public config has affiliate_enabled=false, so whether it settles is up to the site
-- A promo code can be entered at signup (promo_code_enabled=true); this page has not verified any publicly usable code
+- Students: $15 per submitted promotion.
+- Invite rebate: 3% for everyone. Technical bloggers may contact the provider for a 5% rebate + $50 trial; confirm eligibility and terms.
 
 **⚠️ Read before use**
 
-- The site’s "credits" are internal API call credit and cannot be withdrawn; the public config publishes no conversion to USD, so this page records them as site-dollars and leaves them out of the cross-site USD total
-- The 88 signup and 288 check-in figures come from the submitter and the site’s own pages: the public API (/api/v1/settings/public) does not expose them, so verify in the console before doing the math
-- The 1000 referrer bonus conflicts with the public config: affiliate_enabled=false (the affiliate program is off), so the affiliate-code input is hidden on the signup page. The aff parameter is still sent with the signup request from this page’s link, but do not count on the rebate
-- One extra gate at signup: the invite code must first be obtained from the Telegram bot, and the site warns that dirty network environments may be reviewed
-- Password reset is off (password_reset_enabled=false); a forgotten password can only be resolved with the operator
-- The site is new with no availability history; the public config reports version 0.2.18-upstreamhdr-keylimit and the Telegram bot showed about 15,000 monthly users on 2026-12-25
-- Upstreams cannot be verified: the submitter names "full GPT-6.3" and this page only records that claim — avoid putting heavy work on it
-
-**Official channels**
-
-- Telegram bot: https://t.me/OmniAI_cc_Assistant_Bot (invite code for signup)
+- These are user-supplied promotional terms; verify eligibility, credit delivery, settlement and expiry before participating.
+- The provider's published terms require offers and credits to follow their own rules; promotions ordinarily cannot be stacked or exchanged for cash and may expire. Promotional credits are non-refundable.
 
 </details>
 
@@ -591,7 +552,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 > Sub2API AI gateway · registration with a referral parameter · check credit, plans and model availability in your dashboard
 
-> 📝 ArcaBox now occupies Xingchi's former position. Credit amount is unpublished; check your account before paying.
+> 📝 ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering.
 
 <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-ArcaBox-brightgreen?style=for-the-badge" alt="Sign up for ArcaBox"></a>
 
@@ -995,6 +956,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
+- ⚠ No fresh API data for 53 hours; the info below is a snapshot from `2026-12-27 22:16 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅
@@ -1535,7 +1497,7 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 1045 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 1053 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
@@ -1756,6 +1718,130 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 - QQ group: 943554225
 - Tutorial: https://hcnote.cn/2026/07/12/12831.html
 - Free-stuff directory: https://link.hcnsec.cn (the site marks it as a non-site link)
+
+</details>
+
+---
+
+<a id="site-omniai"></a>
+<details><summary><b>🟢 OmniAI</b></summary>
+
+> Sub2API gateway · 88 site credits on signup, daily check-in that grows by $10 a day, Telegram-bot invite code required, works with Claude Code and Codex
+
+> 📝 Invite code from a Telegram bot; check-in pays $10 more each consecutive day
+
+<a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-OmniAI-brightgreen?style=for-the-badge" alt="Sign up for OmniAI"></a>
+
+**Why sign up**
+
+- 88 site credits on signup; daily check-in adds credit — the rules page says the first claim pays a base amount, each consecutive day pays $10 more than the previous day, and the streak resets to the base on the 1st of each month. The submitter claimed 288 on 2026-12-25 (figures are the submitter’s own; the public API does not expose them, so verify in the console)
+- Not New API: /api/status and /api/pricing both return 404 and the panel reports Sub2API 0.2.18-upstreamhdr-keylimit. This page registers it as a relay panel and probes GET /v1/models, which returns 401 without a key; the public config at GET /api/v1/settings/public is readable anonymously
+- Both native routes are live: on 2026-12-25 POST /v1/messages, /v1/chat/completions, /v1/responses and /v1/messages/count_tokens all returned 401 INVALID_API_KEY rather than 404, so Claude Code can use the Base URL and Codex CLI can use /v1
+- No payment required: payment_enabled=false in the public config. Signup needs no email verification (email_verify_enabled=false) and has no Turnstile, Tencent or Aliyun captcha
+- An invite code is required: invitation_code_enabled=true and the signup form field is mandatory — get one free from the Telegram bot @OmniAI_cc_Assistant_Bot as the submitter explains. There is no GitHub / Google / LinuxDO / WeChat / OIDC login
+- Daily check-in is a separate page at https://sub.omniai.cc/checkin/ (linked from the site menu): log in and claim once a day, the amount grows with the streak and a missed day drops you back to the base amount
+
+**How much you get**
+
+- Signup bonus: **88 site-USD**
+- Daily check-in: **288 site-USD/day** (what keeps the free tier alive)
+- First day total: **376 site-USD** (signup 88 site-USD + first check-in 288 site-USD)
+
+**Live data** (scraped from public APIs)
+
+- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-29 19:57 UTC`
+- API latency: 879 ms
+
+> The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
+
+**Signup requirements**
+
+- An invite code is required (invitation_code_enabled=true, the form field is mandatory): get one free from the Telegram bot @OmniAI_cc_Assistant_Bot as the submitter explains — do not buy codes
+- Enter through this page’s invite link (?aff=077c57ad5a28). aff is a referral parameter applied automatically; it is not the same as the invite code you type into the form
+- No email verification code (email_verify_enabled=false) and no Turnstile / Tencent / Aliyun captcha; GitHub / Google / LinuxDO / WeChat / OIDC / DingTalk / Telegram logins are all off, leaving email + password only
+- The site asks users not to use shared proxy pools: it checks IP and device fingerprints and may review accounts on dirty network environments. One account per person, no multi-accounting or bulk registration
+- Password reset is off (password_reset_enabled=false), so a forgotten password means contacting the operator
+
+**Client setup**
+
+<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://sub.omniai.cc
+export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
+export ANTHROPIC_MODEL=<sign in to see available model names>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://sub.omniai.cc"
+$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
+$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
+claude
+```
+
+</details>
+
+<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
+
+```toml
+model = "<sign in to see available model names>"
+model_provider = "omniai"
+
+[model_providers.omniai]
+name = "OmniAI"
+base_url = "https://sub.omniai.cc/v1"
+env_key = "OMNIAI_API_KEY"
+wire_api = "chat"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="YOUR_API_KEY", base_url="https://sub.omniai.cc/v1")
+resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Generic clients need two fields: **Base URL** = `https://sub.omniai.cc/v1`, **API Key** = the key you created in the dashboard.
+
+</details>
+
+<details><summary><b>Connectivity self-test</b></summary>
+
+```bash
+curl -s https://sub.omniai.cc/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
+```
+
+</details>
+
+**How to keep earning credits**
+
+- Daily check-in: open the site’s check-in page (https://sub.omniai.cc/checkin/) after logging in; the first claim pays the base amount, each consecutive day pays $10 more than the previous day, and the streak resets to the base on the 1st of each month
+- Referrals: the submitter says the referrer gets 1000 site credits once the invitee has spent 200, but the public config has affiliate_enabled=false, so whether it settles is up to the site
+- A promo code can be entered at signup (promo_code_enabled=true); this page has not verified any publicly usable code
+
+**⚠️ Read before use**
+
+- The site’s "credits" are internal API call credit and cannot be withdrawn; the public config publishes no conversion to USD, so this page records them as site-dollars and leaves them out of the cross-site USD total
+- The 88 signup and 288 check-in figures come from the submitter and the site’s own pages: the public API (/api/v1/settings/public) does not expose them, so verify in the console before doing the math
+- The 1000 referrer bonus conflicts with the public config: affiliate_enabled=false (the affiliate program is off), so the affiliate-code input is hidden on the signup page. The aff parameter is still sent with the signup request from this page’s link, but do not count on the rebate
+- One extra gate at signup: the invite code must first be obtained from the Telegram bot, and the site warns that dirty network environments may be reviewed
+- Password reset is off (password_reset_enabled=false); a forgotten password can only be resolved with the operator
+- The site is new with no availability history; the public config reports version 0.2.18-upstreamhdr-keylimit and the Telegram bot showed about 15,000 monthly users on 2026-12-25
+- Upstreams cannot be verified: the submitter names "full GPT-6.3" and this page only records that claim — avoid putting heavy work on it
+
+**Official channels**
+
+- Telegram bot: https://t.me/OmniAI_cc_Assistant_Bot (invite code for signup)
 
 </details>
 
