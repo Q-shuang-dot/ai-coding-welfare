@@ -45,7 +45,7 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Picode** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
+| **Picode** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Latest models available in sync with official Claude and OpenAI releases · Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering. |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -350,14 +350,15 @@ curl -s https://agentrouter.org/v1/chat/completions \
 <a id="site-picode"></a>
 <details><summary><b>🟢 Picode</b></summary>
 
-> Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms); Anthropic (Claude Code) and OpenAI protocols
+> Latest models available in sync with official Claude and OpenAI releases · Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms); Anthropic (Claude Code) and OpenAI protocols
 
-> 📝 Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
+> 📝 Latest models available in sync with official Claude and OpenAI releases · Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
 
 <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Picode-brightgreen?style=for-the-badge" alt="Sign up for Picode"></a>
 
 **Why sign up**
 
+- Latest models available in sync with official Claude and OpenAI releases.
 - After registration, follow the provider's instructions to claim promotional credit.
 - Helps you get started with Picode. Promotional terms below are user-supplied; verify eligibility and credit rules with the provider.
 - Registration and adding support: $5 promotional credit per submitted terms. Confirm the support contact and claiming steps in the product.
