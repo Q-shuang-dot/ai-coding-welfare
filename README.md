@@ -17,6 +17,15 @@
   <a href="#contributing">投稿收录</a>
 </p>
 
+---
+
+> [!TIP]
+> **📣 欢迎投稿：[Issue 区](https://github.com/Q-shuang-dot/ai-coding-welfare/issues)就是免费推广位**
+>
+> 发现好用的福利站，或自己就在运营一个？直接[提交 Issue](https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new/choose)，邀请链接可以一并贴上。Issue 对所有人公开，本身就是推广渠道；实测靠谱的会收录进正文。
+>
+> **[📋 查看全部 Issue 记录 →](https://github.com/Q-shuang-dot/ai-coding-welfare/issues)**
+
 <a id="platforms"></a>
 
 ## 平台速览

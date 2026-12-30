@@ -1209,7 +1209,12 @@ test('README 首屏展示完整优势，注册集中到表格且所有站点详�
   const second = { ...SITE, id: 'demo2', name: 'Demo Two', recommended: false, inviteCode: 'def' };
   const md = renderReadme({ meta: META, sites: [first, second], live, groups: [], history: HIST });
   const beforeTable = md.split('| 平台 |')[0];
-  assert.doesNotMatch(beforeTable, /demo\.test\/register|免费推广位/, '首屏没有重复注册墙或投稿广告');
+  assert.doesNotMatch(beforeTable, /demo\.test\/register/, '首屏没有重复注册墙');
+  assert.match(beforeTable, /> \[!TIP\]/);
+  assert.ok(beforeTable.includes(`> **📣 欢迎投稿：[Issue 区](${META.repoUrl}/issues)就是免费推广位**`));
+  assert.ok(beforeTable.includes(`[提交 Issue](${META.repoUrl}/issues/new/choose)`));
+  assert.ok(beforeTable.includes('邀请链接可以一并贴上。Issue 对所有人公开，本身就是推广渠道；实测靠谱的会收录进正文。'));
+  assert.ok(beforeTable.includes(`> **[📋 查看全部 Issue 记录 →](${META.repoUrl}/issues)**`));
   assert.match(beforeTable, /href="#platforms"/);
   assert.match(beforeTable, /href="#platform-details"/);
   assert.match(beforeTable, /href="#getting-started"/);
@@ -1265,6 +1270,14 @@ const NO_EN_LIVE = { generatedAt: iso(0), sites: [{ ...FIXED_SNAP, id: 'demo3' }
 const EN_META = { ...META, titleEn: 'AI Welfare Hub', taglineEn: 'Free credits, tracked', keywordsEn: ['free api'] };
 const renderEn = (sites = [EN_SITE], live = EN_LIVE) =>
   renderReadme({ meta: EN_META, sites, live, groups: [], history: HIST, lang: 'en' });
+
+test('英文首页在平台表格前保留原有投稿提示和 Issue 入口', () => {
+  const beforeTable = renderEn().split('<a id="platforms"></a>')[0];
+  assert.match(beforeTable, /> \[!TIP\]/);
+  assert.ok(beforeTable.includes(`> **📣 Want to be listed? The [Issue tab](${EN_META.repoUrl}/issues) is free advertising**`));
+  assert.ok(beforeTable.includes(`${EN_META.repoUrl}/issues/new/choose`));
+  assert.ok(beforeTable.includes(`> **[📋 Browse every Issue →](${EN_META.repoUrl}/issues)**`));
+});
 
 test('英文版没有未知语言回退：lang 写错也不能炸，回落到中文', () => {
   const md = renderReadme({ meta: META, sites: [SITE], live: LIVE, groups: [], history: HIST, lang: 'xx' });
