@@ -67,7 +67,7 @@ const en = {
   },
 
   table: {
-    overviewHeaders: ['Service', 'Credits', 'Advantages & promotions', 'Sign up'],
+    overviewHeaders: ['Service & credits', 'Advantages & promotions', 'Sign up'],
     firstDayLabel: 'First day:',
     dailyLabel: 'Daily:',
     headers: ['Service', 'Status', 'First day', 'How it adds up', 'After that', 'Protocols', 'Models', 'Sign up', 'Invite code'],
@@ -371,7 +371,7 @@ const zh = {
   },
 
   table: {
-    overviewHeaders: ['平台', '福利额度', '优势与活动', '入口'],
+    overviewHeaders: ['平台与福利', '优势与活动', '入口'],
     firstDayLabel: '首日',
     dailyLabel: '日常',
     headers: ['站点', '状态', '首日可得', '额度构成', '之后每天', '兼容协议', '模型', '注册', '邀请码'],

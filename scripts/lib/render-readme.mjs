@@ -46,22 +46,20 @@ function openaiModel(snap, t) {
   return snap?.defaults?.openai ?? t.setup.pickModel;
 }
 
-// Keep every advantage and condition; only split clauses into readable lines.
+// Native HTML keeps cells aligned at the top on GitHub, without custom CSS.
 const tableText = (value) => String(value ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-  .replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+  .replace(/"/g, '&quot;').replace(/\r?\n/g, ' ');
 
-function overviewRemarks(copy) {
+function overviewRemarks(copy, lang) {
   const text = copy.remarks ?? copy.subtitle;
   if (!text) return '—';
   const parts = String(text).split(/[；;]\s*|\s+·\s+|\r?\n/).map((part) => part.trim()).filter(Boolean);
-  return parts.map((part, index) => {
-    const safe = tableText(part);
-    const emphasis = index === 0 && parts.length > 1
-      ? '**' + safe + '**'
-      : safe.replace(/(\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%)/g, '**$1**');
-    return (parts.length > 1 ? '• ' : '') + emphasis;
-  }).join('<br>');
+  const emphasize = (part) => tableText(part).replace(/(\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%)/g, '<strong>$1</strong>');
+  if (parts.length <= 1) return emphasize(parts[0] ?? '—');
+  // Keep the lead benefit on its own line; secondary benefits flow naturally
+  // instead of making every short phrase a separate bullet and a taller row.
+  return `<strong>${tableText(parts[0])}</strong><br>${parts.slice(1).map(emphasize).join(lang === DEFAULT_LANG ? '；' : '; ')}`;
 }
 
 function overviewTable(sites, liveById, lang) {
@@ -79,31 +77,36 @@ function overviewTable(sites, liveById, lang) {
         ? t.free
         : plan.firstDay != null
           ? route.state === 'closed'
-            ? `~~${usd(plan.firstDay, plan.approx, plan.unit, lang)}~~`
-            : `**${usd(plan.firstDay, plan.approx, plan.unit, lang)}**`
+            ? `<del>${tableText(usd(plan.firstDay, plan.approx, plan.unit, lang))}</del>`
+            : `<strong>${tableText(usd(plan.firstDay, plan.approx, plan.unit, lang))}</strong>`
           : s.panel === 'arcabox' || l?.quotaPublic === false ? (lang === DEFAULT_LANG ? '以站内为准' : 'Check the dashboard') : t.announced;
     const checkin =
       perDay(plan, lang) ??
       (l.checkinEnabled ? t.checkinYes : l.checkinEnabled === false ? t.checkinNo : '—');
-    const proto =
-      [s.endpoints?.anthropic && 'Anthropic', s.endpoints?.openai && 'OpenAI'].filter(Boolean).join(' + ') ||
-      copy.setup?.client ||
-      t.signupDefault;
     const cta =
       route.state === 'closed'
         ? ext(t.ctaClosed, s.signupUrl)
         : route.state === 'oauth'
           ? ext(t.ctaOauth(route.oauth[0]), s.signupUrl)
           : ext(t.ctaRegister, s.signupUrl);
-    const service = `**[${tableText(copy.name)}](#site-${s.id})**${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''}<br>${state}<br>${tableText(proto)}`;
-    const credits = `${t.firstDayLabel} ${first}${checkin !== '—' ? `<br>${t.dailyLabel} ${checkin}` : ''}`;
-    const code = s.inviteCode ? `<br>${t.headers[8]}: \`${tableText(s.inviteCode)}\`` : '';
-    return `| ${service} | ${credits} | ${overviewRemarks(copy)}${code} | ${cta} |`;
+    const service = `<strong><a href="#site-${s.id}">${tableText(copy.name)}</a></strong>${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} <sub>${state}</sub>`;
+    const credits = `${t.firstDayLabel} ${first}${checkin !== '—' && checkin !== t.checkinNo ? `<br><sub>${t.dailyLabel} ${tableText(checkin)}</sub>` : ''}`;
+    const code = s.inviteCode ? `<br>${t.headers[8]}: <code>${tableText(s.inviteCode)}</code>` : '';
+    return [
+      '<tr>',
+      `<td valign="top">${service}<br>${credits}</td>`,
+      `<td valign="top">${overviewRemarks(copy, lang)}${code}</td>`,
+      `<td valign="top" align="center">${cta}</td>`,
+      '</tr>',
+    ].join('\n');
   });
   return [
-    `| ${t.overviewHeaders.join(' | ')} |`,
-    '| :-- | :-- | :-- | :--: |',
+    '<table width="100%">',
+    `<thead><tr>${t.overviewHeaders.map((label, i) => `<th align="${i === 2 ? 'center' : 'left'}" width="${[27, 60, 13][i]}%">${tableText(label)}</th>`).join('')}</tr></thead>`,
+    '<tbody>',
     ...rows,
+    '</tbody>',
+    '</table>',
   ].join('\n');
 }
 
