@@ -45,7 +45,7 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Picode** | 🟢 Online | Posted on site | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
+| **Picode** | 🟢 Online | **$5** | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering. |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -62,7 +62,7 @@
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
-> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$277** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD, OmniAI separately credits 376 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
+> Signing up for all 7 USD-priced services that still accept new users gets you roughly **$282** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD, OmniAI separately credits 376 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
 >
 > 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
 >
@@ -236,7 +236,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 1201 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
+- ⚠ No fresh API data for 1202 hours; the info below is a snapshot from `2026-11-10 02:47 UTC`
 - Panel name: **Agent Router**
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
@@ -352,7 +352,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 > Registration + contact support: $5; students: $15; invite rebate: 3%. Technical bloggers can contact the provider for a 5% rebate + $50 trial.
 
-> 📝 Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
+> 📝 Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
 
 <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Picode-brightgreen?style=for-the-badge" alt="Sign up for Picode"></a>
 
@@ -364,6 +364,11 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - Student promotion: $15; eligibility and claiming requirements are subject to the provider's terms.
 - Invite rebate: 3% for everyone.
 - Technical bloggers: contact the provider to arrange cooperation, a 5% invite rebate and $50 in trial credit. Eligibility and terms require confirmation.
+
+**How much you get**
+
+- Signup bonus: **$5**
+- First day total: **$5**
 
 **Live data** (scraped from public APIs)
 
@@ -1497,7 +1502,7 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 1053 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
+- ⚠ No fresh API data for 1054 hours; the info below is a snapshot from `2026-11-16 06:28 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
