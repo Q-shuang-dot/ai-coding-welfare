@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
   <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--30%2006.38%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--12--30%2006.58%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@
 
 <details><summary>Credit calculation & data notes</summary>
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-30 06:38 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-30 06:58 UTC`.
 >
 > Services with an invite code shown in the overview (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. Other services carry their invite bonus inside the link and need no typing.
 >
@@ -90,7 +90,7 @@ Expand a service for claiming steps, signup requirements and client configuratio
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1487 ms
+- API latency: 3801 ms
 
 **Mirrors / alternate entry points**
 
@@ -214,7 +214,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 328 ms
+- API latency: 261 ms
 
 **Mirrors / alternate entry points**
 
@@ -347,7 +347,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 75 ms
+- API latency: 20 ms
 
 > This service does not publish a model list; sign in to see available models and their pricing.
 
@@ -455,7 +455,7 @@ curl -s https://api.picode.ai/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1052 ms
+- API latency: 1259 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -567,7 +567,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - Panel version: `0.2.30`
 - Open signups: ✅
 - Login methods: Email + password / GitHub / LinuxDO
-- API latency: 909 ms
+- API latency: 1248 ms
 
 > The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.
 
@@ -668,7 +668,7 @@ curl -s https://arcabox.org/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 882 ms
+- API latency: 1493 ms
 
 **Available models**
 
@@ -961,7 +961,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1738 ms
+- API latency: 2180 ms
 
 **Mirrors / alternate entry points**
 
@@ -1088,7 +1088,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 722 ms
+- API latency: 1008 ms
 
 **Mirrors / alternate entry points**
 
@@ -1231,7 +1231,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 886 ms
+- API latency: 1016 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1345,7 +1345,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 511 ms
+- API latency: 1135 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1432,7 +1432,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1298 ms
+- API latency: 1939 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1503,7 +1503,7 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 890 ms
+- API latency: 1172 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1626,7 +1626,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 2580 ms
+- API latency: 1596 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1750,8 +1750,8 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-30 06:37 UTC`
-- API latency: 767 ms
+- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-30 06:57 UTC`
+- API latency: 1362 ms
 
 > The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
 
@@ -1890,7 +1890,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 148 samples covering about 93.4 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 149 samples covering about 93.4 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 
