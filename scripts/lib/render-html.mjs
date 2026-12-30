@@ -13,6 +13,7 @@ import { coverage } from './history.mjs';
 import { archivedAt, archivedReason } from './archived.mjs';
 import { pack } from './i18n.mjs';
 import { communityBanner } from './community.mjs';
+import { publishedProtocols, summaryTags, verificationSummary, feedbackUrl } from './site-summary.mjs';
 
 function claudeSnippet(site, snap) {
   const model = snap?.defaults?.claude ?? '在站内模型列表中选择';
@@ -37,15 +38,15 @@ function accessBlock(site, snap) {
   }`;
 }
 
-function siteCard(site, snap) {
+function siteCard(site, snap, repoUrl) {
   const up = Boolean(snap?.online);
   const p = creditPlan(site, snap);
   const route = signupRoute(snap);
   const shut = route.state === 'closed';
-  const protocols = Object.keys(site.endpoints ?? {});
+  const protocols = publishedProtocols(site);
   const checkin = p.daily != null || snap?.checkinEnabled === true;
   const unknownQuota = site.panel === 'arcabox' || snap?.quotaPublic === false;
-  const search = [site.name, site.subtitle, ...(site.tags ?? []), ...(site.highlights ?? [])].join(' ');
+  const search = [site.name, site.subtitle, site.remarks, site.register?.summary, ...(site.register?.requirements ?? []), ...summaryTags(site), ...(site.tags ?? []), ...(site.highlights ?? [])].join(' ');
 
   const credit = p.firstDay != null
     ? `首日 <b${shut ? ' class="struck"' : ''}>${usd(p.firstDay, p.approx, p.unit)}</b>${p.daily != null ? ` / 每天 ${usd(p.daily, p.approx, p.unit)}` : ''}`
@@ -58,6 +59,7 @@ function siteCard(site, snap) {
         : '额度未知';
 
   const meta = [
+    ...summaryTags(site).map(esc),
     ...(unknownQuota ? ['额度未公开'] : []),
     route.short ? `注册：${esc(route.short)}` : null,
     snap?.latencyMs != null ? `${snap.latencyMs}ms` : null,
@@ -67,13 +69,14 @@ function siteCard(site, snap) {
   return `
       <div class="row${site.recommended ? ' featured' : ''}${shut ? ' shut' : ''}" data-search="${esc(search)}" data-protocols="${esc(protocols.join(' '))}" data-paid="${site.paid ? '1' : '0'}" data-checkin="${checkin ? '1' : '0'}" data-online="${up ? '1' : '0'}">
         <div class="status">
-          <span class="dot ${up ? 'up' : 'down'}" title="${up ? '在线' : '异常'}"></span>
+          <span class="dot ${snap?.probeBlocked ? 'restricted' : up ? 'up' : 'down'}" title="${snap?.probeBlocked ? '探测受限' : up ? '在线' : '异常'}"></span>
           <span>${esc(site.name)}${site.recommended ? ' <span class="tag">首推</span>' : ''}${site.paid ? ' <span class="tag warn">付费</span>' : ''}${shut ? ' <span class="tag warn">停注</span>' : ''}</span>
         </div>
         <div class="meta">
-          <div>${esc(site.subtitle)}</div>
+          <div>${esc(site.remarks ?? site.subtitle)}</div>
           ${meta.length ? `<div class="tags">${meta.map((t) => `<span class="tag">${t}</span>`).join('')}</div>` : ''}
 ${route.note ? `          <div class="notice">${esc(route.note)}</div>` : ''}
+          <div class="verification">${esc(verificationSummary(site, snap))}</div>
         </div>
         <div class="meta">${credit}</div>
         <div class="actions">
@@ -81,6 +84,8 @@ ${route.note ? `          <div class="notice">${esc(route.note)}</div>` : ''}
             shut ? `打开 ${esc(site.name)} →` : `${p.unit === 'free' || p.firstDay > 0 || !unknownQuota ? '免费注册' : '注册'} →`
           }</a>
           <a class="btn btn-ghost" href="sites/${esc(site.id)}/">详情 →</a>
+${site.inviteCode ? `          <span class="invite-code">邀请码 <code>${esc(site.inviteCode)}</code></span>` : ''}
+          <a class="feedback-link" href="${esc(feedbackUrl(repoUrl, site))}" target="_blank" rel="noopener">反馈失效 / 纠错</a>
         </div>
       </div>`;
 }
@@ -194,7 +199,7 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
   </header>
   <section id="welfare">
     <h2>福利站总览</h2>
-    <p class="hint">额度、模型、在线状态由脚本定时抓取站点公开接口自动更新。</p>
+    <p class="hint">可用性与公开接口数据定时探测；活动与门槛按人工核对日期查看。工具标签按已登记的公开接入地址展示，自动探测不等于赠金到账核验。</p>
     ${
       closedSites.length
         ? `<p class="hint">🟡 ${esc(
@@ -214,7 +219,7 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
         <button type="button" class="filter-chip" data-filter="paid">付费</button>
         <button type="button" class="filter-chip" data-filter="checkin">有签到</button>
       </div>
-      <input type="search" class="site-search" placeholder="搜站名 / 标签…" aria-label="搜索站点">
+      <input type="search" class="site-search" placeholder="搜站名 / 优势 / 注册条件…" aria-label="搜索站点">
       <span class="filter-count" aria-live="polite">${welfareSites.length} 个站点</span>
     </div>
     <p class="hint filter-empty" hidden>没有符合条件的站点，换个筛选试试。</p>`
@@ -222,7 +227,7 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
     }
     <div class="rows" id="site-rows">
       <div class="row head"><div>站点</div><div>说明</div><div>额度 / 状态</div><div>操作</div></div>
-      ${welfareSites.map((s) => siteCard(s, byId.get(s.id))).join('')}
+      ${welfareSites.map((s) => siteCard(s, byId.get(s.id), meta.repoUrl)).join('')}
     </div>
   </section>
 ${modelsTable(welfareSites, byId)}

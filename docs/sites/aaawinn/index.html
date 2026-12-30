@@ -292,6 +292,21 @@ tr.shut td { color: var(--fg-dim); }
 .row.hide { display: none; }
 .filter-empty { margin: 8px 0 0; }
 
+/* Secondary facts remain visible without competing with the advantages. */
+.verification { margin-top: 6px; color: var(--fg-dim); font-size: 11px; line-height: 1.6; overflow-wrap: anywhere; }
+.feedback-link { color: var(--fg-dim); font-size: 12px; text-underline-offset: 3px; }
+.feedback-link:hover { color: var(--accent-2); }
+.invite-code { font-size: 12px; color: var(--fg-dim); overflow-wrap: anywhere; }
+.dot.restricted { background: #d97706; }
+.row > div { min-width: 0; }
+.row .meta, .tag { overflow-wrap: anywhere; }
+.row .actions { flex-wrap: wrap; }
+.filter-chip:focus-visible, .feedback-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 861px) {
+  #site-rows .row { grid-template-columns: minmax(130px, .85fr) minmax(0, 2.8fr) minmax(110px, .65fr) 148px; align-items: start; }
+  #site-rows .actions .invite-code, #site-rows .actions .feedback-link { width: 100%; text-align: right; }
+}
+
 @media (max-width: 640px) {
   .site-search { flex-basis: 100%; max-width: none; }
   .filter-count { margin-left: 0; }
@@ -306,6 +321,8 @@ tr.shut td { color: var(--fg-dim); }
     <p class="crumb"><a href="../../">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</a> › Long的AI</p>
     <h1>Long的AI</h1>
     <p class="sub">New API 中转站 · 白嫖分组全部免费、费用 0 元，GitHub 账号满 120 天可注册，GPT 系模型走 Anthropic 协议</p>
+    <p class="tags"><span class="tag">Claude Code</span><span class="tag">Codex / OpenAI</span><span class="tag">登记门槛: GitHub 账号满 120 天</span></p>
+    <p class="verification">探测: 可达 · 2026-12-30 07:55 UTC · 部分数据沿用自 2026-11-16 06:28 UTC · 人工核对 2026-11-02</p>
     
     <div class="pills">
       <span class="pill"><span class="dot up"></span> 在线</span>
@@ -317,9 +334,10 @@ tr.shut td { color: var(--fg-dim); }
     <div class="cta-row">
       <a class="btn btn-primary" href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">免费注册 Long的AI →</a>
       <a class="btn btn-ghost" href="#config">直接看接入配置</a>
+      <a class="feedback-link" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Long%E7%9A%84AI&amp;site=Long%E7%9A%84AI+%28aaawinn%29" target="_blank" rel="noopener">反馈失效 / 纠错</a>
     </div>
     <p class="notice">站点关掉了邮箱密码注册，得用 GitHub 登录建号（防批量注册的常规做法）。</p>
-    <p class="hint">⚠ 接口已连续 1057 小时没抓到新数据，本页明细为 2026-11-16 06:28 UTC 的快照。</p>
+    <p class="hint">⚠ 部分字段已沿用 1058 小时前的旧数据，来源为 2026-11-16 06:28 UTC；其他字段可能已更新。</p>
   </header>
 
   <section><h2>能拿多少额度</h2>

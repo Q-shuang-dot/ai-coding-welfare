@@ -292,6 +292,21 @@ tr.shut td { color: var(--fg-dim); }
 .row.hide { display: none; }
 .filter-empty { margin: 8px 0 0; }
 
+/* Secondary facts remain visible without competing with the advantages. */
+.verification { margin-top: 6px; color: var(--fg-dim); font-size: 11px; line-height: 1.6; overflow-wrap: anywhere; }
+.feedback-link { color: var(--fg-dim); font-size: 12px; text-underline-offset: 3px; }
+.feedback-link:hover { color: var(--accent-2); }
+.invite-code { font-size: 12px; color: var(--fg-dim); overflow-wrap: anywhere; }
+.dot.restricted { background: #d97706; }
+.row > div { min-width: 0; }
+.row .meta, .tag { overflow-wrap: anywhere; }
+.row .actions { flex-wrap: wrap; }
+.filter-chip:focus-visible, .feedback-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 861px) {
+  #site-rows .row { grid-template-columns: minmax(130px, .85fr) minmax(0, 2.8fr) minmax(110px, .65fr) 148px; align-items: start; }
+  #site-rows .actions .invite-code, #site-rows .actions .feedback-link { width: 100%; text-align: right; }
+}
+
 @media (max-width: 640px) {
   .site-search { flex-basis: 100%; max-width: none; }
   .filter-count { margin-left: 0; }
@@ -306,6 +321,8 @@ tr.shut td { color: var(--fg-dim); }
     <p class="crumb"><a href="../../">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</a> › Matrix</p>
     <h1>Matrix</h1>
     <p class="sub">统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000</p>
+    <p class="tags"><span class="tag">后台查看接入</span><span class="tag">登记门槛: 邀请奖励仅限首次注册</span></p>
+    <p class="verification">探测: 可达 · 2026-12-30 07:55 UTC · 人工核对 2026-11-02</p>
     
     <div class="pills">
       <span class="pill"><span class="dot up"></span> 在线</span>
@@ -317,6 +334,7 @@ tr.shut td { color: var(--fg-dim); }
     <div class="cta-row">
       <a class="btn btn-primary" href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">免费注册 Matrix →</a>
       <a class="btn btn-ghost" href="#config">直接看使用说明</a>
+      <a class="feedback-link" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Matrix&amp;site=Matrix+%28matrix%29" target="_blank" rel="noopener">反馈失效 / 纠错</a>
     </div>
     
     

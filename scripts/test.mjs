@@ -19,6 +19,9 @@ import { renderReadme } from './lib/render-readme.mjs';
 import { signupRoute, acceptsNew } from './lib/signup.mjs';
 import { activeSites, archivedSites, archivedAt, archivedReason } from './lib/archived.mjs';
 import { telegramText } from './lib/telegram.mjs';
+import { publishedProtocols, summaryTags, verificationSummary, feedbackUrl } from './lib/site-summary.mjs';
+import { testPublishing } from './test-publish.mjs';
+import { readFileSync } from 'node:fs';
 
 let passed = 0;
 function test(name, fn) {
@@ -1532,5 +1535,66 @@ test('付费站带 💳 和图例，别把试用额度冒充白嫖', () => {
   const page = renderSitePage({ meta: META, site: paid, snap: FIXED_SNAP, live, css: '', history: HIST });
   assert.match(page, /这是付费站/, '详情页要把「用完要充值」说清楚');
 });
+
+test('接入标签与筛选只计有值的地址，不把空端点当兼容协议', () => {
+  const site = { ...SITE, endpoints: { anthropic: null, openai: 'https://demo.test/v1' }, register: { summary: '仅 QQ 邮箱', summaryEn: 'QQ email only' } };
+  assert.deepEqual(publishedProtocols(site), ['openai']);
+  assert.deepEqual(summaryTags(site), ['Codex / OpenAI', '登记门槛: 仅 QQ 邮箱']);
+  assert.ok(summaryTags(site, 'en').includes('Recorded requirements: QQ email only'));
+  const html = renderHtml({ meta: META, sites: [site], live: LIVE, css: '' });
+  assert.match(html, /data-protocols="openai"/);
+  assert.doesNotMatch(html, /data-protocols="anthropic/);
+  assert.deepEqual(summaryTags({ endpoints: { anthropic: null, openai: null } }), ['后台查看接入']);
+});
+
+test('核验信息区分探测时间、复用数据时间与人工活动核对时间', () => {
+  const now = Date.parse('2026-12-30T12:00:00Z');
+  const site = { reviewedAt: '2026-12-25' };
+  const snap = { checkedAt: '2026-12-30T10:00:00Z', apiOk: true, dataStale: true, staleFrom: '2026-12-20T08:00:00Z' };
+  const text = verificationSummary(site, snap, 'zh', now);
+  assert.match(text, /探测: 可达 · 2026-12-30 10:00 UTC/);
+  assert.match(text, /部分数据沿用自 2026-12-20 08:00 UTC/);
+  assert.match(text, /人工核对 2026-12-25/);
+  assert.doesNotMatch(text, /活动已核验|赠金已到账/);
+  assert.match(verificationSummary(site, { ...snap, probeBlocked: true, dataStale: false }, 'zh', now), /探测受限/);
+  assert.match(verificationSummary(site, { ...snap, apiOk: false, signup: { ok: true }, dataStale: false }, 'en', now), /Reachable/);
+  assert.match(verificationSummary({}, {}, 'zh', now), /尚未探测.*未登记人工核对日期/);
+  assert.match(verificationSummary({}, { checkedAt: 'bad', dataStale: true, staleFrom: 'bad' }, 'zh', now), /来源日期未知/);
+});
+
+test('人工核对超过 90 天才提示复核，自动探测不会刷新人工日期', () => {
+  const reviewedAt = '2026-09-30';
+  const boundary = Date.parse(reviewedAt) + 90 * 86_400_000;
+  assert.doesNotMatch(verificationSummary({ reviewedAt }, FIXED_SNAP, 'zh', boundary), /待复核/);
+  assert.match(verificationSummary({ reviewedAt }, FIXED_SNAP, 'zh', boundary + 1), /待复核/);
+  assert.match(verificationSummary({}, { ...FIXED_SNAP, apiOk: false }, 'zh', boundary), /沿用在线记录/);
+});
+
+test('纠错入口预填表单字段，README/列表/详情均可反馈', () => {
+  const site = { ...SITE, name: '测试 & <站> #1', remarks: '独家优势关键词', inviteCode: 'KEEP123' };
+  const url = new URL(feedbackUrl(META.repoUrl, site));
+  assert.equal(url.searchParams.get('template'), 'site-feedback.yml');
+  assert.equal(url.searchParams.get('site'), '测试 & <站> #1 (demo)');
+  assert.equal(url.searchParams.get('title'), '[纠错] 测试 & <站> #1');
+  const md = renderReadme({ meta: META, sites: [site], live: LIVE });
+  assert.match(md.split('<table')[0], /#welfare/);
+  const pages = [md, renderHtml({ meta: META, sites: [site], live: LIVE, css: '' }),
+    renderSitePage({ meta: META, site, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST })];
+  for (const page of pages) assert.match(page, /template=site-feedback.yml&amp;title=/);
+  assert.match(pages[1], /data-search="[^"]*独家优势关键词/);
+  assert.match(pages[1], /邀请码 <code>KEEP123<\/code>/);
+  const form = readFileSync(new URL('../.github/ISSUE_TEMPLATE/site-feedback.yml', import.meta.url), 'utf8');
+  assert.match(form, /id: site/);
+});
+
+test('工作流仅对成功发布的一轮发通知和 Release，并清理工作区', () => {
+  const workflow = readFileSync(new URL('../.github/workflows/refresh.yml', import.meta.url), 'utf8');
+  assert.doesNotMatch(workflow, /-X theirs|steps\.history|steps\.commit/);
+  assert.equal((workflow.match(/if: steps\.publish\.outputs\.major != '0' && steps\.publish\.outputs\.pushed == '1'/g) ?? []).length, 2);
+  assert.equal((workflow.match(/working-directory:/g) ?? []).length, 2);
+  assert.ok(workflow.includes('--target "$PUBLISHED_COMMIT"'));
+});
+
+testPublishing(test);
 
 console.log(`\n${process.exitCode ? '✘ 有用例失败' : `✔ 全部通过（${passed} 项）`}`);

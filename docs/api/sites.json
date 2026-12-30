@@ -52,7 +52,9 @@
           "只能邮箱 + 密码建号：公开配置里 github / linuxdo / discord / telegram / 微信 / OIDC / Passkey 的开关全是 false，没有第三方登录入口",
           "注册要邮箱验证码（email_verification = true），并且开着 Cloudflare Turnstile 人机校验",
           "主域名打不开时换 api.docode.cc，同一套账号与额度"
-        ]
+        ],
+        "summary": "邮箱验证 · 填码领额",
+        "summaryEn": "Email verification · code for bonus"
       },
       "earnMore": [
         "站内没有签到（面板自报 checkin_enabled = false），额度靠充值和不定时活动，公告里出现过「充 100 送 500 刀」这类限时加码",
@@ -126,7 +128,9 @@
         "requirements": [
           "务必从本页的邀请链接进入注册，否则拿不到邀请额度",
           "注册成功后退出再重新登录一次，额度才会显示到账"
-        ]
+        ],
+        "summary": "GitHub / LinuxDO · 领额需重登",
+        "summaryEn": "GitHub / LinuxDO · sign in again for credits"
       },
       "earnMore": [
         "每日签到领额度（登录后台点签到）",
@@ -196,7 +200,9 @@
       "register": {
         "requirements": [
           "注册添加客服可参与 $5 赠金活动，按站内指引领取；赠送及使用条件以站方规则为准。"
-        ]
+        ],
+        "summary": "赠金需添加客服",
+        "summaryEn": "Contact support to claim bonus"
       },
       "earnMore": [
         "学生送 $15；所有人邀请返利 3%。",
@@ -259,7 +265,9 @@
           "邮箱 + 密码注册：面板里 GitHub / Google / LinuxDO / Telegram / 微信 / OIDC 登录开关都是关的，只有邮箱一条路",
           "注册要邮箱验证码（email_verification = true），且只收白名单域名（QQ、163、Gmail、Outlook、iCloud、Proton、*.edu.cn 等）",
           "没有 Cloudflare Turnstile（turnstile_enabled = false），但注册表单有推广码一栏（promo_code_enabled = true），有码可以再叠一层赠金"
-        ]
+        ],
+        "summary": "邮箱白名单 · 进群领额",
+        "summaryEn": "Email allowlist · group bonus"
       },
       "earnMore": [
         "邀请好友：面板 affiliate_enabled = true，具体返利比例登录后在「推广 / 邀请」页看",
@@ -335,7 +343,9 @@
           "从本页带 aff=X4XF2GT45H5K 的链接进入注册页；邀请归属及返利以站内为准，不保证双方都有额度。",
           "当前公开配置开启注册和邮箱验证，列出了 @qq.com、*.edu.cn 邮箱后缀；其他邮箱或 GitHub 注册的条件请以实际表单为准，不绕过门槛。",
           "注册页需同意站点条款；创建账号前核对账号和用量规则。本条目只提供入口，不提供绕过注册、计费或鉴权的方法。"
-        ]
+        ],
+        "summary": "邮箱条件与额度需核对",
+        "summaryEn": "Check email eligibility and quota"
       },
       "earnMore": [
         "注册后在控制台查看个人页面、邀请/推荐活动及公告，确认当前新人赠送、邀请条件、每日签到和到账规则。",
@@ -415,7 +425,9 @@
           "只有邮箱 + 密码一条路：面板里 GitHub / LinuxDO / Telegram / 微信 / OIDC / Passkey 的开关全是关的（github_oauth = false、password_register_enabled = true）",
           "注册要邮箱验证码（email_verification = true），还要过 Cloudflare Turnstile 人机校验（turnstile_check = true）",
           "站方文档提醒「注册邮箱有特殊限制」，常用邮箱被拒时按文档提交售后处理"
-        ]
+        ],
+        "summary": "邮箱有限制 · 试用后付费",
+        "summaryEn": "Email restrictions · paid after trial"
       },
       "earnMore": [
         "邀请好友：邀请人与被邀请人各得 100 额度，站方文档写明上不封顶",
@@ -499,7 +511,9 @@
           "注册要邮箱验证码（email_verification = true）并通过 Cloudflare Turnstile 人机校验（turnstile_check = true）",
           "建密钥时必须选分组：用 Claude Code 就建 Claude 分组的密钥，用 Codex 就建 GPT 分组的密钥，选错会报 403 或「模型不存在」",
           "站内文档的「支持的国家和地区」清单共 175 项，里面没有中国大陆（有中国台湾），注册与调用前先确认自己的出口地区"
-        ]
+        ],
+        "summary": "邮箱验证 · 按工具选密钥分组",
+        "summaryEn": "Email verification · tool-specific key group"
       },
       "earnMore": [
         "注册送 1 刀：建号即到账",
@@ -584,7 +598,9 @@
           "注册要邮箱验证码（email_verification = true）：一次性邮箱、收不到信的域名会卡在验证那一步",
           "面板自报 turnstile_check = false、password_register_enabled = true，注册不用过人机校验，填邮箱 + 密码 + 验证码即可",
           "没有 GitHub / LinuxDO / Telegram / 微信 / Discord / OIDC / Passkey 入口（这些开关全是 false），第三方登录只有 Nodeloc（custom_oauth_providers 里唯一的 provider）"
-        ]
+        ],
+        "summary": "邮箱验证 · 每日签到",
+        "summaryEn": "Email verification · daily check-in"
       },
       "earnMore": [
         "每日签到领额度（面板 checkin_enabled = true，登录后台点一下）",
@@ -662,7 +678,9 @@
           "仅支持 QQ 邮箱注册，需要邮箱验证码",
           "邀请码选填，但从本页链接进入并填写 MVU8GX 可额外得 5000 额度",
           "注册页有人机校验，遇到拦截属于正常防护"
-        ]
+        ],
+        "summary": "仅 QQ 邮箱 · 填码加额",
+        "summaryEn": "QQ email only · code for bonus"
       },
       "earnMore": [
         "每日签到可领额度（登录后台操作）",
@@ -733,7 +751,9 @@
           "从本页邀请链接进入注册（带 ?aff=zmza），邀请额度才会发放",
           "只能用 GitHub 授权登录",
           "注册需要邮箱验证码并有人机校验"
-        ]
+        ],
+        "summary": "登记为 GitHub 登录，表单为准",
+        "summaryEn": "Recorded GitHub login; check current form"
       },
       "earnMore": [
         "每日签到领额度（登录后台操作）",
@@ -807,7 +827,9 @@
           "务必从本页邀请链接进入注册（带 inviteCode），奖励仅对新用户首次注册有效，否则 600 积分不发放",
           "被邀请者注册即得 600 获赠积分，不要求先实名；2,000 积分的实名奖励要自己去钱包页领取",
           "同一用户 / 同一实名主体只能领一次实名奖励；异常注册、重复绑定邀请关系不发奖"
-        ]
+        ],
+        "summary": "邀请奖励仅限首次注册",
+        "summaryEn": "Referral bonus for first registration only"
       },
       "earnMore": [
         "完成个人实名认证，在钱包页领 2,000 积分（一次性）",
@@ -885,7 +907,9 @@
           "务必从本页邀请链接进入注册（带 ?aff=ijFL），站方公告称带站内邀请码注册可白嫖站内 5 的额度（单位未写明）",
           "新账号必须使用注册时间至少满 120 天的 GitHub 账号，注册时需同意用户协议与隐私政策",
           "站点没有邮箱注册入口，也没有每日签到；OAuth 只有 GitHub 一条路"
-        ]
+        ],
+        "summary": "GitHub 账号满 120 天",
+        "summaryEn": "GitHub account age ≥120 days"
       },
       "earnMore": [
         "白嫖分组本身就是长期免费的主力，公告原话是「白嫖的相关模型永久免费」",
@@ -964,7 +988,9 @@
           "务必从本页邀请链接进入注册（带 ?aff=3J8z），邀请额度才会发放",
           "注册需要邮箱验证码；登录可以用密码或 Passkey，站点没开 Turnstile 人机校验",
           "站方 FAQ 重点提醒：不管买哪个套餐，都要新建一个密钥并把分组选成对应套餐的分组，否则调不通"
-        ]
+        ],
+        "summary": "邮箱验证 · 额度需转钱包",
+        "summaryEn": "Email verification · transfer credits to wallet"
       },
       "earnMore": [
         "每日签到领额度（面板已开启），登录后台点一下就行",
@@ -1048,7 +1074,9 @@
           "不用邮箱验证码（email_verify_enabled=false），没有 Turnstile / 腾讯 / 阿里人机校验；也没有 GitHub / Google / LinuxDO / 微信 / OIDC / 钉钉 / Telegram 登录，只有邮箱 + 密码一条路",
           "站方提醒：别用万人梯，站方抓 IP 和设备，网络环境不干净可能要审核；一人一号，别多开、别批量注册",
           "密码重置关了（password_reset_enabled=false），忘了密码只能找站方"
-        ]
+        ],
+        "summary": "TG 机器人领取必填邀请码",
+        "summaryEn": "Required invite code from Telegram bot"
       },
       "earnMore": [
         "每日签到：登录后进站内「每日签到」页（https://sub.omniai.cc/checkin/），首次领基础额度、连续签到每天比前一天多 $10，每月 1 日重置；漏签后下次从基础额度重来",

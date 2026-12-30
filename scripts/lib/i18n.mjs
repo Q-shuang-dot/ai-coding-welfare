@@ -108,7 +108,7 @@ const en = {
     closed: (names, pages) =>
       `> 🟡 ${names} report \`register_enabled=false\` — new accounts can no longer sign up there. Their credits are struck through and excluded from the total above. The services themselves are still running and existing users are unaffected; any reopening shows up in the [changelog](${pages}changelog/).`,
     stale: (n) =>
-      `> 🟡 ${n} services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.`,
+      `> 🟡 ${n} services carry over some data older than 48 hours. Each card shows probe status and source dates separately from manual review.`,
     paid: '💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site\'s own rates — not a long-term free ride.',
   },
 
@@ -209,9 +209,9 @@ const en = {
   },
 
   live: {
-    stale: (hours, from) => `⚠ No fresh API data for ${hours} hours; the info below is a snapshot from \`${from}\``,
+    stale: (hours, from) => `⚠ Some fields have been carried over for ${hours} hours, from \`${from}\`; other fields may be newer`,
     blockedFrom: (from) =>
-      `ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at \`${from}\``,
+      `ℹ️ This probe was restricted; it does not confirm an outage. Availability may use a recent record. Source date for carried-over fields: \`${from}\``,
     systemName: (v) => `Panel name: **${v}**`,
     version: (v) => `Panel version: \`${v}\``,
     services: (v) => `Services offered: ${v}`,
@@ -409,7 +409,7 @@ const zh = {
     closed: (names, pages) =>
       `> 🟡 ${names} 的接口自报已关闭新用户注册（\`register_enabled=false\`），表里额度已划掉、也没算进上面的合计；站点本身还在跑，老用户不受影响，重新开放会记进[变动日志](${pages}changelog/)。`,
     stale: (n) =>
-      `> 🟡 有 ${n} 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。`,
+      `> 🟡 有 ${n} 个站点的部分字段沿用了超过 48 小时的旧数据。每张卡片分别列出探测状态、旧数据来源时间和人工核对日期。`,
     paid: '💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。',
   },
 
@@ -502,9 +502,9 @@ const zh = {
   },
 
   live: {
-    stale: (hours, from) => `⚠ 接口已连续 ${hours} 小时没抓到新数据，下列信息为 \`${from}\` 的快照`,
+    stale: (hours, from) => `⚠ 部分字段已沿用 ${hours} 小时前的旧数据，来源为 \`${from}\`；其他字段可能已更新`,
     blockedFrom: (from) =>
-      `ℹ️ 本次自动探测被站点 WAF 拦下（GitHub Actions 机房 IP 常见，家宽访问不受影响），状态与下列信息沿用 \`${from}\` 的成功快照`,
+      `ℹ️ 本次自动探测受限，不能据此确认站点下线；在线状态可能沿用最近记录。旧字段来源时间：\`${from}\``,
     systemName: (v) => `站点名称：**${v}**`,
     version: (v) => `面板版本：\`${v}\``,
     services: (v) => `已开放服务：${v}`,

@@ -1,0 +1,42 @@
+name: 反馈失效 / 信息纠错
+description: 反馈无法注册、额度变化、模型或接入信息错误
+title: '[纠错] 站点名称'
+body:
+  - type: input
+    id: site
+    attributes:
+      label: 站点名称与 ID
+      placeholder: 例如 DoCode (docode)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 无法打开 / 无法注册
+        - 赠送额度 / 签到 / 邀请奖励变化
+        - 模型 / 协议 / 配置不符
+        - 注册门槛变化
+        - 其他信息纠错
+    validations:
+      required: true
+  - type: input
+    id: observed_at
+    attributes:
+      label: 发现时间（含时区）
+      placeholder: 例如 2026-12-30 18:00 UTC+8
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 实际情况与复现步骤
+      description: 写明页面显示、错误信息与预期；请勿提交 API Key、密码、验证码等私密信息。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开来源或脱敏截图（可选）
+      description: 可附站内公告、官方文档链接或去除个人信息的截图。

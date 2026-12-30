@@ -13,6 +13,7 @@ import { esc, fmt, pageShell, breadcrumb, faqLd } from './layout.mjs';
 import { uptime } from './history.mjs';
 import { archivedAt, archivedReason } from './archived.mjs';
 import { registrationTerms, signupState } from './arcabox.mjs';
+import { summaryTags, verificationSummary, feedbackUrl } from './site-summary.mjs';
 
 const yes = (v) => (v === true ? '✅' : v === false ? '❌' : '—');
 
@@ -236,11 +237,13 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
     <p class="crumb"><a href="../../">${esc(meta.title)}</a> › ${esc(site.name)}</p>
     <h1>${esc(site.name)}</h1>
     <p class="sub">${esc(site.subtitle)}</p>
+    <p class="tags">${summaryTags(site).map((tag) => `<span class="tag">${esc(tag)}</span>`).join('')}</p>
+    <p class="verification">${esc(verificationSummary(site, snap))}</p>
     ${payment ? (site.panel === 'arcabox'
       ? '<p class="notice">💳 站点有订阅或付费入口；价格、额度和计费方式以登录后的站内公示为准。</p>'
       : '<p class="notice">💳 这是付费站：赠送 / 体验额度用完要自己充值，按站内单价计费。</p>') : ''}
     <div class="pills">
-      <span class="pill"><span class="dot ${up ? 'up' : 'down'}"></span> ${up ? '在线' : '探测异常'}</span>
+      <span class="pill"><span class="dot ${snap?.probeBlocked ? 'restricted' : up ? 'up' : 'down'}"></span> ${snap?.probeBlocked ? '探测受限' : up ? '在线' : '探测异常'}</span>
       ${shut ? '<span class="pill warn">暂停注册</span>' : ''}
       ${p.unit === 'free' ? `<span class="pill">首日可得 <b>免费</b></span>` : p.firstDay != null ? `<span class="pill">首日可得 <b>${usd(p.firstDay, p.approx, p.unit)}</b></span>` : ''}
       ${snap?.models?.length ? `<span class="pill">可查模型 <b>${snap.models.length}</b> 个</span>` : ''}
@@ -251,11 +254,12 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
         shut ? `打开 ${esc(site.name)}（已停注）→` : `${p.unit === 'free' || p.firstDay > 0 || !unknownQuota ? '免费注册' : ''} ${esc(site.name)} →`
       }</a>
       <a class="btn btn-ghost" href="#config">${hasApi ? '直接看接入配置' : '直接看使用说明'}</a>
+      <a class="feedback-link" href="${esc(feedbackUrl(meta.repoUrl, site))}" target="_blank" rel="noopener">反馈失效 / 纠错</a>
     </div>
     ${route.note ? `<p class="notice">${esc(route.note)}${shut ? '　可以先看下面「同类站点」里还在收人的。' : ''}</p>` : ''}
     ${
       staleHours(snap)
-        ? `<p class="hint">⚠ 接口已连续 ${staleHours(snap)} 小时没抓到新数据，本页明细为 ${esc(fmt(snap.staleFrom))} 的快照。</p>`
+        ? `<p class="hint">⚠ 部分字段已沿用 ${staleHours(snap)} 小时前的旧数据，来源为 ${esc(fmt(snap.staleFrom))}；其他字段可能已更新。</p>`
         : ''
     }
   </header>

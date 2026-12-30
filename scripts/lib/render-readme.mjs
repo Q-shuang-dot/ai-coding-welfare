@@ -8,6 +8,7 @@ import { pack, siteCopy, loginMethod, unitStyle, DEFAULT_LANG } from './i18n.mjs
 import { archivedAt, archivedReason } from './archived.mjs';
 import { communityReadme } from './community.mjs';
 import { registrationTerms, signupState as statusFromSub2 } from './arcabox.mjs';
+import { summaryCopy, summaryTags, verificationSummary, feedbackUrl } from './site-summary.mjs';
 
 /** shields.io 转义：- → --，_ → __，其余走 URI 编码 */
 const shield = (s) => encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__'));
@@ -61,8 +62,9 @@ function overviewRemarks(copy, lang) {
   return `<p><strong>${tableText(parts[0])}</strong>${separator}${parts.slice(1).map(emphasize).join(separator)}</p>`;
 }
 
-function overviewCards(sites, liveById, lang) {
+function overviewCards(sites, liveById, lang, meta) {
   const t = pack(lang).table;
+  const summary = summaryCopy(lang);
   return sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const copy = siteCopy(s, lang);
@@ -70,7 +72,8 @@ function overviewCards(sites, liveById, lang) {
     const route = s.panel === 'arcabox' ? statusFromSub2(l) : signupRoute(l, lang);
     // 「在线」和「收不收新用户」是两件事：站点活得好好的但停注了，对新用户就是死路，
     // 状态栏必须说出来，否则下面那个「首日可得 $120」是在骗人点链接
-    const state = l.online ? (route.state === 'closed' ? t.stateShut : t.stateOnline) : t.stateDown;
+    const state = l.probeBlocked ? `🟡 ${summary.blocked}` : l.online ? (route.state === 'closed' ? t.stateShut : t.stateOnline)
+      : l.online == null ? `⚪ ${summary.unknown}` : t.stateDown;
     const first =
       plan.unit === 'free'
         ? t.free
@@ -94,9 +97,10 @@ function overviewCards(sites, liveById, lang) {
       '<table width="100%">',
       '<tbody><tr>',
       '<td width="10000" valign="top">',
-      `<p><strong>${service}</strong> · ${credits}</p>`,
+      `<p><strong>${service}</strong> · ${credits} · <sub>${summaryTags(s, lang).map(tableText).join(' · ')}</sub></p>`,
       overviewRemarks(copy, lang),
-      `<p><strong>${cta}</strong> · <a href="#site-${s.id}">${tableText(t.cardDetails)}</a>${s.inviteCode ? ` · ${t.headers[8]}: <code>${tableText(s.inviteCode)}</code>` : ''}</p>`,
+      `<p><strong>${cta}</strong> · <a href="#site-${s.id}">${tableText(t.cardDetails)}</a>${s.inviteCode ? ` · ${t.headers[8]}: <code>${tableText(s.inviteCode)}</code>` : ''} · <a href="${tableText(feedbackUrl(meta.repoUrl, s))}">${summary.feedback}</a></p>`,
+      `<p><sub>${tableText(verificationSummary(s, l, lang))}</sub></p>`,
       '</td>',
       '</tr></tbody>',
       '</table>',
@@ -133,7 +137,7 @@ function liveFacts(snap, lang) {
   const yes = (v) => (v === true ? t.yes : v === false ? t.no : t.unknown);
   const items = [
     staleHours(snap) ? t.stale(staleHours(snap), fmtDate(snap.staleFrom, lang)) : null,
-    snap.probeBlocked ? t.blockedFrom(fmtDate(snap.staleFrom ?? snap.checkedAt, lang)) : null,
+    snap.probeBlocked ? t.blockedFrom(fmtDate(snap.staleFrom, lang)) : null,
     // 站名 / 版本不是每种面板都拿得到（Matrix 只有一个健康检查），拿不到就别摆一行「—」占位
     snap.systemName && (lang === DEFAULT_LANG || !cjk(snap.systemName)) ? t.systemName(snap.systemName) : null,
     snap.version ? t.version(snap.version) : null,
@@ -404,7 +408,9 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
     '',
     t.hero.note,
     '',
-    overviewCards(welfare, byId, lang),
+    `<p><strong><a href="${tableText(pages)}#welfare">🔎 ${summaryCopy(lang).search}</a></strong> · ${lang === DEFAULT_LANG ? '按 Claude Code、Codex、签到筛选，也可搜索优势与注册条件。工具标签按已登记的公开接入地址展示；自动探测不等于赠金到账核验。' : 'Filter by Claude Code, Codex or check-in; search advantages and requirements. Tool tags reflect recorded public endpoints; probes do not verify promotion payouts.'}</p>`,
+    '',
+    overviewCards(welfare, byId, lang, meta),
     '',
     paidSites.length ? t.callouts.paid : null,
     staleCount > 0 ? t.callouts.stale(staleCount) : null,
