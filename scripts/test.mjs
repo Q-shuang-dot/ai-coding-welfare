@@ -1165,19 +1165,18 @@ test('停注的站不参与「最耐用」排序，README 里额度划掉、状�
   assert.match(md, /已停注 · 仍可打开/);
   assert.doesNotMatch(md, /全注册一遍/, '没有还收人的站时不该给合计');
 });
-test('分区卡片依次展示平台福利、完整优势和领取入口，邀请码直接可见', () => {
+test('紧凑卡片合并平台福利与入口，邀请码直接可见', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const coded = { ...SITE, inviteCode: 'zMRe', credits: { signup: 100, invite: 20, dailyCheckin: 10 } };
   const md = renderReadme({ meta: META, sites: [coded], live, groups: [], history: HIST });
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
-  assert.match(table, /<h3>Demo 站/);
-  assert.match(table, /<sub>优势与活动<\/sub>/);
-  assert.equal((table.match(/<tr>/g) ?? []).length, 3);
-  assert.equal((table.match(/<td /g) ?? []).length, 3);
+  assert.match(table, /<strong>Demo 站/);
+  assert.equal((table.match(/<tr>/g) ?? []).length, 1);
+  assert.equal((table.match(/<td /g) ?? []).length, 2);
   assert.match(table, /<a href="#site-demo">领取与配置<\/a>/);
   assert.match(table, /<sub>🟢 在线<\/sub>/);
   assert.doesNotMatch(table, /Anthropic \+ OpenAI/);
-  assert.match(table, /首日福利 <strong>\$130<\/strong>　·　<sub>日常 \$10\/天<\/sub>/);
+  assert.match(table, /首日福利 <strong>\$130<\/strong> · <sub>日常 \$10\/天<\/sub>/);
   assert.match(table, /<strong><a href="https:\/\/demo\.test\/register[^"]*"[^>]*>注册领取 →<\/a><\/strong>/);
   assert.match(table, /邀请码: <code>zMRe<\/code>/);
   assert.match(md, /自己填 \/ 补录\*\*/);
@@ -1191,26 +1190,28 @@ test('优势保留完整条件，次要优势自然换行且 HTML 正确转义',
   for (const phrase of ['官方同步上新', '模型纯血', '<strong>100%</strong>', '<strong>3%</strong>', '<strong>5%</strong> + <strong>$50</strong> 试用', '加群解锁 | 额外福利', '&lt;注意条件&gt;']) {
     assert.ok(overview.includes(phrase), '速览遗漏了优势或条件：' + phrase);
   }
-  assert.match(overview, /<p><strong>官方同步上新<\/strong><\/p>\n<ul><li>模型纯血/);
+  assert.match(overview, /<p><strong>官方同步上新<\/strong><br>模型纯血/);
+  assert.doesNotMatch(overview, /<ul>/, '优势连贯展示，减少逐项列表高度');
   assert.doesNotMatch(overview, /<br>•/);
-  assert.equal((overview.match(/<td /g) ?? []).length, 3);
+  assert.equal((overview.match(/<td /g) ?? []).length, 2);
   assert.match(md, /📝 官方同步上新；模型纯血100%/, '详情继续保留原文');
 });
 
-test('未提供备注或副标题时保持三处分区完整，不重复展示无签到', () => {
+test('未提供备注或副标题时保留卡片占位，不重复展示无签到', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, checkinEnabled: false }] };
   const md = renderReadme({ meta: META, sites: [{ ...SITE, remarks: null, subtitle: null }], live, groups: [], history: HIST });
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
   assert.match(table, /<p>—<\/p>/);
-  assert.equal((table.match(/<td /g) ?? []).length, 3);
+  assert.equal((table.match(/<td /g) ?? []).length, 2);
   assert.doesNotMatch(table, /无签到/);
 });
 
-test('README 首屏展示独立卡片与完整优势，保留投稿且站点详情默认折叠', () => {
+test('README 每行两张卡片展示完整优势，保留投稿且站点详情默认折叠', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true }, { id: 'demo2', online: true }] };
   const first = { ...SITE, recommended: true, inviteCode: 'abc' };
   const second = { ...SITE, id: 'demo2', name: 'Demo Two', recommended: false, inviteCode: 'def' };
-  const md = renderReadme({ meta: META, sites: [first, second], live, groups: [], history: HIST });
+  const third = { ...SITE, id: 'demo3', name: 'Demo Three', recommended: false };
+  const md = renderReadme({ meta: META, sites: [first, second, third], live, groups: [], history: HIST });
   const beforeTable = md.split('<table')[0];
   assert.doesNotMatch(beforeTable, /demo\.test\/register/, '首屏没有重复注册墙');
   assert.match(beforeTable, /> \[!TIP\]/);
@@ -1223,9 +1224,12 @@ test('README 首屏展示独立卡片与完整优势，保留投稿且站点详�
   assert.match(beforeTable, /href="#getting-started"/);
   assert.match(beforeTable, /href="#contributing"/);
   const cards = md.split('<details>')[0].match(/<table[^>]*>[\s\S]*?<\/table>/g);
-  assert.equal(cards.length, 2, '每个平台拥有独立卡片');
+  assert.equal(cards.length, 1, '所有卡片使用一致的两列宽度');
   for (const card of cards) {
-    assert.equal((card.match(/<tr>/g) ?? []).length, 3);
+    assert.equal((card.match(/<tr>/g) ?? []).length, 2);
+    assert.equal((card.match(/<td /g) ?? []).length, 4);
+    assert.match(card, /Demo 站[\s\S]*Demo Two[\s\S]*<\/tr>\n<tr>[\s\S]*Demo Three/);
+    assert.match(card, /<td width="5000"><\/td>/, '奇数个平台最后保留空位');
     assert.equal((card.match(/<table/g) ?? []).length, 1, '卡片不能互相嵌套');
   }
   assert.match(md, /<details><summary><b>🟢 Demo 站/);
@@ -1315,7 +1319,7 @@ test('语言切换条在整页第一行，用 kbd 做成 tab 样式，当前语�
 
 test('英文版的章节标题、卡片标签、FAQ、免责声明全部是英文', () => {
   const md = renderEn();
-  for (const en of ['## Platform overview', '**Why sign up**', '**Signup requirements**', '**⚠️ Read before use**', 'First-day credits:', 'Advantages &amp; promotions', 'Claim &amp; configure', '❓ FAQ', '⚠️ Disclaimer', '🤝 Suggest a new service']) {
+  for (const en of ['## Platform overview', '**Why sign up**', '**Signup requirements**', '**⚠️ Read before use**', 'First-day credits:', 'Claim &amp; configure', '❓ FAQ', '⚠️ Disclaimer', '🤝 Suggest a new service']) {
     assert.ok(md.includes(en), `缺少英文段落：${en}`);
   }
   // 模板里的中文一个都不该漏到英文版里（站点名等数据不算，这里只看结构词）
@@ -1402,15 +1406,14 @@ test('面板登录方式枚举在英文版翻成英文，未知值原样保留�
   assert.match(zh, /登录方式：账号密码 \/ GitHub \/ Passkey/);
 });
 
-test('英文版卡片与中文版保持相同的三处分区，领取入口和邀请码完整', () => {
+test('英文版卡片同样并排展示，领取入口和邀请码完整', () => {
   const open = { generatedAt: iso(0), sites: [{ ...FIXED_SNAP, id: 'demo2', registerOpen: true }] };
   const coded = { ...EN_SITE, inviteCode: 'abcd' };
   const md = renderEn([coded], open);
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
-  assert.equal((table.match(/<tr>/g) ?? []).length, 3);
-  assert.equal((table.match(/<td /g) ?? []).length, 3);
-  assert.match(table, /<h3>Demo Site/);
-  assert.match(table, /Advantages &amp; promotions/);
+  assert.equal((table.match(/<tr>/g) ?? []).length, 1);
+  assert.equal((table.match(/<td /g) ?? []).length, 2);
+  assert.match(table, /<strong>Demo Site/);
   assert.match(table, /Claim &amp; configure/);
   assert.match(table, /<code>abcd<\/code>/);
 });
@@ -1523,7 +1526,7 @@ test('付费站带 💳 和图例，别把试用额度冒充白嫖', () => {
   const paid = { ...SITE, paid: true };
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const md = renderReadme({ meta: META, sites: [paid], live, groups: [], history: HIST });
-  assert.match(md, /<h3>Demo 站(?: 🔥)? 💳/, '卡片站名要带付费标记');
+  assert.match(md, /<strong>Demo 站(?: 🔥)? 💳/, '卡片站名要带付费标记');
   assert.match(md, /💳 = 付费站/, '标记要有图例解释');
   const page = renderSitePage({ meta: META, site: paid, snap: FIXED_SNAP, live, css: '', history: HIST });
   assert.match(page, /这是付费站/, '详情页要把「用完要充值」说清楚');
