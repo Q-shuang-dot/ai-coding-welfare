@@ -14,7 +14,7 @@ import { pack } from './i18n.mjs';
 import { communityBanner } from './community.mjs';
 import { publishedProtocols, summaryTags, verificationSummary, feedbackUrl } from './site-summary.mjs';
 
-function siteCard(site, snap, repoUrl) {
+function siteCard(site, snap, repoUrl, index) {
   const up = Boolean(snap?.online);
   const p = creditPlan(site, snap);
   const route = signupRoute(snap);
@@ -54,7 +54,7 @@ function siteCard(site, snap, repoUrl) {
       <div class="row${site.recommended ? ' featured' : ''}${shut ? ' shut' : ''}" data-site-id="${esc(site.id)}" data-site-name="${esc(site.name)}" data-compare-facts="${esc(JSON.stringify(facts))}" data-search="${esc(search)}" data-protocols="${esc(protocols.join(' '))}" data-paid="${site.paid ? '1' : '0'}" data-checkin="${checkin ? '1' : '0'}" data-online="${up ? '1' : '0'}">
         <div class="status">
           <div class="site-identity"><span class="dot ${snap?.probeBlocked ? 'restricted' : up ? 'up' : 'down'}" title="${snap?.probeBlocked ? '探测受限' : up ? '在线' : '异常'}"></span>
-          <span>${esc(site.name)}${site.recommended ? ' <span class="tag">首推</span>' : ''}${site.paid ? ' <span class="tag warn">付费</span>' : ''}${shut ? ' <span class="tag warn">停注</span>' : ''}</span></div>
+          <span><span class="site-number">${index + 1}.</span> ${esc(site.name)}${site.recommended ? ' <span class="tag">首推</span>' : ''}${site.paid ? ' <span class="tag warn">付费</span>' : ''}${shut ? ' <span class="tag warn">停注</span>' : ''}</span></div>
           <label class="compare-pick" hidden><input type="checkbox" data-compare-pick value="${esc(site.id)}" aria-label="对比 ${esc(site.name)}"> 加入对比</label>
         </div>
         <div class="meta">
@@ -174,7 +174,7 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
     }
     <div class="rows" id="site-rows">
       <div class="row head"><div>站点</div><div>说明</div><div>额度 / 状态</div><div>操作</div></div>
-      ${welfareSites.map((s) => siteCard(s, byId.get(s.id), meta.repoUrl)).join('')}
+      ${welfareSites.map((s, index) => siteCard(s, byId.get(s.id), meta.repoUrl, index)).join('')}
     </div>
   </section>
   <p class="directory-links"><a href="models/">全部模型与价格 →</a><a href="compare/">用量折算对比 →</a><a href="status/">可用性历史 →</a></p>

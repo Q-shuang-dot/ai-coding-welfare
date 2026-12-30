@@ -66,7 +66,7 @@ function overviewRemarks(copy, lang) {
 function overviewCards(sites, liveById, lang, meta) {
   const t = pack(lang).table;
   const summary = summaryCopy(lang);
-  return sites.map((s) => {
+  return sites.map((s, index) => {
     const l = liveById.get(s.id) ?? {};
     const copy = siteCopy(s, lang);
     const plan = creditPlan(s, l);
@@ -92,7 +92,7 @@ function overviewCards(sites, liveById, lang, meta) {
         : route.state === 'oauth'
           ? ext(t.ctaOauth(route.oauth[0]), s.signupUrl)
           : ext(t.ctaRegister, s.signupUrl);
-    const service = `${tableText(copy.name)}${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} <sub>${state}</sub>`;
+    const service = `${index + 1}. ${tableText(copy.name)}${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} <sub>${state}</sub>`;
     const credits = `${t.firstDayLabel} ${first}${checkin !== '—' && checkin !== t.checkinNo ? ` · <sub>${t.dailyLabel} ${tableText(checkin)}</sub>` : ''}`;
     return [
       '<table width="100%">',

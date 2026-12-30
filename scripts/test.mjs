@@ -1177,7 +1177,7 @@ test('紧凑卡片合并平台福利与入口，邀请码直接可见', () => {
   const coded = { ...SITE, inviteCode: 'zMRe', credits: { signup: 100, invite: 20, dailyCheckin: 10 } };
   const md = renderReadme({ meta: META, sites: [coded], live, groups: [], history: HIST });
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
-  assert.match(table, /<strong>Demo 站/);
+  assert.match(table, /<strong>1\. Demo 站/);
   assert.equal((table.match(/<tr>/g) ?? []).length, 1);
   assert.equal((table.match(/<td /g) ?? []).length, 1);
   assert.match(table, /<\/sub><\/strong> · 首日福利/, '站名、状态和额度在同一段自然换行');
@@ -1421,7 +1421,7 @@ test('英文版同样使用单列薄卡片，领取入口和邀请码完整', ()
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
   assert.equal((table.match(/<tr>/g) ?? []).length, 1);
   assert.equal((table.match(/<td /g) ?? []).length, 1);
-  assert.match(table, /<strong>Demo Site/);
+  assert.match(table, /<strong>1\. Demo Site/);
   assert.match(table, /Claim &amp; configure/);
   assert.match(table, /<code>abcd<\/code>/);
 });
@@ -1534,7 +1534,7 @@ test('付费站带 💳 和图例，别把试用额度冒充白嫖', () => {
   const paid = { ...SITE, paid: true };
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const md = renderReadme({ meta: META, sites: [paid], live, groups: [], history: HIST });
-  assert.match(md, /<strong>Demo 站(?: 🔥)? 💳/, '卡片站名要带付费标记');
+  assert.match(md, /<strong>1\. Demo 站(?: 🔥)? 💳/, '卡片站名要带付费标记');
   assert.match(md, /💳 = 付费站/, '标记要有图例解释');
   const page = renderSitePage({ meta: META, site: paid, snap: FIXED_SNAP, live, css: '', history: HIST });
   assert.match(page, /这是付费站/, '详情页要把「用完要充值」说清楚');

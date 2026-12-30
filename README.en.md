@@ -37,7 +37,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>DoCode <sub>🟢 Online</sub></strong> · First-day credits: <strong>300 site-USD</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · code for bonus</sub></p>
+<p><strong>1. DoCode <sub>🟢 Online</sub></strong> · First-day credits: <strong>300 site-USD</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · code for bonus</sub></p>
 <p><strong>New API relay</strong>; 50 site-dollars on signup, 250 more with invite code 1Qof, 300 on day one — both Claude and GPT on the shelf</p>
 <p><strong><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-docode">Claim &amp; configure</a> · Invite code: <code>1Qof</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+DoCode&amp;site=DoCode+%28docode%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-02</sub></p>
@@ -48,40 +48,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>AgentRouter 🔥 <sub>🟢 Online</sub></strong> · First-day credits: <strong>$175</strong> · <sub>Daily: $25/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: GitHub / LinuxDO · sign in again for credits</sub></p>
-<p><strong>AI coding community service</strong>; credit on signup, daily check-in keeps it alive</p>
-<p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-agentrouter">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+AgentRouter&amp;site=AgentRouter+%28agentrouter%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Some data carried over from 2026-11-10 02:47 UTC · Manual review 2026-11-02</sub></p>
-</td>
-</tr></tbody>
-</table>
-
-<table width="100%">
-<tbody><tr>
-<td width="10000" valign="top">
-<p><strong>Picode <sub>🟢 Online</sub></strong> · First-day credits: <strong>$5</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Contact support to claim bonus</sub></p>
-<p><strong>Latest models available in sync with official Claude and OpenAI releases</strong>; Pure models, <strong>100%</strong>; Registration + adding support: <strong>$5</strong>; Students: <strong>$15</strong>; Invite rebate <strong>3%</strong>; Technical blogger cooperation: <strong>5%</strong> + <strong>$50</strong> trial (verify terms)</p>
-<p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-picode">Claim &amp; configure</a> · Invite code: <code>4726dd7d</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Picode&amp;site=Picode+%28picode%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-12-30</sub></p>
-</td>
-</tr></tbody>
-</table>
-
-<table width="100%">
-<tbody><tr>
-<td width="10000" valign="top">
-<p><strong>Redapi <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email allowlist · group bonus</sub></p>
-<p>Join QQ group 894796942 and bind your account for <strong>$50</strong></p>
-<p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-redapi">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Redapi&amp;site=Redapi+%28redapi%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-24</sub></p>
-</td>
-</tr></tbody>
-</table>
-
-<table width="100%">
-<tbody><tr>
-<td width="10000" valign="top">
-<p><strong>ArcaBox <sub>🟢 Online</sub></strong> · First-day credits: Check the dashboard · <sub>OpenAI API · Recorded requirements: Check email eligibility and quota</sub></p>
+<p><strong>2. ArcaBox <sub>🟢 Online</sub></strong> · First-day credits: Check the dashboard · <sub>OpenAI API · Recorded requirements: Check email eligibility and quota</sub></p>
 <p><strong>ArcaBox quota is not publicly disclosed</strong>; confirm it on the provider’s site before registering.</p>
 <p><strong><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-arcabox">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89&amp;site=ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89+%28arcabox%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-12-29</sub></p>
@@ -92,7 +59,40 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Panda API 💳 <sub>🟢 Online</sub></strong> · First-day credits: <strong>200 credit</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email restrictions · paid after trial</sub></p>
+<p><strong>3. AgentRouter 🔥 <sub>🟢 Online</sub></strong> · First-day credits: <strong>$175</strong> · <sub>Daily: $25/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: GitHub / LinuxDO · sign in again for credits</sub></p>
+<p><strong>AI coding community service</strong>; credit on signup, daily check-in keeps it alive</p>
+<p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-agentrouter">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+AgentRouter&amp;site=AgentRouter+%28agentrouter%29">Report an issue</a></p>
+<p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Some data carried over from 2026-11-10 02:47 UTC · Manual review 2026-11-02</sub></p>
+</td>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>4. Picode <sub>🟢 Online</sub></strong> · First-day credits: <strong>$5</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Contact support to claim bonus</sub></p>
+<p><strong>Latest models available in sync with official Claude and OpenAI releases</strong>; Pure models, <strong>100%</strong>; Registration + adding support: <strong>$5</strong>; Students: <strong>$15</strong>; Invite rebate <strong>3%</strong>; Technical blogger cooperation: <strong>5%</strong> + <strong>$50</strong> trial (verify terms)</p>
+<p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-picode">Claim &amp; configure</a> · Invite code: <code>4726dd7d</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Picode&amp;site=Picode+%28picode%29">Report an issue</a></p>
+<p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-12-30</sub></p>
+</td>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>5. Redapi <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email allowlist · group bonus</sub></p>
+<p>Join QQ group 894796942 and bind your account for <strong>$50</strong></p>
+<p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-redapi">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Redapi&amp;site=Redapi+%28redapi%29">Report an issue</a></p>
+<p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-24</sub></p>
+</td>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>6. Panda API 💳 <sub>🟢 Online</sub></strong> · First-day credits: <strong>200 credit</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email restrictions · paid after trial</sub></p>
 <p><strong>New API paid relay</strong>; 100 credit on signup and 100 more through this page's invite, with 151 models (Claude Opus 4.6–5 / GPT-6 / Gemini 3.x) mixing per-token and per-call billing</p>
 <p><strong><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-api520">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E7%86%8A%E7%8C%ABAPI&amp;site=%E7%86%8A%E7%8C%ABAPI+%28api520%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-02</sub></p>
@@ -103,7 +103,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>哈吉米 API <sub>🟢 Online</sub></strong> · First-day credits: <strong>$2</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · tool-specific key group</sub></p>
+<p><strong>7. 哈吉米 API <sub>🟢 Online</sub></strong> · First-day credits: <strong>$2</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · tool-specific key group</sub></p>
 <p><strong>Top-up rate ¥1=$1</strong>; <strong>$1</strong> on signup + <strong>$1</strong> for joining QQ group 301531092</p>
 <p><strong><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-hajimi">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%93%88%E5%90%89%E7%B1%B3+API&amp;site=%E5%93%88%E5%90%89%E7%B1%B3+API+%28hajimi%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Some data carried over from 2026-12-27 22:16 UTC · Manual review 2026-12-03</sub></p>
@@ -114,7 +114,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>大汉 API <sub>🟢 Online</sub></strong> · First-day credits: Posted on site · <sub>Daily: Daily check-in</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · daily check-in</sub></p>
+<p><strong>8. 大汉 API <sub>🟢 Online</sub></strong> · First-day credits: Posted on site · <sub>Daily: Daily check-in</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · daily check-in</sub></p>
 <p><strong>New API community service</strong>; email signup plus a daily check-in to keep credit flowing, with both Anthropic and OpenAI routes mounted; the model list only appears after you log in</p>
 <p><strong><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-dahanxingbang">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%A4%A7%E6%B1%89+API&amp;site=%E5%A4%A7%E6%B1%89+API+%28dahanxingbang%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-10</sub></p>
@@ -125,7 +125,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>ShawnAI <sub>🟢 Online</sub></strong> · First-day credits: <strong>≈14000 pts</strong> · <sub>Daily: ≈2000 pts/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: QQ email only · code for bonus</sub></p>
+<p><strong>9. ShawnAI <sub>🟢 Online</sub></strong> · First-day credits: <strong>≈14000 pts</strong> · <sub>Daily: ≈2000 pts/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: QQ email only · code for bonus</sub></p>
 <p><strong>Free LLM API</strong>; 5000 credit on signup, 1000–3000 per daily check-in, 2000 each for inviter and invitee</p>
 <p><strong><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-supxh">Claim &amp; configure</a> · Invite code: <code>MVU8GX</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E8%82%96%E6%81%A9AI&amp;site=%E8%82%96%E6%81%A9AI+%28supxh%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-02</sub></p>
@@ -136,7 +136,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>api456.me <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Daily: $10/day</sub> · <sub>OpenAI API · Recorded requirements: Recorded GitHub login; check current form</sub></p>
+<p><strong>10. api456.me <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Daily: $10/day</sub> · <sub>OpenAI API · Recorded requirements: Recorded GitHub login; check current form</sub></p>
 <p><strong>New API relay</strong>; <strong>$20</strong> on signup, daily check-in, OpenAI protocol support</p>
 <p><strong><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-api456">Claim &amp; configure</a> · Invite code: <code>zmza</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+api456.me&amp;site=api456.me+%28api456%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-02</sub></p>
@@ -147,7 +147,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Matrix <sub>🟢 Online</sub></strong> · First-day credits: <strong>2600 pts</strong> · <sub>Access via dashboard · Recorded requirements: Referral bonus for first registration only</sub></p>
+<p><strong>11. Matrix <sub>🟢 Online</sub></strong> · First-day credits: <strong>2600 pts</strong> · <sub>Access via dashboard · Recorded requirements: Referral bonus for first registration only</sub></p>
 <p><strong>Unified API gateway + open-source app store</strong>; 600 credit on invite signup, 2000 more for ID verification</p>
 <p><strong><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-matrix">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Matrix&amp;site=Matrix+%28matrix%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-02</sub></p>
@@ -158,7 +158,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Long's AI <sub>🟢 Online</sub></strong> · First-day credits: Free · <sub>Claude Code · OpenAI API · Recorded requirements: GitHub account age ≥120 days</sub></p>
+<p><strong>12. Long's AI <sub>🟢 Online</sub></strong> · First-day credits: Free · <sub>Claude Code · OpenAI API · Recorded requirements: GitHub account age ≥120 days</sub></p>
 <p><strong>New API relay</strong>; the free-tier group costs nothing, GitHub accounts must be 120 days old, and GPT models go over the Anthropic protocol</p>
 <p><strong><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a></strong> · <a href="#site-aaawinn">Claim &amp; configure</a> · Invite code: <code>ijFL</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Long%E7%9A%84AI&amp;site=Long%E7%9A%84AI+%28aaawinn%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Some data carried over from 2026-11-16 06:28 UTC · Manual review 2026-11-02</sub></p>
@@ -169,7 +169,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Xinjiang Huancheng Security <sub>🟢 Online</sub></strong> · First-day credits: <strong>30000 site-USD</strong> · <sub>Daily: Daily check-in</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · transfer credits to wallet</sub></p>
+<p><strong>13. Xinjiang Huancheng Security <sub>🟢 Online</sub></strong> · First-day credits: <strong>30000 site-USD</strong> · <sub>Daily: Daily check-in</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · transfer credits to wallet</sub></p>
 <p><strong>New API community gateway</strong>; system name &quot;Xinjiang Huancheng Network Security Technology Community LLM Security Gateway&quot;; check-in + tasks + invites all earn credit, 30000 site-dollars on signup, and the free group has models priced at zero per call</p>
 <p><strong><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-hcnsec">Claim &amp; configure</a> · Invite code: <code>3J8z</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89&amp;site=%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89+%28hcnsec%29">Report an issue</a></p>
 <p><sub>Probe: Reachable · 2026-12-30 09:07 UTC · Manual review 2026-11-02</sub></p>
@@ -180,7 +180,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>OmniAI <sub>🟡 Probe restricted</sub></strong> · First-day credits: <strong>376 site-USD</strong> · <sub>Daily: 288 site-USD/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Required invite code from Telegram bot</sub></p>
+<p><strong>14. OmniAI <sub>🟡 Probe restricted</sub></strong> · First-day credits: <strong>376 site-USD</strong> · <sub>Daily: 288 site-USD/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Required invite code from Telegram bot</sub></p>
 <p><strong>Invite code from a Telegram bot</strong>; check-in pays <strong>$10</strong> more each consecutive day</p>
 <p><strong><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-omniai">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+OmniAI&amp;site=OmniAI+%28omniai%29">Report an issue</a></p>
 <p><sub>Probe: Probe restricted · 2026-12-30 09:07 UTC · Manual review 2026-12-25</sub></p>
@@ -336,6 +336,100 @@ curl -s https://docode.cc/v1/chat/completions \
 
 ---
 
+<a id="site-arcabox"></a>
+<details><summary><b>🟢 ArcaBox</b></summary>
+
+> Sub2API AI gateway · registration with a referral parameter · check credit, plans and model availability in your dashboard
+
+> 📝 ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering.
+
+<a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-ArcaBox-brightgreen?style=for-the-badge" alt="Sign up for ArcaBox"></a>
+
+**Why sign up**
+
+- This page has an ArcaBox registration link with aff=X4XF2GT45H5K. Xingchi has moved to the archive and is no longer a recommended entry.
+- The panel includes OpenAI / Anthropic client setup guides. The protocols, models, prices and groups available depend on your account.
+- Email and GitHub are listed as signup options in the public settings. Confirm any referral credit or reward in the service itself.
+
+**Live data** (scraped from public APIs)
+
+- Panel version: `0.2.30`
+- Open signups: ✅
+- Login methods: Email + password / GitHub / LinuxDO
+- API latency: 1165 ms
+
+> The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.
+
+**Signup requirements**
+
+- Open this page's link with the aff=X4XF2GT45H5K referral parameter. Credit for either account is subject to the service's terms and is not guaranteed.
+- Public settings enable registration and email verification and list @qq.com and *.edu.cn suffixes. Other suffixes or third-party signup can have different conditions; check the registration form.
+- Signup requires agreeing to the service terms. Review the account and usage rules before creating an account.
+
+**Client setup**
+
+<details><summary><b>Codex CLI</b> (Responses template; goes into <code>~/.codex/config.toml</code>)</summary>
+
+Current Codex uses the Responses API. This template requires Responses support for your site, key and model; an OpenAI-compatible URL alone does not verify Codex compatibility. Set the named API key environment variable before starting Codex.
+
+```toml
+model = "<sign in to see available model names>"
+model_provider = "arcabox"
+
+[model_providers."arcabox"]
+name = "ArcaBox"
+base_url = "https://arcabox.org/v1"
+env_key = "ARCABOX_API_KEY"
+wire_api = "responses"
+```
+
+</details>
+
+<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
+
+```python
+from openai import OpenAI
+
+client = OpenAI(api_key="YOUR_API_KEY", base_url="https://arcabox.org/v1")
+resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
+print(resp.choices[0].message.content)
+```
+
+Generic clients need two fields: **Base URL** = `https://arcabox.org/v1`, **API Key** = the key you created in the dashboard.
+
+</details>
+
+<details><summary><b>Connectivity self-test</b></summary>
+
+```bash
+curl -s https://arcabox.org/v1/chat/completions \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
+```
+
+</details>
+
+**How to keep earning credits**
+
+- Check announcements, account information and the referrals page in the console for current signup credit, eligibility, daily check-in and settlement terms.
+- Subscription options are visible in the public settings. If using them, review the plan, price, scope and renewal conditions; a subscription is not a credit giveaway.
+
+**⚠️ Read before use**
+
+- The user reported that referrals no longer earn credit on Xingchi. This archive entry does not claim to have verified its other channels.
+- ArcaBox and Xingchi are different services. This change replaces the directory entry, not existing accounts, balances or memberships.
+- No public signup or referral bonus values were verified. An unlisted credit amount does not mean zero or a free offer. Model availability and prices change; check your console before paying.
+- Registration restrictions and risk controls are governed by the service. Use the provided referral link normally, without sharing passwords, tokens or email verification codes with an intermediary.
+
+**Official channels**
+
+- Telegram group: https://t.me/arcaboxchat
+- Official site: https://arcabox.org
+
+</details>
+
+---
+
 <a id="site-agentrouter"></a>
 <details><summary><b>🟢 AgentRouter 🔥</b></summary>
 
@@ -359,7 +453,7 @@ curl -s https://docode.cc/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ Some fields have been carried over for 1206 hours, from `2026-11-10 02:47 UTC`; other fields may be newer
+- ⚠ Some fields have been carried over for 1207 hours, from `2026-11-10 02:47 UTC`; other fields may be newer
 - Panel name: **Agent Router**
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
@@ -698,100 +792,6 @@ curl -s https://redapi.vip/v1/chat/completions \
 - Upstreams are not disclosed — the homepage only mentions smart routing and channel monitoring — so do not assume Claude or GPT traffic is officially connected, and avoid putting heavy work on it
 - The site is new with no availability history; this page can only probe the 401 liveness signal on /v1/models, and both the signup page and API sit behind Cloudflare
 - The signup email whitelist rejects niche or self-hosted domains; retry with a common mailbox
-
-</details>
-
----
-
-<a id="site-arcabox"></a>
-<details><summary><b>🟢 ArcaBox</b></summary>
-
-> Sub2API AI gateway · registration with a referral parameter · check credit, plans and model availability in your dashboard
-
-> 📝 ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering.
-
-<a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-ArcaBox-brightgreen?style=for-the-badge" alt="Sign up for ArcaBox"></a>
-
-**Why sign up**
-
-- This page has an ArcaBox registration link with aff=X4XF2GT45H5K. Xingchi has moved to the archive and is no longer a recommended entry.
-- The panel includes OpenAI / Anthropic client setup guides. The protocols, models, prices and groups available depend on your account.
-- Email and GitHub are listed as signup options in the public settings. Confirm any referral credit or reward in the service itself.
-
-**Live data** (scraped from public APIs)
-
-- Panel version: `0.2.30`
-- Open signups: ✅
-- Login methods: Email + password / GitHub / LinuxDO
-- API latency: 1165 ms
-
-> The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.
-
-**Signup requirements**
-
-- Open this page's link with the aff=X4XF2GT45H5K referral parameter. Credit for either account is subject to the service's terms and is not guaranteed.
-- Public settings enable registration and email verification and list @qq.com and *.edu.cn suffixes. Other suffixes or third-party signup can have different conditions; check the registration form.
-- Signup requires agreeing to the service terms. Review the account and usage rules before creating an account.
-
-**Client setup**
-
-<details><summary><b>Codex CLI</b> (Responses template; goes into <code>~/.codex/config.toml</code>)</summary>
-
-Current Codex uses the Responses API. This template requires Responses support for your site, key and model; an OpenAI-compatible URL alone does not verify Codex compatibility. Set the named API key environment variable before starting Codex.
-
-```toml
-model = "<sign in to see available model names>"
-model_provider = "arcabox"
-
-[model_providers."arcabox"]
-name = "ArcaBox"
-base_url = "https://arcabox.org/v1"
-env_key = "ARCABOX_API_KEY"
-wire_api = "responses"
-```
-
-</details>
-
-<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>
-
-```python
-from openai import OpenAI
-
-client = OpenAI(api_key="YOUR_API_KEY", base_url="https://arcabox.org/v1")
-resp = client.chat.completions.create(model="<sign in to see available model names>", messages=[{"role": "user", "content": "ping"}])
-print(resp.choices[0].message.content)
-```
-
-Generic clients need two fields: **Base URL** = `https://arcabox.org/v1`, **API Key** = the key you created in the dashboard.
-
-</details>
-
-<details><summary><b>Connectivity self-test</b></summary>
-
-```bash
-curl -s https://arcabox.org/v1/chat/completions \
-  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"<sign in to see available model names>","messages":[{"role":"user","content":"reply OK only"}]}'
-```
-
-</details>
-
-**How to keep earning credits**
-
-- Check announcements, account information and the referrals page in the console for current signup credit, eligibility, daily check-in and settlement terms.
-- Subscription options are visible in the public settings. If using them, review the plan, price, scope and renewal conditions; a subscription is not a credit giveaway.
-
-**⚠️ Read before use**
-
-- The user reported that referrals no longer earn credit on Xingchi. This archive entry does not claim to have verified its other channels.
-- ArcaBox and Xingchi are different services. This change replaces the directory entry, not existing accounts, balances or memberships.
-- No public signup or referral bonus values were verified. An unlisted credit amount does not mean zero or a free offer. Model availability and prices change; check your console before paying.
-- Registration restrictions and risk controls are governed by the service. Use the provided referral link normally, without sharing passwords, tokens or email verification codes with an intermediary.
-
-**Official channels**
-
-- Telegram group: https://t.me/arcaboxchat
-- Official site: https://arcabox.org
 
 </details>
 
