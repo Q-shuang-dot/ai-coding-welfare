@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T19:57:22.665Z",
+  "generatedAt": "2026-12-30T03:55:21.407Z",
   "sites": [
     {
       "id": "docode",
-      "checkedAt": "2026-12-29T19:57:10.989Z",
+      "checkedAt": "2026-12-30T03:55:09.020Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1245,
+      "latencyMs": 1382,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -58,7 +58,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 363,
+        "ms": 510,
         "attempts": 1
       },
       "mirrors": [
@@ -75,10 +75,10 @@
     },
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-29T19:57:16.790Z",
+      "checkedAt": "2026-12-30T03:55:15.262Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 257,
+      "latencyMs": 339,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20261216-54e56f1d",
@@ -221,7 +221,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 989,
+        "ms": 1084,
         "attempts": 1
       },
       "mirrors": [
@@ -248,12 +248,12 @@
       ]
     },
     {
-      "id": "omniai",
-      "checkedAt": "2026-12-29T19:57:10.586Z",
+      "id": "picode",
+      "checkedAt": "2026-12-30T03:55:13.574Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 879,
-      "error": "HTTP 403",
+      "latencyMs": 64,
+      "error": "HTTP 401",
       "systemName": null,
       "version": null,
       "registerOpen": null,
@@ -274,13 +274,13 @@
         "openai": null
       },
       "signup": {
-        "status": 403,
-        "ok": false,
-        "ms": 330,
+        "status": 200,
+        "ok": true,
+        "ms": 479,
         "attempts": 1
       },
       "mirrors": [],
-      "probeBlocked": true,
+      "probeBlocked": false,
       "online": true,
       "dataStale": false,
       "staleFrom": null,
@@ -288,10 +288,10 @@
     },
     {
       "id": "redapi",
-      "checkedAt": "2026-12-29T19:57:10.833Z",
+      "checkedAt": "2026-12-30T03:55:08.976Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1112,
+      "latencyMs": 1251,
       "error": null,
       "systemName": null,
       "version": null,
@@ -315,7 +315,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 344,
+        "ms": 546,
         "attempts": 1
       },
       "mirrors": [],
@@ -327,10 +327,10 @@
     },
     {
       "id": "arcabox",
-      "checkedAt": "2026-12-29T19:57:11.580Z",
+      "checkedAt": "2026-12-30T03:55:09.510Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1546,
+      "latencyMs": 1379,
       "error": null,
       "systemName": "方舟Ai",
       "version": "0.2.30",
@@ -339,7 +339,8 @@
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码",
-        "GitHub"
+        "GitHub",
+        "LinuxDO"
       ],
       "githubMinAccountAgeDays": null,
       "quotaPerUnit": null,
@@ -370,7 +371,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 531,
+        "ms": 849,
         "attempts": 1
       },
       "mirrors": [],
@@ -382,10 +383,10 @@
     },
     {
       "id": "api520",
-      "checkedAt": "2026-12-29T19:57:11.293Z",
+      "checkedAt": "2026-12-30T03:55:09.782Z",
       "apiOk": true,
       "pricingOk": true,
-      "latencyMs": 859,
+      "latencyMs": 1136,
       "error": null,
       "systemName": "熊猫API",
       "version": "v1.0.0-rc.21-5555-gd455867c9-dirty",
@@ -411,11 +412,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "D渠道",
+            "顶级特供",
             "A渠道",
             "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
+            "default"
           ],
           "protocols": [
             "openai"
@@ -531,12 +532,12 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "B渠道",
             "C渠道",
             "default",
             "D渠道",
             "E渠道",
-            "A渠道",
-            "B渠道"
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -550,11 +551,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
-            "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -586,11 +587,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "C渠道",
-            "default",
             "D渠道",
             "顶级特供",
-            "A渠道"
+            "A渠道",
+            "C渠道",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -640,11 +641,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
-            "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -658,11 +659,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -694,11 +695,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -712,11 +713,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -730,11 +731,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
-            "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -748,11 +749,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "D渠道",
+            "顶级特供",
             "A渠道",
             "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
+            "default"
           ],
           "protocols": [
             "openai"
@@ -766,11 +767,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "default",
-            "D渠道",
             "顶级特供",
             "A渠道",
-            "C渠道"
+            "C渠道",
+            "default",
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -781,42 +782,6 @@
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 10,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "A渠道",
-            "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
-          "name": "熊猫-A-13-MiniMax-M2.7",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 13,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供",
-            "A渠道"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
-          "name": "熊猫-A-15-gemini-3.1-pro-满血",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 15,
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
@@ -831,7 +796,25 @@
           ]
         },
         {
-          "name": "熊猫-A-15-MiniMax-M3",
+          "name": "熊猫-A-13-MiniMax-M2.7",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 13,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "A渠道",
+            "C渠道",
+            "default",
+            "D渠道",
+            "顶级特供"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-A-15-gemini-3.1-pro-满血",
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 15,
@@ -843,6 +826,24 @@
             "default",
             "D渠道",
             "顶级特供"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-A-15-MiniMax-M3",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 15,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "D渠道",
+            "顶级特供",
+            "A渠道",
+            "C渠道",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -892,11 +893,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -910,11 +911,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "D渠道",
+            "顶级特供",
             "A渠道",
             "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
+            "default"
           ],
           "protocols": [
             "openai"
@@ -928,11 +929,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "D渠道",
+            "顶级特供",
             "A渠道",
             "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
+            "default"
           ],
           "protocols": [
             "openai"
@@ -946,11 +947,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -982,11 +983,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道"
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1000,11 +1001,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "顶级特供",
-            "A渠道",
             "C渠道",
             "default",
-            "D渠道"
+            "D渠道",
+            "顶级特供",
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -1018,11 +1019,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -1072,11 +1073,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道"
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1090,11 +1091,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "C渠道",
             "default",
             "D渠道",
             "顶级特供",
-            "A渠道",
-            "C渠道"
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -1108,11 +1109,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -1126,11 +1127,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
+            "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道",
-            "C渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1162,11 +1163,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -1180,11 +1181,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1216,11 +1217,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "default",
             "D渠道",
             "顶级特供",
             "A渠道",
-            "C渠道"
+            "C渠道",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -1234,11 +1235,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "C渠道",
+            "default",
             "D渠道",
             "顶级特供",
-            "A渠道",
-            "C渠道",
-            "default"
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -1252,11 +1253,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1324,11 +1325,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1339,6 +1340,24 @@
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 10,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "顶级特供",
+            "A渠道",
+            "C渠道",
+            "default",
+            "D渠道"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-gemini-3.8-flash-反重力-稳定名",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 9,
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
@@ -1353,10 +1372,28 @@
           ]
         },
         {
-          "name": "熊猫-gemini-3.8-flash-反重力-稳定名",
+          "name": "熊猫-K-17-kiro-claude-sonnet-5",
           "ratio": 0,
           "completionRatio": 0,
-          "fixedPrice": 9,
+          "fixedPrice": 17,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "A渠道",
+            "C渠道",
+            "default",
+            "D渠道",
+            "顶级特供"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-K-19-kiro-claude-sonnet-5-5",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 19,
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
@@ -1371,10 +1408,28 @@
           ]
         },
         {
-          "name": "熊猫-K-17-kiro-claude-sonnet-5",
+          "name": "熊猫-K-19-kiro-claude-sonnet-5-6",
           "ratio": 0,
           "completionRatio": 0,
-          "fixedPrice": 17,
+          "fixedPrice": 19,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "D渠道",
+            "顶级特供",
+            "A渠道",
+            "C渠道",
+            "default"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-openrouter-88-claude-opus-5.6",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 88,
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
@@ -1389,60 +1444,6 @@
           ]
         },
         {
-          "name": "熊猫-K-19-kiro-claude-sonnet-5-5",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 19,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "A渠道",
-            "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
-          "name": "熊猫-K-19-kiro-claude-sonnet-5-6",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 19,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "A渠道",
-            "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
-          "name": "熊猫-openrouter-88-claude-opus-5.6",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 88,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "default",
-            "D渠道",
-            "顶级特供",
-            "A渠道",
-            "C渠道"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
           "name": "熊猫-X-10-AS正向-gemini-3.6-flash",
           "ratio": 0,
           "completionRatio": 0,
@@ -1450,11 +1451,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
+            "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道",
-            "C渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1486,11 +1487,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
             "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -1501,42 +1502,6 @@
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 17,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "default",
-            "D渠道",
-            "顶级特供",
-            "A渠道",
-            "C渠道"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
-          "name": "熊猫-X-23-企业vertex逆-gemini-4-neon-稳一点",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 23,
-          "inputPerMTok": null,
-          "outputPerMTok": null,
-          "groups": [
-            "A渠道",
-            "C渠道",
-            "default",
-            "D渠道",
-            "顶级特供"
-          ],
-          "protocols": [
-            "openai"
-          ]
-        },
-        {
-          "name": "熊猫-X-24-kiro-claude-opus-4.5",
-          "ratio": 0,
-          "completionRatio": 0,
-          "fixedPrice": 24,
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
@@ -1551,7 +1516,25 @@
           ]
         },
         {
-          "name": "熊猫-X-24-kiro-claude-opus-4.6",
+          "name": "熊猫-X-23-企业vertex逆-gemini-4-neon-稳一点",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 23,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "default",
+            "D渠道",
+            "顶级特供",
+            "A渠道",
+            "C渠道"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-X-24-kiro-claude-opus-4.5",
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 24,
@@ -1569,7 +1552,7 @@
           ]
         },
         {
-          "name": "熊猫-X-24-kiro-claude-opus-4.7",
+          "name": "熊猫-X-24-kiro-claude-opus-4.6",
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 24,
@@ -1587,7 +1570,7 @@
           ]
         },
         {
-          "name": "熊猫-X-24-kiro-claude-opus-4.8",
+          "name": "熊猫-X-24-kiro-claude-opus-4.7",
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 24,
@@ -1605,7 +1588,7 @@
           ]
         },
         {
-          "name": "熊猫-X-24-kiro-claude-opus-5",
+          "name": "熊猫-X-24-kiro-claude-opus-4.8",
           "ratio": 0,
           "completionRatio": 0,
           "fixedPrice": 24,
@@ -1617,6 +1600,24 @@
             "default",
             "D渠道",
             "顶级特供"
+          ],
+          "protocols": [
+            "openai"
+          ]
+        },
+        {
+          "name": "熊猫-X-24-kiro-claude-opus-5",
+          "ratio": 0,
+          "completionRatio": 0,
+          "fixedPrice": 24,
+          "inputPerMTok": null,
+          "outputPerMTok": null,
+          "groups": [
+            "D渠道",
+            "顶级特供",
+            "A渠道",
+            "C渠道",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -1666,11 +1667,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
-            "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1720,11 +1721,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "default",
+            "D渠道",
             "顶级特供",
             "A渠道",
-            "C渠道",
-            "default",
-            "D渠道"
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -1766,11 +1767,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1784,11 +1785,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "C渠道",
             "default",
             "D渠道",
             "顶级特供",
-            "A渠道",
-            "C渠道"
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -1802,11 +1803,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道"
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1820,11 +1821,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -1874,11 +1875,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
-            "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道",
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -1892,11 +1893,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -1910,11 +1911,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -2408,11 +2409,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -2426,11 +2427,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "default",
             "D渠道",
             "顶级特供",
             "A渠道",
-            "C渠道"
+            "C渠道",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -2462,11 +2463,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -2498,11 +2499,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "D渠道",
             "顶级特供",
             "A渠道",
             "C渠道",
-            "default"
+            "default",
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -2516,11 +2517,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -2642,11 +2643,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -2660,11 +2661,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "顶级特供",
             "A渠道",
             "C渠道",
             "default",
-            "D渠道",
-            "顶级特供"
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -2678,11 +2679,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "D渠道",
             "顶级特供",
             "A渠道",
             "C渠道",
-            "default",
-            "D渠道"
+            "default"
           ],
           "protocols": [
             "openai"
@@ -2714,11 +2715,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "C渠道",
             "default",
             "D渠道",
             "顶级特供",
-            "A渠道"
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -2732,11 +2733,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "C渠道",
-            "default",
             "D渠道",
             "顶级特供",
-            "A渠道"
+            "A渠道",
+            "C渠道",
+            "default"
           ],
           "protocols": [
             "openai"
@@ -2768,11 +2769,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "C渠道",
+            "default",
             "D渠道",
             "顶级特供",
-            "A渠道",
-            "C渠道",
-            "default"
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -2822,11 +2823,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "A渠道",
+            "C渠道",
             "default",
             "D渠道",
-            "顶级特供",
-            "A渠道",
-            "C渠道"
+            "顶级特供"
           ],
           "protocols": [
             "openai"
@@ -2840,11 +2841,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
             "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道"
           ],
           "protocols": [
             "openai"
@@ -2932,11 +2933,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -2950,11 +2951,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "default",
-            "D渠道",
             "顶级特供",
             "A渠道",
-            "C渠道"
+            "C渠道",
+            "default",
+            "D渠道"
           ],
           "protocols": [
             "openai"
@@ -3004,11 +3005,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "default",
             "D渠道",
             "顶级特供",
             "A渠道",
-            "C渠道",
-            "default"
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -3036,11 +3037,11 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "A渠道",
-            "C渠道",
             "default",
             "D渠道",
-            "顶级特供"
+            "顶级特供",
+            "A渠道",
+            "C渠道"
           ],
           "protocols": [
             "openai"
@@ -3055,7 +3056,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 891,
+        "ms": 1082,
         "attempts": 1
       },
       "mirrors": [],
@@ -3067,10 +3068,10 @@
     },
     {
       "id": "hajimi",
-      "checkedAt": "2026-12-29T19:57:12.962Z",
+      "checkedAt": "2026-12-30T03:55:10.838Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1365,
+      "latencyMs": 1668,
       "error": null,
       "systemName": "哈吉米 API",
       "version": "v0.0.0",
@@ -3102,7 +3103,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 2218,
+        "ms": 1987,
         "attempts": 1
       },
       "mirrors": [
@@ -3121,10 +3122,10 @@
     },
     {
       "id": "dahanxingbang",
-      "checkedAt": "2026-12-29T19:57:10.840Z",
+      "checkedAt": "2026-12-30T03:55:08.947Z",
       "apiOk": true,
       "pricingOk": true,
-      "latencyMs": 575,
+      "latencyMs": 801,
       "error": null,
       "systemName": "大汉 API",
       "version": "online-topup-group-r1",
@@ -3173,13 +3174,13 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "default",
-            "free",
             "vip",
             "discount_01",
             "discount_04",
             "discount_038",
-            "discount_038_yimei"
+            "discount_038_yimei",
+            "default",
+            "free"
           ],
           "protocols": [
             "openai"
@@ -3193,15 +3194,15 @@
           "inputPerMTok": 1,
           "outputPerMTok": 4,
           "groups": [
-            "default",
-            "free",
-            "discount_04",
-            "discount_038_yimei",
-            "admin_all_models",
             "vip",
             "discount_01",
             "discount_038",
-            "discount_02_003"
+            "admin_all_models",
+            "discount_02_003",
+            "default",
+            "free",
+            "discount_04",
+            "discount_038_yimei"
           ],
           "protocols": [
             "openai"
@@ -3215,13 +3216,13 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
-            "free",
-            "vip",
-            "discount_01",
+            "default",
             "discount_038_yimei",
             "discount_003",
             "discount_02_003",
-            "default",
+            "free",
+            "vip",
+            "discount_01",
             "discount_04",
             "discount_038",
             "admin_all_models"
@@ -3252,9 +3253,9 @@
           "inputPerMTok": 5,
           "outputPerMTok": 25,
           "groups": [
+            "vip",
             "admin_all_models",
-            "discount_01",
-            "vip"
+            "discount_01"
           ],
           "protocols": [
             "openai"
@@ -3268,12 +3269,12 @@
           "inputPerMTok": 0.1,
           "outputPerMTok": 0.5,
           "groups": [
-            "admin_all_models",
-            "discount_02_003",
-            "vip",
             "default",
             "discount_01",
-            "discount_02"
+            "discount_02",
+            "admin_all_models",
+            "discount_02_003",
+            "vip"
           ],
           "protocols": [
             "openai"
@@ -3319,9 +3320,9 @@
           "inputPerMTok": 2,
           "outputPerMTok": 10,
           "groups": [
+            "vip",
             "admin_all_models",
-            "discount_01",
-            "vip"
+            "discount_01"
           ],
           "protocols": [
             "openai"
@@ -3351,14 +3352,14 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "default",
+            "admin_all_models",
             "discount_01",
             "discount_04",
             "discount_02_003",
             "discount_038_yimei",
             "vip",
-            "free",
-            "default",
-            "admin_all_models"
+            "free"
           ],
           "protocols": [
             "openai"
@@ -3372,14 +3373,14 @@
           "inputPerMTok": null,
           "outputPerMTok": null,
           "groups": [
+            "free",
+            "default",
+            "admin_all_models",
             "discount_01",
             "discount_04",
             "discount_02_003",
             "discount_038_yimei",
-            "vip",
-            "free",
-            "default",
-            "admin_all_models"
+            "vip"
           ],
           "protocols": [
             "openai"
@@ -3394,7 +3395,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 856,
+        "ms": 959,
         "attempts": 1
       },
       "mirrors": [
@@ -3411,10 +3412,10 @@
     },
     {
       "id": "supxh",
-      "checkedAt": "2026-12-29T19:57:16.098Z",
+      "checkedAt": "2026-12-30T03:55:14.676Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 925,
+      "latencyMs": 1278,
       "error": null,
       "systemName": null,
       "version": null,
@@ -3438,7 +3439,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1127,
+        "ms": 1397,
         "attempts": 1
       },
       "mirrors": [],
@@ -3450,10 +3451,10 @@
     },
     {
       "id": "api456",
-      "checkedAt": "2026-12-29T19:57:11.212Z",
+      "checkedAt": "2026-12-30T03:55:09.816Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 790,
+      "latencyMs": 1439,
       "error": null,
       "systemName": "可萌云接口",
       "version": "v1.0.0-rc.45-api456.1",
@@ -3490,7 +3491,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1040,
+        "ms": 1189,
         "attempts": 1
       },
       "mirrors": [],
@@ -3502,10 +3503,10 @@
     },
     {
       "id": "matrix",
-      "checkedAt": "2026-12-29T19:57:12.031Z",
+      "checkedAt": "2026-12-30T03:55:10.751Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 996,
+      "latencyMs": 1637,
       "error": null,
       "systemName": null,
       "version": null,
@@ -3529,7 +3530,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1653,
+        "ms": 1927,
         "attempts": 1
       },
       "mirrors": [],
@@ -3541,10 +3542,10 @@
     },
     {
       "id": "aaawinn",
-      "checkedAt": "2026-12-29T19:57:11.444Z",
+      "checkedAt": "2026-12-30T03:55:09.781Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 866,
+      "latencyMs": 1221,
       "error": null,
       "systemName": "Long的AI",
       "version": "v0.0.0",
@@ -3596,7 +3597,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1196,
+        "ms": 1372,
         "attempts": 1
       },
       "mirrors": [],
@@ -3610,10 +3611,10 @@
     },
     {
       "id": "hcnsec",
-      "checkedAt": "2026-12-29T19:57:14.425Z",
+      "checkedAt": "2026-12-30T03:55:17.620Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1609,
+      "latencyMs": 1579,
       "error": null,
       "systemName": "新疆幻城网安科技公益大模型安全网关",
       "version": "v1.0.0-rc.53-hc1",
@@ -3666,7 +3667,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3090,
+        "ms": 8479,
         "attempts": 1
       },
       "mirrors": [],
@@ -3677,12 +3678,12 @@
       "staleFields": []
     },
     {
-      "id": "picode",
-      "checkedAt": null,
+      "id": "omniai",
+      "checkedAt": "2026-12-30T03:55:09.814Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": null,
-      "error": "HTTP 401",
+      "latencyMs": 1156,
+      "error": "HTTP 403",
       "systemName": null,
       "version": null,
       "registerOpen": null,
@@ -3703,52 +3704,13 @@
         "openai": null
       },
       "signup": {
-        "status": 200,
-        "ok": true,
-        "ms": null,
+        "status": 403,
+        "ok": false,
+        "ms": 1470,
         "attempts": 1
       },
       "mirrors": [],
-      "probeBlocked": false,
-      "online": true,
-      "dataStale": false,
-      "staleFrom": null,
-      "staleFields": []
-    },
-    {
-      "id": "picode",
-      "checkedAt": "2026-12-30T03:13:02.140Z",
-      "apiOk": false,
-      "pricingOk": false,
-      "latencyMs": 311,
-      "error": "HTTP 401",
-      "systemName": null,
-      "version": null,
-      "registerOpen": null,
-      "passwordRegister": null,
-      "checkinEnabled": null,
-      "loginMethods": [],
-      "githubMinAccountAgeDays": null,
-      "quotaPerUnit": null,
-      "inviteeBonusUsd": null,
-      "inviterBonusUsd": null,
-      "topupEnabled": null,
-      "services": [],
-      "announcements": [],
-      "models": [],
-      "modelsSource": "login-required",
-      "defaults": {
-        "claude": null,
-        "openai": null
-      },
-      "signup": {
-        "status": 200,
-        "ok": true,
-        "ms": 541,
-        "attempts": 1
-      },
-      "mirrors": [],
-      "probeBlocked": false,
+      "probeBlocked": true,
       "online": true,
       "dataStale": false,
       "staleFrom": null,
