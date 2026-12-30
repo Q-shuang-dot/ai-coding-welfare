@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
   <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
   <img src="https://img.shields.io/badge/Best%20first%20day-%24175-success" alt="Best first day">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--30%2004.45%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2026--12--30%2004.53%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Picode** | 🟢 Online | **$5** | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
+| **Picode** | 🟢 Online | **$5** | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Pure models, 100% · Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering. |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -58,7 +58,7 @@
 | **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
 | **OmniAI** | 🟢 Online | **376 site-USD** | 288 site-USD/day | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a> | — | Invite code from a Telegram bot; check-in pays $10 more each consecutive day |
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-30 04:45 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-30 04:53 UTC`.
 >
 > Services with a code in the "Invite code" column (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
 >
@@ -117,7 +117,7 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 759 ms
+- API latency: 3096 ms
 
 **Mirrors / alternate entry points**
 
@@ -241,7 +241,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 306 ms
+- API latency: 238 ms
 
 **Mirrors / alternate entry points**
 
@@ -352,7 +352,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 > Registration + contact support: $5; students: $15; invite rebate: 3%. Technical bloggers can contact the provider for a 5% rebate + $50 trial.
 
-> 📝 Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
+> 📝 Pure models, 100% · Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
 
 <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Sign%20up-Picode-brightgreen?style=for-the-badge" alt="Sign up for Picode"></a>
 
@@ -372,7 +372,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 76 ms
+- API latency: 84 ms
 
 > This service does not publish a model list; sign in to see available models and their pricing.
 
@@ -460,7 +460,7 @@ curl -s https://api.picode.ai/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 654 ms
+- API latency: 994 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -572,7 +572,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - Panel version: `0.2.30`
 - Open signups: ✅
 - Login methods: Email + password / GitHub / LinuxDO
-- API latency: 795 ms
+- API latency: 921 ms
 
 > The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.
 
@@ -673,7 +673,7 @@ curl -s https://arcabox.org/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 245 ms
+- API latency: 832 ms
 
 **Available models**
 
@@ -966,7 +966,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 310 ms
+- API latency: 2419 ms
 
 **Mirrors / alternate entry points**
 
@@ -1093,7 +1093,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 356 ms
+- API latency: 587 ms
 
 **Mirrors / alternate entry points**
 
@@ -1235,7 +1235,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 278 ms
+- API latency: 1122 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1349,7 +1349,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 285 ms
+- API latency: 1297 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1436,7 +1436,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 729 ms
+- API latency: 1672 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1507,7 +1507,7 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 195 ms
+- API latency: 1422 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1630,7 +1630,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 477 ms
+- API latency: 1687 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1754,8 +1754,8 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-30 04:45 UTC`
-- API latency: 155 ms
+- ℹ️ This probe was blocked by the service WAF (common for GitHub Actions IP ranges; home connections are unaffected). Status and details below come from the last successful snapshot at `2026-12-30 04:53 UTC`
+- API latency: 1371 ms
 
 > The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
 
@@ -1868,7 +1868,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 143 samples covering about 93.3 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 144 samples covering about 93.3 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 
