@@ -961,7 +961,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 54 hours; the info below is a snapshot from `2026-12-27 22:16 UTC`
+- ⚠ No fresh API data for 55 hours; the info below is a snapshot from `2026-12-27 22:16 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅
