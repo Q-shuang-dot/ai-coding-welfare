@@ -46,7 +46,7 @@ function openaiModel(snap, t) {
   return snap?.defaults?.openai ?? t.setup.pickModel;
 }
 
-// GitHub-native HTML keeps paired cards and their full advantages visible without CSS.
+// GitHub-native HTML keeps slim full-width cards and their advantages visible without CSS.
 const tableText = (value) => String(value ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;').replace(/\r?\n/g, ' ');
@@ -57,12 +57,13 @@ function overviewRemarks(copy, lang) {
   const parts = String(text).split(/[；;]\s*|\s+·\s+|\r?\n/).map((part) => part.trim()).filter(Boolean);
   const emphasize = (part) => tableText(part).replace(/(\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%)/g, '<strong>$1</strong>');
   if (parts.length <= 1) return `<p>${emphasize(parts[0] ?? '—')}</p>`;
-  return `<p><strong>${tableText(parts[0])}</strong><br>${parts.slice(1).map(emphasize).join(lang === DEFAULT_LANG ? '；' : '; ')}</p>`;
+  const separator = lang === DEFAULT_LANG ? '；' : '; ';
+  return `<p><strong>${tableText(parts[0])}</strong>${separator}${parts.slice(1).map(emphasize).join(separator)}</p>`;
 }
 
 function overviewCards(sites, liveById, lang) {
   const t = pack(lang).table;
-  const cards = sites.map((s) => {
+  return sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const copy = siteCopy(s, lang);
     const plan = creditPlan(s, l);
@@ -90,18 +91,17 @@ function overviewCards(sites, liveById, lang) {
     const service = `${tableText(copy.name)}${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} <sub>${state}</sub>`;
     const credits = `${t.firstDayLabel} ${first}${checkin !== '—' && checkin !== t.checkinNo ? ` · <sub>${t.dailyLabel} ${tableText(checkin)}</sub>` : ''}`;
     return [
-      '<td width="5000" valign="top">',
-      `<p><strong>${service}</strong><br>${credits}</p>`,
+      '<table width="100%">',
+      '<tbody><tr>',
+      '<td width="10000" valign="top">',
+      `<p><strong>${service}</strong> · ${credits}</p>`,
       overviewRemarks(copy, lang),
       `<p><strong>${cta}</strong> · <a href="#site-${s.id}">${tableText(t.cardDetails)}</a>${s.inviteCode ? ` · ${t.headers[8]}: <code>${tableText(s.inviteCode)}</code>` : ''}</p>`,
       '</td>',
-    ].filter((line) => line !== null).join('\n');
-  });
-  const pairs = [];
-  for (let i = 0; i < cards.length; i += 2) {
-    pairs.push(['<tr>', cards[i], cards[i + 1] ?? '<td width="5000"></td>', '</tr>'].join('\n'));
-  }
-  return ['<table width="100%">', '<tbody>', ...pairs, '</tbody>', '</table>'].join('\n');
+      '</tr></tbody>',
+      '</table>',
+    ].join('\n');
+  }).join('\n\n');
 }
 
 function modelTable(snap, lang, unit = DEFAULT_UNIT) {

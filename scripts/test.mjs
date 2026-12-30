@@ -1172,7 +1172,8 @@ test('紧凑卡片合并平台福利与入口，邀请码直接可见', () => {
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
   assert.match(table, /<strong>Demo 站/);
   assert.equal((table.match(/<tr>/g) ?? []).length, 1);
-  assert.equal((table.match(/<td /g) ?? []).length, 2);
+  assert.equal((table.match(/<td /g) ?? []).length, 1);
+  assert.match(table, /<\/sub><\/strong> · 首日福利/, '站名、状态和额度在同一段自然换行');
   assert.match(table, /<a href="#site-demo">领取与配置<\/a>/);
   assert.match(table, /<sub>🟢 在线<\/sub>/);
   assert.doesNotMatch(table, /Anthropic \+ OpenAI/);
@@ -1190,10 +1191,10 @@ test('优势保留完整条件，次要优势自然换行且 HTML 正确转义',
   for (const phrase of ['官方同步上新', '模型纯血', '<strong>100%</strong>', '<strong>3%</strong>', '<strong>5%</strong> + <strong>$50</strong> 试用', '加群解锁 | 额外福利', '&lt;注意条件&gt;']) {
     assert.ok(overview.includes(phrase), '速览遗漏了优势或条件：' + phrase);
   }
-  assert.match(overview, /<p><strong>官方同步上新<\/strong><br>模型纯血/);
+  assert.match(overview, /<p><strong>官方同步上新<\/strong>；模型纯血/);
   assert.doesNotMatch(overview, /<ul>/, '优势连贯展示，减少逐项列表高度');
   assert.doesNotMatch(overview, /<br>•/);
-  assert.equal((overview.match(/<td /g) ?? []).length, 2);
+  assert.equal((overview.match(/<td /g) ?? []).length, 1);
   assert.match(md, /📝 官方同步上新；模型纯血100%/, '详情继续保留原文');
 });
 
@@ -1202,11 +1203,11 @@ test('未提供备注或副标题时保留卡片占位，不重复展示无签�
   const md = renderReadme({ meta: META, sites: [{ ...SITE, remarks: null, subtitle: null }], live, groups: [], history: HIST });
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
   assert.match(table, /<p>—<\/p>/);
-  assert.equal((table.match(/<td /g) ?? []).length, 2);
+  assert.equal((table.match(/<td /g) ?? []).length, 1);
   assert.doesNotMatch(table, /无签到/);
 });
 
-test('README 每行两张卡片展示完整优势，保留投稿且站点详情默认折叠', () => {
+test('README 单列薄卡片展示完整优势，保留投稿且站点详情默认折叠', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true }, { id: 'demo2', online: true }] };
   const first = { ...SITE, recommended: true, inviteCode: 'abc' };
   const second = { ...SITE, id: 'demo2', name: 'Demo Two', recommended: false, inviteCode: 'def' };
@@ -1224,14 +1225,14 @@ test('README 每行两张卡片展示完整优势，保留投稿且站点详情�
   assert.match(beforeTable, /href="#getting-started"/);
   assert.match(beforeTable, /href="#contributing"/);
   const cards = md.split('<details>')[0].match(/<table[^>]*>[\s\S]*?<\/table>/g);
-  assert.equal(cards.length, 1, '所有卡片使用一致的两列宽度');
+  assert.equal(cards.length, 3, '每个平台独占一张薄卡片');
   for (const card of cards) {
-    assert.equal((card.match(/<tr>/g) ?? []).length, 2);
-    assert.equal((card.match(/<td /g) ?? []).length, 4);
-    assert.match(card, /Demo 站[\s\S]*Demo Two[\s\S]*<\/tr>\n<tr>[\s\S]*Demo Three/);
-    assert.match(card, /<td width="5000"><\/td>/, '奇数个平台最后保留空位');
+    assert.equal((card.match(/<tr>/g) ?? []).length, 1);
+    assert.equal((card.match(/<td /g) ?? []).length, 1);
+    assert.doesNotMatch(card, /<br>|<h3>|<ul>/, '合并分区，内容自然换行');
     assert.equal((card.match(/<table/g) ?? []).length, 1, '卡片不能互相嵌套');
   }
+  for (const [index, name] of ['Demo 站', 'Demo Two', 'Demo Three'].entries()) assert.ok(cards[index].includes(name), '保留平台顺序');
   assert.match(md, /<details><summary><b>🟢 Demo 站/);
   assert.match(md, /<details><summary><b>🟢 Demo Two/);
   assert.doesNotMatch(md, /<details open><summary><b>🟢/);
@@ -1406,13 +1407,13 @@ test('面板登录方式枚举在英文版翻成英文，未知值原样保留�
   assert.match(zh, /登录方式：账号密码 \/ GitHub \/ Passkey/);
 });
 
-test('英文版卡片同样并排展示，领取入口和邀请码完整', () => {
+test('英文版同样使用单列薄卡片，领取入口和邀请码完整', () => {
   const open = { generatedAt: iso(0), sites: [{ ...FIXED_SNAP, id: 'demo2', registerOpen: true }] };
   const coded = { ...EN_SITE, inviteCode: 'abcd' };
   const md = renderEn([coded], open);
   const table = md.match(/<table[^>]*>[\s\S]*?<\/table>/)[0];
   assert.equal((table.match(/<tr>/g) ?? []).length, 1);
-  assert.equal((table.match(/<td /g) ?? []).length, 2);
+  assert.equal((table.match(/<td /g) ?? []).length, 1);
   assert.match(table, /<strong>Demo Site/);
   assert.match(table, /Claim &amp; configure/);
   assert.match(table, /<code>abcd<\/code>/);

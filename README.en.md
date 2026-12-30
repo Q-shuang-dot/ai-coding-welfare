@@ -33,92 +33,143 @@
 > The cards below list third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.
 
 <table width="100%">
-<tbody>
-<tr>
-<td width="5000" valign="top">
-<p><strong>DoCode <sub>🟢 Online</sub></strong><br>First-day credits: <strong>300 site-USD</strong></p>
-<p><strong>New API relay</strong><br>50 site-dollars on signup, 250 more with invite code 1Qof, 300 on day one — both Claude and GPT on the shelf</p>
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>DoCode <sub>🟢 Online</sub></strong> · First-day credits: <strong>300 site-USD</strong></p>
+<p><strong>New API relay</strong>; 50 site-dollars on signup, 250 more with invite code 1Qof, 300 on day one — both Claude and GPT on the shelf</p>
 <p><strong><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-docode">Claim &amp; configure</a> · Invite code: <code>1Qof</code></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>AgentRouter 🔥 <sub>🟢 Online</sub></strong><br>First-day credits: <strong>$175</strong> · <sub>Daily: $25/day</sub></p>
-<p><strong>AI coding community service</strong><br>credit on signup, daily check-in keeps it alive</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>AgentRouter 🔥 <sub>🟢 Online</sub></strong> · First-day credits: <strong>$175</strong> · <sub>Daily: $25/day</sub></p>
+<p><strong>AI coding community service</strong>; credit on signup, daily check-in keeps it alive</p>
 <p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-agentrouter">Claim &amp; configure</a></p>
 </td>
-</tr>
-<tr>
-<td width="5000" valign="top">
-<p><strong>Picode <sub>🟢 Online</sub></strong><br>First-day credits: <strong>$5</strong></p>
-<p><strong>Latest models available in sync with official Claude and OpenAI releases</strong><br>Pure models, <strong>100%</strong>; Registration + adding support: <strong>$5</strong>; Students: <strong>$15</strong>; Invite rebate <strong>3%</strong>; Technical blogger cooperation: <strong>5%</strong> + <strong>$50</strong> trial (verify terms)</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>Picode <sub>🟢 Online</sub></strong> · First-day credits: <strong>$5</strong></p>
+<p><strong>Latest models available in sync with official Claude and OpenAI releases</strong>; Pure models, <strong>100%</strong>; Registration + adding support: <strong>$5</strong>; Students: <strong>$15</strong>; Invite rebate <strong>3%</strong>; Technical blogger cooperation: <strong>5%</strong> + <strong>$50</strong> trial (verify terms)</p>
 <p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-picode">Claim &amp; configure</a> · Invite code: <code>4726dd7d</code></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>Redapi <sub>🟢 Online</sub></strong><br>First-day credits: <strong>$50</strong></p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>Redapi <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong></p>
 <p>Join QQ group 894796942 and bind your account for <strong>$50</strong></p>
 <p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-redapi">Claim &amp; configure</a></p>
 </td>
-</tr>
-<tr>
-<td width="5000" valign="top">
-<p><strong>ArcaBox <sub>🟢 Online</sub></strong><br>First-day credits: Check the dashboard</p>
-<p><strong>ArcaBox quota is not publicly disclosed</strong><br>confirm it on the provider’s site before registering.</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>ArcaBox <sub>🟢 Online</sub></strong> · First-day credits: Check the dashboard</p>
+<p><strong>ArcaBox quota is not publicly disclosed</strong>; confirm it on the provider’s site before registering.</p>
 <p><strong><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-arcabox">Claim &amp; configure</a></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>Panda API 💳 <sub>🟢 Online</sub></strong><br>First-day credits: <strong>200 credit</strong></p>
-<p><strong>New API paid relay</strong><br>100 credit on signup and 100 more through this page's invite, with 151 models (Claude Opus 4.6–5 / GPT-6 / Gemini 3.x) mixing per-token and per-call billing</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>Panda API 💳 <sub>🟢 Online</sub></strong> · First-day credits: <strong>200 credit</strong></p>
+<p><strong>New API paid relay</strong>; 100 credit on signup and 100 more through this page's invite, with 151 models (Claude Opus 4.6–5 / GPT-6 / Gemini 3.x) mixing per-token and per-call billing</p>
 <p><strong><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-api520">Claim &amp; configure</a></p>
 </td>
-</tr>
-<tr>
-<td width="5000" valign="top">
-<p><strong>哈吉米 API <sub>🟢 Online</sub></strong><br>First-day credits: <strong>$2</strong></p>
-<p><strong>Top-up rate ¥1=$1</strong><br><strong>$1</strong> on signup + <strong>$1</strong> for joining QQ group 301531092</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>哈吉米 API <sub>🟢 Online</sub></strong> · First-day credits: <strong>$2</strong></p>
+<p><strong>Top-up rate ¥1=$1</strong>; <strong>$1</strong> on signup + <strong>$1</strong> for joining QQ group 301531092</p>
 <p><strong><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-hajimi">Claim &amp; configure</a></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>大汉 API <sub>🟢 Online</sub></strong><br>First-day credits: Posted on site · <sub>Daily: Daily check-in</sub></p>
-<p><strong>New API community service</strong><br>email signup plus a daily check-in to keep credit flowing, with both Anthropic and OpenAI routes mounted; the model list only appears after you log in</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>大汉 API <sub>🟢 Online</sub></strong> · First-day credits: Posted on site · <sub>Daily: Daily check-in</sub></p>
+<p><strong>New API community service</strong>; email signup plus a daily check-in to keep credit flowing, with both Anthropic and OpenAI routes mounted; the model list only appears after you log in</p>
 <p><strong><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-dahanxingbang">Claim &amp; configure</a></p>
 </td>
-</tr>
-<tr>
-<td width="5000" valign="top">
-<p><strong>ShawnAI <sub>🟢 Online</sub></strong><br>First-day credits: <strong>≈14000 pts</strong> · <sub>Daily: ≈2000 pts/day</sub></p>
-<p><strong>Free LLM API</strong><br>5000 credit on signup, 1000–3000 per daily check-in, 2000 each for inviter and invitee</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>ShawnAI <sub>🟢 Online</sub></strong> · First-day credits: <strong>≈14000 pts</strong> · <sub>Daily: ≈2000 pts/day</sub></p>
+<p><strong>Free LLM API</strong>; 5000 credit on signup, 1000–3000 per daily check-in, 2000 each for inviter and invitee</p>
 <p><strong><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-supxh">Claim &amp; configure</a> · Invite code: <code>MVU8GX</code></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>api456.me <sub>🟢 Online</sub></strong><br>First-day credits: <strong>$50</strong> · <sub>Daily: $10/day</sub></p>
-<p><strong>New API relay</strong><br><strong>$20</strong> on signup, daily check-in, OpenAI protocol support</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>api456.me <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Daily: $10/day</sub></p>
+<p><strong>New API relay</strong>; <strong>$20</strong> on signup, daily check-in, OpenAI protocol support</p>
 <p><strong><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-api456">Claim &amp; configure</a> · Invite code: <code>zmza</code></p>
 </td>
-</tr>
-<tr>
-<td width="5000" valign="top">
-<p><strong>Matrix <sub>🟢 Online</sub></strong><br>First-day credits: <strong>2600 pts</strong></p>
-<p><strong>Unified API gateway + open-source app store</strong><br>600 credit on invite signup, 2000 more for ID verification</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>Matrix <sub>🟢 Online</sub></strong> · First-day credits: <strong>2600 pts</strong></p>
+<p><strong>Unified API gateway + open-source app store</strong>; 600 credit on invite signup, 2000 more for ID verification</p>
 <p><strong><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-matrix">Claim &amp; configure</a></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>Long's AI <sub>🟢 Online</sub></strong><br>First-day credits: Free</p>
-<p><strong>New API relay</strong><br>the free-tier group costs nothing, GitHub accounts must be 120 days old, and GPT models go over the Anthropic protocol</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>Long's AI <sub>🟢 Online</sub></strong> · First-day credits: Free</p>
+<p><strong>New API relay</strong>; the free-tier group costs nothing, GitHub accounts must be 120 days old, and GPT models go over the Anthropic protocol</p>
 <p><strong><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a></strong> · <a href="#site-aaawinn">Claim &amp; configure</a> · Invite code: <code>ijFL</code></p>
 </td>
-</tr>
-<tr>
-<td width="5000" valign="top">
-<p><strong>Xinjiang Huancheng Security <sub>🟢 Online</sub></strong><br>First-day credits: <strong>30000 site-USD</strong> · <sub>Daily: Daily check-in</sub></p>
-<p><strong>New API community gateway</strong><br>system name &quot;Xinjiang Huancheng Network Security Technology Community LLM Security Gateway&quot;; check-in + tasks + invites all earn credit, 30000 site-dollars on signup, and the free group has models priced at zero per call</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>Xinjiang Huancheng Security <sub>🟢 Online</sub></strong> · First-day credits: <strong>30000 site-USD</strong> · <sub>Daily: Daily check-in</sub></p>
+<p><strong>New API community gateway</strong>; system name &quot;Xinjiang Huancheng Network Security Technology Community LLM Security Gateway&quot;; check-in + tasks + invites all earn credit, 30000 site-dollars on signup, and the free group has models priced at zero per call</p>
 <p><strong><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-hcnsec">Claim &amp; configure</a> · Invite code: <code>3J8z</code></p>
 </td>
-<td width="5000" valign="top">
-<p><strong>OmniAI <sub>🟢 Online</sub></strong><br>First-day credits: <strong>376 site-USD</strong> · <sub>Daily: 288 site-USD/day</sub></p>
-<p><strong>Invite code from a Telegram bot</strong><br>check-in pays <strong>$10</strong> more each consecutive day</p>
+</tr></tbody>
+</table>
+
+<table width="100%">
+<tbody><tr>
+<td width="10000" valign="top">
+<p><strong>OmniAI <sub>🟢 Online</sub></strong> · First-day credits: <strong>376 site-USD</strong> · <sub>Daily: 288 site-USD/day</sub></p>
+<p><strong>Invite code from a Telegram bot</strong>; check-in pays <strong>$10</strong> more each consecutive day</p>
 <p><strong><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-omniai">Claim &amp; configure</a></p>
 </td>
-</tr>
-</tbody>
+</tr></tbody>
 </table>
 
 💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
