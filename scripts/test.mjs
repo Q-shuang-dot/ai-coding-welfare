@@ -1165,55 +1165,60 @@ test('停注的站不参与「最耐用」排序，README 里额度划掉、状�
   assert.match(md, /已停注 · 仍可打开/);
   assert.doesNotMatch(md, /全注册一遍/, '没有还收人的站时不该给合计');
 });
-test('邀请码要手填的站才出「邀请码」列，且写清 — 不等于没有邀请额度', () => {
+test('四列速览合并福利与状态，邀请码直接显示在优势栏', () => {
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
-  const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
-  assert.doesNotMatch(plain, /\| 邀请码 \|/, '没有站需要手填时不该多出一个空列');
-
-  const coded = { ...SITE, inviteCode: 'zMRe' };
+  const coded = { ...SITE, inviteCode: 'zMRe', credits: { signup: 100, invite: 20, dailyCheckin: 10 } };
   const md = renderReadme({ meta: META, sites: [coded], live, groups: [], history: HIST });
-  assert.match(md, /\| 注册 \| 邀请码 \| 备注 \|/, '邀请码列在注册之后、备注之前');
-  assert.match(md, /`zMRe` \|/);
+  const [head, sep, row] = md.split('\n').filter((line) => line.startsWith('| ')).slice(0, 3);
+  assert.equal(head, '| 平台 | 福利额度 | 优势与活动 | 入口 |');
+  for (const line of [head, sep, row]) assert.equal(line.split('|').length, 6);
+  assert.match(row, /\[Demo 站\]\(#site-demo\)/);
+  assert.match(row, /🟢 在线<br>Anthropic \+ OpenAI/);
+  assert.match(row, /首日 \*\*\$130\*\*<br>日常 \$10\/天/);
+  assert.match(row, /邀请码: .zMRe./);
   assert.match(md, /自己填 \/ 补录\*\*/);
-  // 表头、分隔行、数据行的列数必须一致，否则 GitHub 上整张表会散架
-  const [head, sep, row] = md.split('\n').filter((l) => l.startsWith('| ')).slice(0, 3);
-  const cols = (l) => l.split('|').length;
-  assert.equal(cols(head), cols(sep));
-  assert.equal(cols(head), cols(row));
+  assert.doesNotMatch(head, /邀请码/);
 });
-test('备注是速查表最后一列，同时正文折叠块里仍有一份；竖线要转义不能撑散表格', () => {
-  const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
-  const plain = renderReadme({ meta: META, sites: [SITE], live, groups: [], history: HIST });
-  assert.match(plain, /\| 注册 \| 备注 \|/, '没有邀请码列时，备注接在注册列后面');
-  assert.match(plain, /\| — \|$/m, '站点没写备注也要占一格，不能少一列');
 
-  const noted = { ...SITE, remarks: '加群解锁 | 额外福利' };
+test('优势按短行展示且不截断，竖线和 HTML 不会破坏速览表', () => {
+  const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true }] };
+  const noted = { ...SITE, remarks: '官方同步上新；模型纯血100%；邀请返利 3%；博主返利 5% + $50 试用；加群解锁 | 额外福利；<注意条件>' };
   const md = renderReadme({ meta: META, sites: [noted], live, groups: [], history: HIST });
-  assert.match(md, /\| 备注 \|/, '备注列在表头最后一格');
-  assert.match(md, /加群解锁 \\\| 额外福利 \|/, '表格里的竖线必须转义，否则整行被拆成多列');
-  assert.match(md, /📝 加群解锁 \| 额外福利/, '备注在详情里仍按原文出现');
-  const [head, sep, row] = md.split('\n').filter((l) => l.startsWith('| ')).slice(0, 3);
-  // 转义过的 \| 属于单元格内容，不算分隔符——先替换掉再数，否则带竖线的备注会被误判多一列
-  const cols = (l) => l.replace(/\\\|/g, '~').split('|').length;
+  const overview = md.split('<details>')[0];
+  for (const phrase of ['官方同步上新', '模型纯血', '**100%**', '**3%**', '**5%** + **$50** 试用', '加群解锁 \\| 额外福利', '&lt;注意条件&gt;']) {
+    assert.ok(overview.includes(phrase), '速览遗漏了优势或条件：' + phrase);
+  }
+  assert.match(overview, /<br>•/);
+  const [head, sep, row] = overview.split('\n').filter((line) => line.startsWith('| ')).slice(0, 3);
+  const cols = (line) => line.replace(/\\\|/g, '~').split('|').length;
   assert.equal(cols(head), cols(sep));
   assert.equal(cols(head), cols(row));
+  assert.match(md, /📝 官方同步上新；模型纯血100%/, '详情继续保留原文');
 });
-test('README 首屏：速查表（含备注列）、站点详情默认折叠', () => {
-  const live = {
-    generatedAt: iso(0),
-    sites: [
-      { id: 'demo', online: true, registerOpen: true },
-      { id: 'demo2', online: true, registerOpen: true },
-    ],
-  };
+
+test('缺少备注时使用副标题，未提供文案时保持四列表格完整', () => {
+  const md = renderReadme({ meta: META, sites: [{ ...SITE, remarks: null, subtitle: null }], live: LIVE, groups: [], history: HIST });
+  const row = md.split('\n').filter((line) => line.startsWith('| '))[2];
+  assert.match(row, /\| — \|/);
+  assert.equal(row.split('|').length, 6);
+});
+
+test('README 首屏展示完整优势，注册集中到表格且所有站点详情默认折叠', () => {
+  const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true }, { id: 'demo2', online: true }] };
   const first = { ...SITE, recommended: true, inviteCode: 'abc' };
   const second = { ...SITE, id: 'demo2', name: 'Demo Two', recommended: false, inviteCode: 'def' };
   const md = renderReadme({ meta: META, sites: [first, second], live, groups: [], history: HIST });
-  assert.doesNotMatch(md, /30 秒选站/, '选站推荐块已从 README 移除');
-  assert.match(md, /\| 站点 \| 状态 \| 首日可得 \| 之后每天 \| 兼容协议 \| 注册 \| 邀请码 \| 备注 \|/);
-  assert.match(md, /<details open><summary><b>🟢 Demo 站/);
+  const beforeTable = md.split('| 平台 |')[0];
+  assert.doesNotMatch(beforeTable, /demo\.test\/register|免费推广位/, '首屏没有重复注册墙或投稿广告');
+  assert.match(beforeTable, /href="#platforms"/);
+  assert.match(beforeTable, /href="#platform-details"/);
+  assert.match(beforeTable, /href="#getting-started"/);
+  assert.match(beforeTable, /href="#contributing"/);
+  assert.match(md, /<details><summary><b>🟢 Demo 站/);
   assert.match(md, /<details><summary><b>🟢 Demo Two/);
-  assert.doesNotMatch(md, /### 🟢 Demo 站/, '站点标题已改成 summary，避免详情里再重复一遍');
+  assert.doesNotMatch(md, /<details open><summary><b>🟢/);
+  assert.ok(md.indexOf('<a id="getting-started">') > md.indexOf('<a id="site-demo2">'));
+  assert.ok(md.indexOf('<a id="contributing">') > md.indexOf('<a id="getting-started">'));
 });
 
 test('交流群：群号从 meta.community 来，不写死；README 放文末且不推入群', () => {
@@ -1288,7 +1293,7 @@ test('语言切换条在整页第一行，用 kbd 做成 tab 样式，当前语�
 
 test('英文版的章节标题、表格表头、FAQ、免责声明全部是英文', () => {
   const md = renderEn();
-  for (const en of ['## 🚀 Get started in a minute', '**Why sign up**', '**Signup requirements**', '**⚠️ Read before use**', '| Service | Status | First day |', '❓ FAQ', '⚠️ Disclaimer', '🤝 Suggest a new service']) {
+  for (const en of ['## Platform overview', '**Why sign up**', '**Signup requirements**', '**⚠️ Read before use**', '| Service | Credits | Advantages & promotions | Sign up |', '❓ FAQ', '⚠️ Disclaimer', '🤝 Suggest a new service']) {
     assert.ok(md.includes(en), `缺少英文段落：${en}`);
   }
   // 模板里的中文一个都不该漏到英文版里（站点名等数据不算，这里只看结构词）
@@ -1383,7 +1388,7 @@ test('英文版的表格列数与中文版一致，别在 GitHub 上散架', () 
   const cols = (l) => l.split('|').length;
   assert.equal(cols(head), cols(sep));
   assert.equal(cols(head), cols(row));
-  assert.match(head, /\| Sign up \| Invite code \|/);
+  assert.equal(head, '| Service | Credits | Advantages & promotions | Sign up |');
 });
 
 test('英文版停注站点照样划掉额度、按钮降级', () => {
@@ -1494,7 +1499,7 @@ test('付费站带 💳 和图例，别把试用额度冒充白嫖', () => {
   const paid = { ...SITE, paid: true };
   const live = { generatedAt: iso(0), sites: [{ id: 'demo', online: true, registerOpen: true }] };
   const md = renderReadme({ meta: META, sites: [paid], live, groups: [], history: HIST });
-  assert.match(md, /\*\*Demo 站\*\*[^|]*💳/, '表里的站名要带付费标记');
+  assert.match(md, /\*\*\[Demo 站\]\(#site-demo\)\*\*[^|]*💳/, '表里的站名要带付费标记');
   assert.match(md, /💳 = 付费站/, '标记要有图例解释');
   const page = renderSitePage({ meta: META, site: paid, snap: FIXED_SNAP, live, css: '', history: HIST });
   assert.match(page, /这是付费站/, '详情页要把「用完要充值」说清楚');

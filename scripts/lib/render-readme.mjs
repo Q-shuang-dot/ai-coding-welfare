@@ -46,11 +46,26 @@ function openaiModel(snap, t) {
   return snap?.defaults?.openai ?? t.setup.pickModel;
 }
 
+// Keep every advantage and condition; only split clauses into readable lines.
+const tableText = (value) => String(value ?? '')
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+
+function overviewRemarks(copy) {
+  const text = copy.remarks ?? copy.subtitle;
+  if (!text) return '—';
+  const parts = String(text).split(/[；;]\s*|\s+·\s+|\r?\n/).map((part) => part.trim()).filter(Boolean);
+  return parts.map((part, index) => {
+    const safe = tableText(part);
+    const emphasis = index === 0 && parts.length > 1
+      ? '**' + safe + '**'
+      : safe.replace(/(\$\d+(?:\.\d+)?|\d+(?:\.\d+)?%)/g, '**$1**');
+    return (parts.length > 1 ? '• ' : '') + emphasis;
+  }).join('<br>');
+}
+
 function overviewTable(sites, liveById, lang) {
   const t = pack(lang).table;
-  // 多数站的邀请额度是邀请链接自己带的，用户不用手打；只有个别站（DoCode）注册表单里
-  // 有一栏「邀请码」要自己填，漏填就只拿注册额度。没有任何站需要手填时不出这一列。
-  const hasCode = sites.some((s) => s.inviteCode);
   const rows = sites.map((s) => {
     const l = liveById.get(s.id) ?? {};
     const copy = siteCopy(s, lang);
@@ -80,21 +95,14 @@ function overviewTable(sites, liveById, lang) {
         : route.state === 'oauth'
           ? ext(t.ctaOauth(route.oauth[0]), s.signupUrl)
           : ext(t.ctaRegister, s.signupUrl);
-    const code = s.inviteCode ? ` \`${s.inviteCode}\` |` : ' — |';
-    // 备注列固定在最后：写「怎么领、坑在哪」，比额度数字稳定得多；竖线要转义，否则会把表格拆列
-    // 走 copy.remarks 而不是 s.remarks：英文版要用 en.remarks，不能把中文明文塞进去
-    const remark = copy.remarks ? String(copy.remarks).replace(/\|/g, '\\|') : '—';
-    // 额度构成 / 模型仍在下面的折叠详情里，只把备注提到表上
-    return (
-      `| **${copy.name}**${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''} | ${state} | ${first} | ${checkin} | ${proto} | ${cta} |` +
-      (hasCode ? code : '') +
-      ` ${remark} |`
-    );
+    const service = `**[${tableText(copy.name)}](#site-${s.id})**${s.recommended ? ' 🔥' : ''}${s.paid ? ' 💳' : ''}<br>${state}<br>${tableText(proto)}`;
+    const credits = `${t.firstDayLabel} ${first}${checkin !== '—' ? `<br>${t.dailyLabel} ${checkin}` : ''}`;
+    const code = s.inviteCode ? `<br>${t.headers[8]}: \`${tableText(s.inviteCode)}\`` : '';
+    return `| ${service} | ${credits} | ${overviewRemarks(copy)}${code} | ${cta} |`;
   });
-  const headers = [t.headers[0], t.headers[1], t.headers[2], t.headers[4], t.headers[5], t.headers[7], ...(hasCode ? [t.headers[8]] : []), t.remarks];
   return [
-    `| ${headers.join(' | ')} |`,
-    `| :-- | :--: | :--: | :--: | :--: | :--: |${hasCode ? ' :--: |' : ''} :-- |`,
+    `| ${t.overviewHeaders.join(' | ')} |`,
+    '| :-- | :-- | :-- | :--: |',
     ...rows,
   ].join('\n');
 }
@@ -173,7 +181,6 @@ function siteSection(site, snap, lang, meta) {
   const plan = creditPlan(site, snap);
   const models = modelTable(snap, lang, plan.unit);
   const title = `${snap?.online ? '🟢' : '🔴'} ${copy.name}${site.recommended ? ' 🔥' : ''}${site.paid ? ' 💳' : ''}`;
-  const open = site.recommended ? ' open' : '';
   const mirror = (site.mirrors ?? [])
     .map((m) => `- ${mirrorLabel(m, lang)}${t.mirrorSep}<${m.homeUrl}> · ${ext(t.mirrorSignup, m.signupUrl)}`)
     .join('\n');
@@ -239,7 +246,7 @@ function siteSection(site, snap, lang, meta) {
   }
   return [
     `<a id="site-${site.id}"></a>`,
-    `<details${open}><summary><b>${title}</b></summary>`,
+    `<details><summary><b>${title}</b></summary>`,
     '',
     parts.join('\n'),
     '',
@@ -353,7 +360,7 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
   const closedSites = welfare.filter((s) => !acceptsNew(byId.get(s.id)));
   const plans = openSites.map((s) => creditPlan(s, byId.get(s.id)));
   // 合计只算美元站：积分与美元没有公开换算，混着加就是编数字（详见 lib/credits.mjs）
-  const { count: usdCount, best, total, resetting, others } = usdTotals(plans);
+  const { count: usdCount, total, resetting, others } = usdTotals(plans);
   const codeSites = welfare.filter((s) => s.inviteCode);
   // 付费中转：有赠送额度所以收，但必须在表里认账，不能靠读者自己点进去才发现要充值
   const paidSites = welfare.filter((s) => s.paid);
@@ -378,22 +385,14 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
     badge(t.badges.sites(welfare.length)),
     badge(t.badges.online(onlineCount, welfare.length, onlineCount === welfare.length)),
     closedSites.length ? badge(t.badges.open(openSites.length, welfare.length)) : null,
-    best > 0 ? badge(t.badges.best(best)) : null,
     badge(t.badges.updated(fmtDate(live?.generatedAt, lang).replace(/:/g, '.'))),
     '</p>',
     '',
     '<p align="center">',
-    welfare.map((s) => `  <a href="${s.signupUrl}"><b>${nameOf(s)} ${t.table.signupSuffix}</b></a>`).join(' ·\n'),
+    t.hero.navigation.map(([id, label]) => `  <a href="#${id}">${label}</a>`).join(' ·\n'),
     '</p>',
     '',
-    '---',
-    '',
-    '> [!TIP]',
-    `> **${t.contribute.tipTitle(meta.repoUrl)}**`,
-    '>',
-    `> ${t.contribute.tipBody(meta.repoUrl)}`,
-    '>',
-    `> **[${t.contribute.tipLink}](${meta.repoUrl}/issues)**`,
+    '<a id="platforms"></a>',
     '',
     `## ${t.hero.quickTitle}`,
     '',
@@ -401,9 +400,14 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
     '',
     overviewTable(welfare, byId, lang),
     '',
+    paidSites.length ? t.callouts.paid : null,
+    staleCount > 0 ? t.callouts.stale(staleCount) : null,
+    '',
+    `<details><summary>${t.hero.creditNotes}</summary>`,
+    '',
     t.callouts.firstDay(fmtDate(live?.generatedAt, lang)),
     codeSites.length ? '>' : null,
-    // 「—」不等于没有邀请额度，只是不用手打；这一句不写清楚，读者会以为那些站白嫖不到邀请额度
+    // 邀请码随平台展示，详细解释手填规则，避免漏领邀请额度。
     codeSites.length
       ? t.callouts.inviteCode(codeSites.map((s) => `${nameOf(s)} \`${s.inviteCode}\``).join(sep))
       : null,
@@ -411,30 +415,16 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
     total > 0 ? t.callouts.totals(scope, total, resetting, extra) : null,
     closedSites.length ? '>' : null,
     closedSites.length ? t.callouts.closed(closedSites.map((s) => `**${nameOf(s)}**`).join(sep), pages) : null,
-    staleCount > 0 ? '>' : null,
-    staleCount > 0 ? t.callouts.stale(staleCount) : null,
-    paidSites.length ? '>' : null,
-    paidSites.length ? t.callouts.paid : null,
     '',
-    t.quickstart.lead,
-    '',
-    `1. ${t.quickstart.steps[0]}`,
-    `2. ${t.quickstart.steps[1]}`,
-    `3. ${t.quickstart.steps[2]}`,
-    '',
-    `${F}bash`,
-    t.quickstart.bashComment,
-    'bash scripts/quickstart.sh',
-    F,
-    '',
-    `${F}powershell`,
-    t.quickstart.psComment,
-    'powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1',
-    F,
+    '</details>',
     '',
     '---',
     '',
+    '<a id="platform-details"></a>',
+    '',
     `## ${t.section.details}`,
+    '',
+    t.hero.detailsNote,
     '',
   ];
 
@@ -442,12 +432,25 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
   return [
     head.filter((l) => l !== null).join('\n'),
     body,
+    quickstartBlock(lang),
     archiveBlock({ archived, lang }),
     changesBlock({ groups, history, pages, lang }),
     tail(meta, sites, live, lang),
   ]
     .filter(Boolean)
     .join('\n\n');
+}
+
+function quickstartBlock(lang) {
+  const t = pack(lang).quickstart;
+  return [
+    '---', '', '<a id="getting-started"></a>', '', `## ${t.title}`, '', t.lead, '',
+    ...t.steps.map((step, i) => `${i + 1}. ${step}`), '',
+    `<details><summary>${t.scriptsTitle}</summary>`, '',
+    `${F}bash`, t.bashComment, 'bash scripts/quickstart.sh', F, '',
+    `${F}powershell`, t.psComment, 'powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1', F, '',
+    '</details>',
+  ].join('\n');
 }
 
 /**
@@ -501,7 +504,7 @@ function tail(meta, sites, live, lang) {
   return [
     '---',
     '',
-    `## ${t.filesTitle}`,
+    `<details><summary><b>${t.filesTitle}</b></summary>`,
     '',
     `| ${t.filesHeaders[0]} | ${t.filesHeaders[1]} |`,
     '| :-- | :-- |',
@@ -517,9 +520,13 @@ function tail(meta, sites, live, lang) {
     `npm run check     ${t.runComments[4]}`,
     F,
     '',
+    '</details>',
+    '',
     `## ${faq.title}`,
     '',
     ...faq.items.flatMap(([q, a]) => [`<details><summary><b>${q}</b></summary>`, '', a, '', '</details>', '']),
+    '<a id="contributing"></a>',
+    '',
     `## ${contribute.title}`,
     '',
     contribute.intro,

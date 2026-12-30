@@ -7,86 +7,59 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
   <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen" alt="在线">
-  <img src="https://img.shields.io/badge/%E9%A6%96%E6%97%A5%E5%8F%AF%E5%BE%97-%E6%9C%80%E9%AB%98%20%24175-success" alt="首日可得">
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--30%2006.38%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
-  <a href="https://docode.cc/register?aff=1Qof"><b>DoCode 注册</b></a> ·
-  <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter 注册</b></a> ·
-  <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register"><b>Picode 注册</b></a> ·
-  <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi 注册</b></a> ·
-  <a href="https://arcabox.org/register?aff=X4XF2GT45H5K"><b>ArcaBox（方舟 Ai） 注册</b></a> ·
-  <a href="https://api520.pro/register?aff=3pox"><b>熊猫API 注册</b></a> ·
-  <a href="https://hajimi.men/sign-up?aff=Jyx9"><b>哈吉米 API 注册</b></a> ·
-  <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j"><b>大汉 API 注册</b></a> ·
-  <a href="https://free.supxh.xin/register?code=MVU8GX"><b>肖恩AI 注册</b></a> ·
-  <a href="https://api456.me/register?aff=zmza"><b>api456.me 注册</b></a> ·
-  <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix 注册</b></a> ·
-  <a href="https://aaawinn.xyz/sign-up?aff=ijFL"><b>Long的AI 注册</b></a> ·
-  <a href="https://api.hcnsec.cn/sign-up?aff=3J8z"><b>新疆幻城网安 注册</b></a> ·
-  <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI 注册</b></a>
+  <a href="#platforms">平台速览</a> ·
+  <a href="#platform-details">领取与配置</a> ·
+  <a href="#getting-started">新手入门</a> ·
+  <a href="#contributing">投稿收录</a>
 </p>
 
----
+<a id="platforms"></a>
 
-> [!TIP]
-> **📣 欢迎投稿：[Issue 区](https://github.com/Q-shuang-dot/ai-coding-welfare/issues)就是免费推广位**
->
-> 发现好用的福利站，或自己就在运营一个？直接[提交 Issue](https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new/choose)，邀请链接可以一并贴上。Issue 对所有人公开，本身就是推广渠道；实测靠谱的会收录进正文。
->
-> **[📋 查看全部 Issue 记录 →](https://github.com/Q-shuang-dot/ai-coding-welfare/issues)**
-
-## 🚀 一分钟上车（福利站）
+## 平台速览
 
 > 下表以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。
 
-| 站点 | 状态 | 首日可得 | 之后每天 | 兼容协议 | 注册 | 邀请码 | 备注 |
-| :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
-| **DoCode** | 🟢 在线 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
-| **AgentRouter** 🔥 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> | — | 额度没到账先退出重登一次 |
-| **Picode** | 🟢 在线 | **$5** | — | Anthropic + OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">点此注册 →</a> | `4726dd7d` | 与 Claude、OpenAI 官方同步上线最新模型；模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准） |
-| **Redapi** | 🟢 在线 | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> | — | 进群：894796942绑定账号送50$ |
-| **ArcaBox（方舟 Ai）** | 🟢 在线 | 以站内为准 | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">点此注册 →</a> | — | ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。 |
-| **熊猫API** 💳 | 🟢 在线 | **200 额度** | 无签到 | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a> | — | 付费站：200 额度≈¥0.9，无签到 |
-| **哈吉米 API** | 🟢 在线 | **$2** | 无签到 | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">点此注册 →</a> | — | 充值比例 ¥1=$1；注册送 1 刀 + 进群：301531092 送 1 刀 |
-| **大汉 API** | 🟢 在线 | 站内公示 | 支持签到 | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">点此注册 →</a> | — | 免费额度靠每日签到，注册赠送数字未公开 |
-| **肖恩AI** | 🟢 在线 | **≈14000 积分** | ≈2000 积分/天 | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a> | `MVU8GX` | 仅 QQ 邮箱；邀请码填 MVU8GX 多 5000 |
-| **api456.me** | 🟢 在线 | **$50** | $10/天 | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a> | `zmza` | 只能 GitHub 登录；额度进后台核对 |
-| **Matrix** | 🟢 在线 | **2600 积分** | — | OpenAI 兼容 | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">点此注册 →</a> | — | 无 Anthropic 协议，Claude Code 不能直连 |
-| **Long的AI** | 🟢 在线 | 免费 | 无签到 | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a> | `ijFL` | GitHub 账号需满 120 天 |
-| **新疆幻城网安** | 🟢 在线 | **30000 站内刀** | 支持签到 | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">点此注册 →</a> | `3J8z` | 邀请额度转钱包要填 49990 |
-| **OmniAI** | 🟢 在线 | **376 站内刀** | 288 站内刀/天 | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">点此注册 →</a> | — | 注册要 TG 机器人发邀请码；签到每天 +$10 |
+| 平台 | 福利额度 | 优势与活动 | 入口 |
+| :-- | :-- | :-- | :--: |
+| **[DoCode](#site-docode)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **300 站内刀**<br>日常 无签到 | 表单要手填邀请码 1Qof，漏填只有 50 刀<br>邀请码: `1Qof` | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> |
+| **[AgentRouter](#site-agentrouter)** 🔥<br>🟢 在线<br>Anthropic + OpenAI | 首日 **$175**<br>日常 $25/天 | 额度没到账先退出重登一次 | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> |
+| **[Picode](#site-picode)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **$5** | • **与 Claude、OpenAI 官方同步上线最新模型**<br>• 模型纯血**100%**<br>• 注册添加客服送 **$5**<br>• 学生送 **$15**<br>• 所有人邀请返利 **3%**<br>• 技术博客博主来联系合作，返利 **5%** + **$50** 试用（以站方规则为准）<br>邀请码: `4726dd7d` | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">点此注册 →</a> |
+| **[Redapi](#site-redapi)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **$50** | 进群：894796942绑定账号送50$ | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> |
+| **[ArcaBox（方舟 Ai）](#site-arcabox)**<br>🟢 在线<br>OpenAI | 首日 以站内为准 | ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。 | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">点此注册 →</a> |
+| **[熊猫API](#site-api520)** 💳<br>🟢 在线<br>Anthropic + OpenAI | 首日 **200 额度**<br>日常 无签到 | 付费站：200 额度≈¥0.9，无签到 | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a> |
+| **[哈吉米 API](#site-hajimi)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **$2**<br>日常 无签到 | • **充值比例 ¥1=$1**<br>• 注册送 1 刀 + 进群：301531092 送 1 刀 | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">点此注册 →</a> |
+| **[大汉 API](#site-dahanxingbang)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 站内公示<br>日常 支持签到 | 免费额度靠每日签到，注册赠送数字未公开 | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">点此注册 →</a> |
+| **[肖恩AI](#site-supxh)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **≈14000 积分**<br>日常 ≈2000 积分/天 | • **仅 QQ 邮箱**<br>• 邀请码填 MVU8GX 多 5000<br>邀请码: `MVU8GX` | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">点此注册 →</a> |
+| **[api456.me](#site-api456)**<br>🟢 在线<br>OpenAI | 首日 **$50**<br>日常 $10/天 | • **只能 GitHub 登录**<br>• 额度进后台核对<br>邀请码: `zmza` | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">点此注册 →</a> |
+| **[Matrix](#site-matrix)**<br>🟢 在线<br>OpenAI 兼容 | 首日 **2600 积分** | 无 Anthropic 协议，Claude Code 不能直连 | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">点此注册 →</a> |
+| **[Long的AI](#site-aaawinn)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 免费<br>日常 无签到 | GitHub 账号需满 120 天<br>邀请码: `ijFL` | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a> |
+| **[新疆幻城网安](#site-hcnsec)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **30000 站内刀**<br>日常 支持签到 | 邀请额度转钱包要填 49990<br>邀请码: `3J8z` | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">点此注册 →</a> |
+| **[OmniAI](#site-omniai)**<br>🟢 在线<br>Anthropic + OpenAI | 首日 **376 站内刀**<br>日常 288 站内刀/天 | • **注册要 TG 机器人发邀请码**<br>• 签到每天 +**$10** | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">点此注册 →</a> |
+
+💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。
+> 🟡 有 3 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
+
+<details><summary>额度计算与数据说明</summary>
 
 > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-30 06:38 UTC`。
 >
-> 「邀请码」列写了码的站（DoCode `1Qof`、Picode `4726dd7d`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。
+> 速览表标注了邀请码的站（DoCode `1Qof`、Picode `4726dd7d`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。
 >
 > 7 个按美元计价、且还收新用户的站全注册一遍，第一天手上大约有 **$282** 额度可用；DoCode 另发 300 站内刀，熊猫API 另发 200 额度，肖恩AI 另发 ≈14000 积分，Matrix 另发 2600 积分，Long的AI 另发 免费，新疆幻城网安 另发 30000 站内刀，OmniAI 另发 376 站内刀，都是各站自己的计价单位、与美元没有公开换算，未计入这个合计。
->
-> 🟡 有 3 个站点已超过 48 小时没抓到接口数据，其明细为上一次成功抓取的快照；在线状态按注册页实际可访问性判断。
->
-💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。
 
-**只想快点用上 Claude Code？** 三步：
-
-1. 点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准
-2. 后台「令牌 / API Keys」新建一个 Key
-3. 跑一键脚本，或手抄下面对应站点的环境变量
-
-```bash
-# 交互式写好 Claude Code 的环境变量（macOS / Linux）
-bash scripts/quickstart.sh
-```
-
-```powershell
-# Windows PowerShell
-powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
-```
+</details>
 
 ---
 
+<a id="platform-details"></a>
+
 ## 📚 福利站详情
+
+展开对应平台，查看领取步骤、注册要求和接入配置；平台优势与活动已在上表直接展示。
 
 
 <a id="site-docode"></a>
@@ -224,7 +197,7 @@ curl -s https://docode.cc/v1/chat/completions \
 ---
 
 <a id="site-agentrouter"></a>
-<details open><summary><b>🟢 AgentRouter 🔥</b></summary>
+<details><summary><b>🟢 AgentRouter 🔥</b></summary>
 
 > AI Coding 公益站 · 注册即送额度，签到每日续命
 
@@ -1014,7 +987,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 接口已连续 56 小时没抓到新数据，下列信息为 `2026-12-27 22:16 UTC` 的快照
+- ⚠ 接口已连续 57 小时没抓到新数据，下列信息为 `2026-12-27 22:16 UTC` 的快照
 - 站点名称：**哈吉米 API**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
@@ -1959,6 +1932,32 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 ---
 
+<a id="getting-started"></a>
+
+## 新手入门
+
+**只想快点用上 Claude Code？** 三步：
+
+1. 点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准
+2. 后台「令牌 / API Keys」新建一个 Key
+3. 跑一键脚本，或手抄下面对应站点的环境变量
+
+<details><summary>一键配置脚本（macOS / Linux / Windows）</summary>
+
+```bash
+# 交互式写好 Claude Code 的环境变量（macOS / Linux）
+bash scripts/quickstart.sh
+```
+
+```powershell
+# Windows PowerShell
+powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
+```
+
+</details>
+
+---
+
 ## 📦 历史区 · 已停用站点
 
 这些站已确认不可用，保留名称与归档原因；不再推荐注册、不展示额度、也不再定时探测。历史记录仍可在变动日志里查到，确认恢复后可重新收录。
@@ -1992,7 +1991,7 @@ CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目�
 
 ---
 
-## 🧰 仓库里有什么
+<details><summary><b>🧰 仓库里有什么</b></summary>
 
 | 文件 | 作用 |
 | :-- | :-- |
@@ -2023,6 +2022,8 @@ npm run build     # 重新生成 README + docs/
 npm run check     # 校验链接是否还活着
 ```
 
+</details>
+
 ## ❓ 常见问题
 
 <details><summary><b>注册完为什么看不到额度？</b></summary>
@@ -2048,6 +2049,8 @@ npm run check     # 校验链接是否还活着
 会。环境变量优先级高于订阅登录，想切回官方订阅就 `unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_MODEL` 后重开终端。
 
 </details>
+
+<a id="contributing"></a>
 
 ## 🤝 收录新的福利站
 

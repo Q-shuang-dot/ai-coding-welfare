@@ -59,11 +59,17 @@ const en = {
   },
 
   hero: {
-    quickTitle: '🚀 Get started in a minute',
+    quickTitle: 'Platform overview',
+    navigation: [['platforms', 'Overview'], ['platform-details', 'Claim & configure'], ['getting-started', 'Getting started'], ['contributing', 'Suggest a service']],
+    creditNotes: 'Credit calculation & data notes',
+    detailsNote: 'Expand a service for claiming steps, signup requirements and client configuration. Advantages and promotions are shown in the overview above.',
     note: '> The table below lists third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.',
   },
 
   table: {
+    overviewHeaders: ['Service', 'Credits', 'Advantages & promotions', 'Sign up'],
+    firstDayLabel: 'First day:',
+    dailyLabel: 'Daily:',
     headers: ['Service', 'Status', 'First day', 'How it adds up', 'After that', 'Protocols', 'Models', 'Sign up', 'Invite code'],
     remarks: 'Notes',
     stateOnline: '🟢 Online',
@@ -87,7 +93,7 @@ const en = {
     firstDay: (time) =>
       `> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: \`${time}\`.`,
     inviteCode: (list) =>
-      `> Services with a code in the "Invite code" column (${list}) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.`,
+      `> Services with an invite code shown in the overview (${list}) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. Other services carry their invite bonus inside the link and need no typing.`,
     totals: (scope, total, resetting, extra) =>
       `> Signing up for ${scope} gets you roughly **$${total}** on day one${
         resetting ? ' (daily reset pools refill the next day but never accumulate)' : ''
@@ -106,6 +112,8 @@ const en = {
   },
 
   quickstart: {
+    title: 'Getting started',
+    scriptsTitle: 'Helper scripts for macOS / Linux / Windows',
     lead: '**Just want to use Claude Code right now?** Three steps:',
     steps: [
       'Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Any signup or referral bonus depends on the service and its current terms.',
@@ -355,11 +363,17 @@ const zh = {
   },
 
   hero: {
-    quickTitle: '🚀 一分钟上车（福利站）',
+    quickTitle: '平台速览',
+    navigation: [['platforms', '平台速览'], ['platform-details', '领取与配置'], ['getting-started', '新手入门'], ['contributing', '投稿收录']],
+    creditNotes: '额度计算与数据说明',
+    detailsNote: '展开对应平台，查看领取步骤、注册要求和接入配置；平台优势与活动已在上表直接展示。',
     note: '> 下表以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。',
   },
 
   table: {
+    overviewHeaders: ['平台', '福利额度', '优势与活动', '入口'],
+    firstDayLabel: '首日',
+    dailyLabel: '日常',
     headers: ['站点', '状态', '首日可得', '额度构成', '之后每天', '兼容协议', '模型', '注册', '邀请码'],
     remarks: '备注',
     stateOnline: '🟢 在线',
@@ -383,7 +397,7 @@ const zh = {
     firstDay: (time) =>
       `> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：\`${time}\`。`,
     inviteCode: (list) =>
-      `> 「邀请码」列写了码的站（${list}），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站写 — 是因为邀请额度由链接自带，不用手打。`,
+      `> 速览表标注了邀请码的站（${list}），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。`,
     totals: (scope, total, resetting, extra) =>
       `> ${scope}全注册一遍，第一天手上大约有 **$${total}** 额度可用${
         resetting ? '（其中每日重置的额度池次日会回满，但不累积）' : ''
@@ -398,6 +412,8 @@ const zh = {
   },
 
   quickstart: {
+    title: '新手入门',
+    scriptsTitle: '一键配置脚本（macOS / Linux / Windows）',
     lead: '**只想快点用上 Claude Code？** 三步：',
     steps: [
       '点上表的注册链接 → 按站点支持的方式登录（GitHub / 邮箱 / 支付宝等）；是否有赠送额度及邀请奖励以各站当前规则为准',

@@ -7,86 +7,59 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
   <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
-  <img src="https://img.shields.io/badge/Best%20first%20day-%24175-success" alt="Best first day">
   <img src="https://img.shields.io/badge/Data%20updated-2026--12--30%2006.38%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
-  <a href="https://docode.cc/register?aff=1Qof"><b>DoCode sign up</b></a> ·
-  <a href="https://agentrouter.org/register?aff=aibw"><b>AgentRouter sign up</b></a> ·
-  <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register"><b>Picode sign up</b></a> ·
-  <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT"><b>Redapi sign up</b></a> ·
-  <a href="https://arcabox.org/register?aff=X4XF2GT45H5K"><b>ArcaBox sign up</b></a> ·
-  <a href="https://api520.pro/register?aff=3pox"><b>Panda API sign up</b></a> ·
-  <a href="https://hajimi.men/sign-up?aff=Jyx9"><b>哈吉米 API sign up</b></a> ·
-  <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j"><b>大汉 API sign up</b></a> ·
-  <a href="https://free.supxh.xin/register?code=MVU8GX"><b>ShawnAI sign up</b></a> ·
-  <a href="https://api456.me/register?aff=zmza"><b>api456.me sign up</b></a> ·
-  <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW"><b>Matrix sign up</b></a> ·
-  <a href="https://aaawinn.xyz/sign-up?aff=ijFL"><b>Long's AI sign up</b></a> ·
-  <a href="https://api.hcnsec.cn/sign-up?aff=3J8z"><b>Xinjiang Huancheng Security sign up</b></a> ·
-  <a href="https://sub.omniai.cc/register?aff=077c57ad5a28"><b>OmniAI sign up</b></a>
+  <a href="#platforms">Overview</a> ·
+  <a href="#platform-details">Claim & configure</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#contributing">Suggest a service</a>
 </p>
 
----
+<a id="platforms"></a>
 
-> [!TIP]
-> **📣 Want to be listed? The [Issue tab](https://github.com/Q-shuang-dot/ai-coding-welfare/issues) is free advertising**
->
-> Found a service worth listing, or run one yourself? [Open an Issue](https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new/choose) with your invite link. Issues are public, so the Issue tab is a promotion channel in itself; services that check out get added to the table.
->
-> **[📋 Browse every Issue →](https://github.com/Q-shuang-dot/ai-coding-welfare/issues)**
-
-## 🚀 Get started in a minute
+## Platform overview
 
 > The table below lists third-party relays, community services, official platforms and AI assistants offering free credit. This repo only aggregates information.
 
-| Service | Status | First day | After that | Protocols | Sign up | Invite code | Notes |
-| :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
-| **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
-| **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Picode** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Latest models available in sync with official Claude and OpenAI releases · Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
-| **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
-| **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering. |
-| **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **哈吉米 API** | 🟢 Online | **$2** | No check-in | Anthropic + OpenAI | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> | — | Top-up rate ¥1=$1; $1 on signup + $1 for joining QQ group 301531092 |
-| **大汉 API** | 🟢 Online | Posted on site | Daily check-in | Anthropic + OpenAI | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **ShawnAI** | 🟢 Online | **≈14000 pts** | ≈2000 pts/day | Anthropic + OpenAI | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> | `MVU8GX` | — |
-| **api456.me** | 🟢 Online | **$50** | $10/day | OpenAI | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> | `zmza` | — |
-| **Matrix** | 🟢 Online | **2600 pts** | — | OpenAI-compatible | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Long's AI** | 🟢 Online | Free | No check-in | Anthropic + OpenAI | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> | `ijFL` | — |
-| **Xinjiang Huancheng Security** | 🟢 Online | **30000 site-USD** | Daily check-in | Anthropic + OpenAI | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> | `3J8z` | — |
-| **OmniAI** | 🟢 Online | **376 site-USD** | 288 site-USD/day | Anthropic + OpenAI | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a> | — | Invite code from a Telegram bot; check-in pays $10 more each consecutive day |
+| Service | Credits | Advantages & promotions | Sign up |
+| :-- | :-- | :-- | :--: |
+| **[DoCode](#site-docode)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **300 site-USD**<br>Daily: No check-in | • **New API relay**<br>• 50 site-dollars on signup, 250 more with invite code 1Qof, 300 on day one — both Claude and GPT on the shelf<br>Invite code: `1Qof` | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> |
+| **[AgentRouter](#site-agentrouter)** 🔥<br>🟢 Online<br>Anthropic + OpenAI | First day: **$175**<br>Daily: $25/day | • **AI coding community service**<br>• credit on signup, daily check-in keeps it alive | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> |
+| **[Picode](#site-picode)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **$5** | • **Latest models available in sync with official Claude and OpenAI releases**<br>• Pure models, **100%**<br>• Registration + adding support: **$5**<br>• Students: **$15**<br>• Invite rebate **3%**<br>• Technical blogger cooperation: **5%** + **$50** trial (verify terms)<br>Invite code: `4726dd7d` | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> |
+| **[Redapi](#site-redapi)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **$50** | Join QQ group 894796942 and bind your account for **$50** | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> |
+| **[ArcaBox](#site-arcabox)**<br>🟢 Online<br>OpenAI | First day: Check the dashboard | • **ArcaBox quota is not publicly disclosed**<br>• confirm it on the provider’s site before registering. | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> |
+| **[Panda API](#site-api520)** 💳<br>🟢 Online<br>Anthropic + OpenAI | First day: **200 credit**<br>Daily: No check-in | • **New API paid relay**<br>• 100 credit on signup and 100 more through this page's invite, with 151 models (Claude Opus 4.6–5 / GPT-6 / Gemini 3.x) mixing per-token and per-call billing | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> |
+| **[哈吉米 API](#site-hajimi)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **$2**<br>Daily: No check-in | • **Top-up rate ¥1=$1**<br>• **$1** on signup + **$1** for joining QQ group 301531092 | <a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a> |
+| **[大汉 API](#site-dahanxingbang)**<br>🟢 Online<br>Anthropic + OpenAI | First day: Posted on site<br>Daily: Daily check-in | • **New API community service**<br>• email signup plus a daily check-in to keep credit flowing, with both Anthropic and OpenAI routes mounted<br>• the model list only appears after you log in | <a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a> |
+| **[ShawnAI](#site-supxh)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **≈14000 pts**<br>Daily: ≈2000 pts/day | • **Free LLM API**<br>• 5000 credit on signup, 1000–3000 per daily check-in, 2000 each for inviter and invitee<br>Invite code: `MVU8GX` | <a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a> |
+| **[api456.me](#site-api456)**<br>🟢 Online<br>OpenAI | First day: **$50**<br>Daily: $10/day | • **New API relay**<br>• **$20** on signup, daily check-in, OpenAI protocol support<br>Invite code: `zmza` | <a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a> |
+| **[Matrix](#site-matrix)**<br>🟢 Online<br>OpenAI-compatible | First day: **2600 pts** | • **Unified API gateway + open-source app store**<br>• 600 credit on invite signup, 2000 more for ID verification | <a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a> |
+| **[Long's AI](#site-aaawinn)**<br>🟢 Online<br>Anthropic + OpenAI | First day: Free<br>Daily: No check-in | • **New API relay**<br>• the free-tier group costs nothing, GitHub accounts must be 120 days old, and GPT models go over the Anthropic protocol<br>Invite code: `ijFL` | <a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a> |
+| **[Xinjiang Huancheng Security](#site-hcnsec)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **30000 site-USD**<br>Daily: Daily check-in | • **New API community gateway**<br>• system name "Xinjiang Huancheng Network Security Technology Community LLM Security Gateway"<br>• check-in + tasks + invites all earn credit, 30000 site-dollars on signup, and the free group has models priced at zero per call<br>Invite code: `3J8z` | <a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a> |
+| **[OmniAI](#site-omniai)**<br>🟢 Online<br>Anthropic + OpenAI | First day: **376 site-USD**<br>Daily: 288 site-USD/day | • **Invite code from a Telegram bot**<br>• check-in pays **$10** more each consecutive day | <a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a> |
+
+💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
+> 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
+
+<details><summary>Credit calculation & data notes</summary>
 
 > "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-30 06:38 UTC`.
 >
-> Services with a code in the "Invite code" column (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. A dash means the invite bonus travels inside the link and needs no typing.
+> Services with an invite code shown in the overview (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. Other services carry their invite bonus inside the link and need no typing.
 >
 > Signing up for all 7 USD-priced services that still accept new users gets you roughly **$282** on day one; DoCode separately credits 300 site-USD, Panda API separately credits 200 credit, ShawnAI separately credits ≈14000 pts, Matrix separately credits 2600 pts, Long's AI separately credits Free, Xinjiang Huancheng Security separately credits 30000 site-USD, OmniAI separately credits 376 site-USD — each service prices in its own unit with no published USD conversion, so those are left out of this total.
->
-> 🟡 3 services have not returned fresh API data for over 48 hours. Details show the last successful snapshot; online status reflects whether the signup page actually loads.
->
-💳 = paid service: it does publish a clear signup / trial credit, but once that runs out you top up at the site's own rates — not a long-term free ride.
 
-**Just want to use Claude Code right now?** Three steps:
-
-1. Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Any signup or referral bonus depends on the service and its current terms.
-2. In the dashboard, create a key under "Tokens / API Keys".
-3. Run the helper script below, or copy the environment variables from that service's section.
-
-```bash
-# Interactively writes Claude Code environment variables (macOS / Linux)
-bash scripts/quickstart.sh
-```
-
-```powershell
-# Windows PowerShell
-powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
-```
+</details>
 
 ---
 
+<a id="platform-details"></a>
+
 ## 📚 Service details
+
+Expand a service for claiming steps, signup requirements and client configuration. Advantages and promotions are shown in the overview above.
 
 
 <a id="site-docode"></a>
@@ -214,7 +187,7 @@ curl -s https://docode.cc/v1/chat/completions \
 ---
 
 <a id="site-agentrouter"></a>
-<details open><summary><b>🟢 AgentRouter 🔥</b></summary>
+<details><summary><b>🟢 AgentRouter 🔥</b></summary>
 
 > AI coding community service · credit on signup, daily check-in keeps it alive
 
@@ -983,7 +956,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ No fresh API data for 56 hours; the info below is a snapshot from `2026-12-27 22:16 UTC`
+- ⚠ No fresh API data for 57 hours; the info below is a snapshot from `2026-12-27 22:16 UTC`
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅
@@ -1875,6 +1848,32 @@ curl -s https://sub.omniai.cc/v1/chat/completions \
 
 ---
 
+<a id="getting-started"></a>
+
+## Getting started
+
+**Just want to use Claude Code right now?** Three steps:
+
+1. Open a signup link from the table above and log in however that service allows (GitHub / email / Alipay, etc.). Any signup or referral bonus depends on the service and its current terms.
+2. In the dashboard, create a key under "Tokens / API Keys".
+3. Run the helper script below, or copy the environment variables from that service's section.
+
+<details><summary>Helper scripts for macOS / Linux / Windows</summary>
+
+```bash
+# Interactively writes Claude Code environment variables (macOS / Linux)
+bash scripts/quickstart.sh
+```
+
+```powershell
+# Windows PowerShell
+powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
+```
+
+</details>
+
+---
+
 ## 📦 Archive · retired services
 
 These services are confirmed down or withdrawn. The names and reasons stay on record: they are no longer recommended, no credits are advertised and the probes no longer run. History is in the changelog; a recovered service can be relisted.
@@ -1899,7 +1898,7 @@ The event log below is written in Chinese and is not machine translated here. Fu
 
 ---
 
-## 🧰 What is in this repo
+<details><summary><b>🧰 What is in this repo</b></summary>
 
 | File | Purpose |
 | :-- | :-- |
@@ -1930,6 +1929,8 @@ npm run build     # regenerate README + docs/
 npm run check     # check whether links are still alive
 ```
 
+</details>
+
 ## ❓ FAQ
 
 <details><summary><b>Why is my balance still $0 after signing up?</b></summary>
@@ -1955,6 +1956,8 @@ Some services only allow Chinese / English / French / German / Russian. Prompts 
 Yes. Environment variables take priority over subscription login. To switch back to the official subscription, `unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_MODEL` and open a new terminal.
 
 </details>
+
+<a id="contributing"></a>
 
 ## 🤝 Suggest a new service
 
