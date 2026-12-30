@@ -159,7 +159,7 @@
     {
       "id": "picode",
       "name": "Picode",
-      "subtitle": "注册添加客服送 $5；学生送 $15；邀请返利 3%，技术博客合作返利 5% + $50 试用（以站方活动规则为准）",
+      "subtitle": "模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准）；支持 Anthropic（Claude Code）与 OpenAI 协议",
       "paid": false,
       "recommended": false,
       "tags": [
@@ -171,10 +171,11 @@
       "highlights": [
         "注册后按站内指引领取福利；领取入口与步骤以官方说明为准。",
         "以下活动按投稿口径登记；领取、资格及结算以站方活动或客服确认为准。",
-        "注册添加客服送 $5；具体领取步骤和客服入口以站内说明为准，不将赠金计为无条件首日到账。",
+        "注册添加客服送 $5；具体领取步骤和客服入口以站内说明为准。",
         "学生活动送 $15（投稿口径）；公开学生页列有新注册学生添加客服领取 $10 AI 额度和学生认证充值九折，适用条件请按站方规则核对。",
         "所有人邀请返利 3%；适用订单、结算基数与到账规则以官方确认为准。",
-        "技术博客博主来联系合作：返利 5% 加 $50 试用；合作与试用资格需先联系确认。"
+        "技术博客博主来联系合作：返利 5% 加 $50 试用；合作与试用资格需先联系确认。",
+        "支持 Anthropic 与 OpenAI 两种协议：Anthropic Base URL 为 https://api.picode.ai（Claude Code 文档地址，不带 /v1），OpenAI 兼容地址为 https://api.picode.ai/v1。在站内创建 Key 与选择可用模型，Claude Code 文档示例使用 ANTHROPIC_AUTH_TOKEN。"
       ],
       "credits": {
         "signup": 5,
@@ -184,7 +185,8 @@
         "unit": "usd"
       },
       "endpoints": {
-        "openai": "https://api.picode.ai/v1"
+        "openai": "https://api.picode.ai/v1",
+        "anthropic": "https://api.picode.ai"
       },
       "signupUrl": "https://picode.ai/login?invite_code=4726dd7d&mode=register",
       "homeUrl": "https://picode.ai",

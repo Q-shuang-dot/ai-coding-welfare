@@ -45,7 +45,7 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 Online | **300 site-USD** | No check-in | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a> | `1Qof` | — |
 | **AgentRouter** 🔥 | 🟢 Online | **$175** | $25/day | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a> | — | — |
-| **Picode** | 🟢 Online | **$5** | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
+| **Picode** | 🟢 Online | **$5** | — | Anthropic + OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a> | `4726dd7d` | Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms) |
 | **Redapi** | 🟢 Online | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a> | — | Join QQ group 894796942 and bind your account for $50 |
 | **ArcaBox** | 🟢 Online | Check the dashboard | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a> | — | ArcaBox quota is not publicly disclosed; confirm it on the provider’s site before registering. |
 | **Panda API** 💳 | 🟢 Online | **200 credit** | No check-in | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a> | — | — |
@@ -350,7 +350,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 <a id="site-picode"></a>
 <details><summary><b>🟢 Picode</b></summary>
 
-> Registration + contact support: $5; students: $15; invite rebate: 3%. Technical bloggers can contact the provider for a 5% rebate + $50 trial.
+> Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms); Anthropic (Claude Code) and OpenAI protocols
 
 > 📝 Pure models, 100% · Registration + adding support: $5 · Students: $15 · Invite rebate 3% · Technical blogger cooperation: 5% + $50 trial (verify terms)
 
@@ -364,6 +364,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - Student promotion: $15; eligibility and claiming requirements are subject to the provider's terms.
 - Invite rebate: 3% for everyone.
 - Technical bloggers: contact the provider to arrange cooperation, a 5% invite rebate and $50 in trial credit. Eligibility and terms require confirmation.
+- Supports both Anthropic and OpenAI protocols. Use https://api.picode.ai as ANTHROPIC_BASE_URL (without /v1) and https://api.picode.ai/v1 for OpenAI-compatible clients. Select an available model and create a key in the console.
 
 **How much you get**
 
@@ -381,6 +382,26 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - No special requirements
 
 **Client setup**
+
+<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://api.picode.ai
+export ANTHROPIC_AUTH_TOKEN=YOUR_API_KEY
+export ANTHROPIC_MODEL=<sign in to see available model names>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://api.picode.ai"
+$env:ANTHROPIC_AUTH_TOKEN = "YOUR_API_KEY"
+$env:ANTHROPIC_MODEL = "<sign in to see available model names>"
+claude
+```
+
+</details>
 
 <details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>
 

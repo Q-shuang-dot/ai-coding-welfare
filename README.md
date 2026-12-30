@@ -45,7 +45,7 @@
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | **DoCode** | 🟢 在线 | **300 站内刀** | 无签到 | Anthropic + OpenAI | <a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">点此注册 →</a> | `1Qof` | 表单要手填邀请码 1Qof，漏填只有 50 刀 |
 | **AgentRouter** 🔥 | 🟢 在线 | **$175** | $25/天 | Anthropic + OpenAI | <a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">点此注册 →</a> | — | 额度没到账先退出重登一次 |
-| **Picode** | 🟢 在线 | **$5** | — | OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">点此注册 →</a> | `4726dd7d` | 模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准） |
+| **Picode** | 🟢 在线 | **$5** | — | Anthropic + OpenAI | <a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">点此注册 →</a> | `4726dd7d` | 模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准） |
 | **Redapi** | 🟢 在线 | **$50** | — | Anthropic + OpenAI | <a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">点此注册 →</a> | — | 进群：894796942绑定账号送50$ |
 | **ArcaBox（方舟 Ai）** | 🟢 在线 | 以站内为准 | — | OpenAI | <a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">点此注册 →</a> | — | ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。 |
 | **熊猫API** 💳 | 🟢 在线 | **200 额度** | 无签到 | Anthropic + OpenAI | <a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">点此注册 →</a> | — | 付费站：200 额度≈¥0.9，无签到 |
@@ -370,7 +370,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 <a id="site-picode"></a>
 <details><summary><b>🟢 Picode</b></summary>
 
-> 注册添加客服送 $5；学生送 $15；邀请返利 3%，技术博客合作返利 5% + $50 试用（以站方活动规则为准）
+> 模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准）；支持 Anthropic（Claude Code）与 OpenAI 协议
 
 > 📝 模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准）
 
@@ -380,10 +380,11 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 - 注册后按站内指引领取福利；领取入口与步骤以官方说明为准。
 - 以下活动按投稿口径登记；领取、资格及结算以站方活动或客服确认为准。
-- 注册添加客服送 $5；具体领取步骤和客服入口以站内说明为准，不将赠金计为无条件首日到账。
+- 注册添加客服送 $5；具体领取步骤和客服入口以站内说明为准。
 - 学生活动送 $15（投稿口径）；公开学生页列有新注册学生添加客服领取 $10 AI 额度和学生认证充值九折，适用条件请按站方规则核对。
 - 所有人邀请返利 3%；适用订单、结算基数与到账规则以官方确认为准。
 - 技术博客博主来联系合作：返利 5% 加 $50 试用；合作与试用资格需先联系确认。
+- 支持 Anthropic 与 OpenAI 两种协议：Anthropic Base URL 为 https://api.picode.ai（Claude Code 文档地址，不带 /v1），OpenAI 兼容地址为 https://api.picode.ai/v1。在站内创建 Key 与选择可用模型，Claude Code 文档示例使用 ANTHROPIC_AUTH_TOKEN。
 
 **能拿多少额度**
 
@@ -401,6 +402,26 @@ curl -s https://agentrouter.org/v1/chat/completions \
 - 注册添加客服可参与 $5 赠金活动，按站内指引领取；赠送及使用条件以站方规则为准。
 
 **接入配置**
+
+<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>
+
+```bash
+# macOS / Linux
+export ANTHROPIC_BASE_URL=https://api.picode.ai
+export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
+export ANTHROPIC_MODEL=<登录后台查看可用模型名>
+npm install -g @anthropic-ai/claude-code@latest && claude
+```
+
+```powershell
+# Windows PowerShell
+$env:ANTHROPIC_BASE_URL = "https://api.picode.ai"
+$env:ANTHROPIC_AUTH_TOKEN = "你在站点后台创建的 Key"
+$env:ANTHROPIC_MODEL = "<登录后台查看可用模型名>"
+claude
+```
+
+</details>
 
 <details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
 
