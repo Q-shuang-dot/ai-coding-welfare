@@ -179,7 +179,8 @@ const en = {
       '<details open><summary><b>Claude Code</b> (Anthropic-compatible; Base URL without <code>/v1</code>)</summary>',
     claudeKey: 'YOUR_API_KEY',
     codexSummary:
-      '<details><summary><b>Codex CLI</b> (OpenAI-compatible; goes into <code>~/.codex/config.toml</code>)</summary>',
+      '<details><summary><b>Codex CLI</b> (Responses template; goes into <code>~/.codex/config.toml</code>)</summary>',
+    codexNotice: 'Current Codex uses the Responses API. This template requires Responses support for your site, key and model; an OpenAI-compatible URL alone does not verify Codex compatibility. Set the named API key environment variable before starting Codex.',
     genericSummary: '<details><summary><b>OpenAI SDK / Cherry Studio / Cursor and other generic clients</b></summary>',
     genericNote: (oai) =>
       `Generic clients need two fields: **Base URL** = \`${oai}\`, **API Key** = the key you created in the dashboard.`,
@@ -474,7 +475,8 @@ const zh = {
   setup: {
     claudeSummary: '<details open><summary><b>Claude Code</b>（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</summary>',
     claudeKey: '你在站点后台创建的 Key',
-    codexSummary: '<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>',
+    codexSummary: '<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>',
+    codexNotice: '当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。',
     genericSummary: '<details><summary><b>OpenAI SDK / Cherry Studio / Cursor 等通用客户端</b></summary>',
     genericNote: (oai) => `通用客户端只需填两项：**Base URL** = \`${oai}\`，**API Key** = 站点后台创建的 Key。`,
     genericKey: '你的 Key',

@@ -1,3 +1,4 @@
+import { codexConfig } from './setup.mjs';
 /** 生成 README：全部内容由 data/sites.json + data/live.json 渲染，请勿手改 README。 */
 import { staleHours } from './newapi.mjs';
 import { creditPlan, usd, breakdown, perDay, usdTotals, othersNote, DEFAULT_UNIT } from './credits.mjs';
@@ -309,15 +310,10 @@ function codeBlocks(site, claude, openai, lang, name) {
     out.push(
       t.codexSummary,
       '',
-      `${F}toml`,
-      `model = "${openai}"`,
-      `model_provider = "${site.id}"`,
+      t.codexNotice,
       '',
-      `[model_providers.${site.id}]`,
-      `name = "${name}"`,
-      `base_url = "${oai}"`,
-      `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-      `wire_api = "${site.codexWireApi ?? 'chat'}"`,
+      `${F}toml`,
+      codexConfig(site, openai, name),
       F,
       '',
       '</details>',
@@ -408,7 +404,7 @@ export function renderReadme({ meta, sites, live, groups = [], history, lang = D
     '',
     t.hero.note,
     '',
-    `<p><strong><a href="${tableText(pages)}#welfare">🔎 ${summaryCopy(lang).search}</a></strong> · ${lang === DEFAULT_LANG ? '按 Claude Code、Codex、签到筛选，也可搜索优势与注册条件。工具标签按已登记的公开接入地址展示；自动探测不等于赠金到账核验。' : 'Filter by Claude Code, Codex or check-in; search advantages and requirements. Tool tags reflect recorded public endpoints; probes do not verify promotion payouts.'}</p>`,
+    `<p><strong><a href="${tableText(pages)}#welfare">🔎 ${summaryCopy(lang).search}</a></strong> · ${lang === DEFAULT_LANG ? '按 Claude Code、OpenAI 协议、签到组合筛选，也可搜索优势与注册条件。工具标签按已登记的公开接入地址展示；自动探测不等于赠金到账核验。' : 'Combine Claude Code, OpenAI API and check-in filters; search advantages and requirements. Tool tags reflect recorded public endpoints; probes do not verify promotion payouts.'}</p>`,
     '',
     overviewCards(welfare, byId, lang, meta),
     '',

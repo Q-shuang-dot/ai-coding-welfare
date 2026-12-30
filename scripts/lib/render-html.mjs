@@ -4,8 +4,7 @@
  * 这一页只负责「一眼看完所有站」，深度内容分流到 docs/sites/<id>/、/compare/、/status/、/changelog/，
  * 外壳（head / 导航 / 页脚 / JSON-LD）统一走 lib/layout.mjs，别在这儿再写一套。
  */
-import { staleHours } from './newapi.mjs';
-import { creditPlan, usd, breakdown, usdTotals, othersNote } from './credits.mjs';
+import { creditPlan, usd, usdTotals, othersNote } from './credits.mjs';
 import { signupRoute, acceptsNew } from './signup.mjs';
 import { esc, fmt, pageShell, faqLd } from './layout.mjs';
 import { icon } from './changelog.mjs';
@@ -15,36 +14,13 @@ import { pack } from './i18n.mjs';
 import { communityBanner } from './community.mjs';
 import { publishedProtocols, summaryTags, verificationSummary, feedbackUrl } from './site-summary.mjs';
 
-function claudeSnippet(site, snap) {
-  const model = snap?.defaults?.claude ?? '在站内模型列表中选择';
-  return [
-    `export ANTHROPIC_BASE_URL=${site.endpoints.anthropic}`,
-    `export ANTHROPIC_AUTH_TOKEN=你的 API Key`,
-    `export ANTHROPIC_MODEL=${model}`,
-    `claude`,
-  ].join('\n');
-}
-
-/** 有公开 Base URL 才给可复制的配置；Codex 号池那类站点只能写清楚去后台哪儿领 */
-function accessBlock(site, snap) {
-  if (site.endpoints?.anthropic) {
-    return `<pre><code>${esc(claudeSnippet(site, snap))}</code></pre>
-        <button class="copy" type="button">复制配置</button>`;
-  }
-  const steps = site.setup?.steps ?? [];
-  const note = site.setup?.note ?? '注册登录后在站内后台查看接入方式。';
-  return `<p class="desc">${esc(note)}</p>${
-    steps.length ? `<ol class="hl">${steps.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>` : ''
-  }`;
-}
-
 function siteCard(site, snap, repoUrl) {
   const up = Boolean(snap?.online);
   const p = creditPlan(site, snap);
   const route = signupRoute(snap);
   const shut = route.state === 'closed';
   const protocols = publishedProtocols(site);
-  const checkin = p.daily != null || snap?.checkinEnabled === true;
+  const checkin = (p.daily != null && !p.resets) || snap?.checkinEnabled === true;
   const unknownQuota = site.panel === 'arcabox' || snap?.quotaPublic === false;
   const search = [site.name, site.subtitle, site.remarks, site.register?.summary, ...(site.register?.requirements ?? []), ...summaryTags(site), ...(site.tags ?? []), ...(site.highlights ?? [])].join(' ');
 
@@ -66,11 +42,20 @@ function siteCard(site, snap, repoUrl) {
     snap?.models?.length ? `${snap.models.length} 模型` : null,
   ].filter(Boolean);
 
+  const facts = [
+    site.remarks ?? site.subtitle ?? '未登记',
+    summaryTags({ ...site, register: undefined }).join(' / '),
+    (p.firstDay != null ? usd(p.firstDay, p.approx, p.unit) : '额度待核对') + (shut ? '（暂停注册，新用户不可领）' : ''),
+    p.daily != null ? (p.resets ? '每日重置，不累积 ' : '签到 ') + usd(p.daily, p.approx, p.unit) : '未登记每日额度',
+    [site.register?.summary, ...(site.register?.requirements ?? [])].filter(Boolean).join('；') || '未登记',
+    [route.short || '未确认', route.note].filter(Boolean).join('；'), site.inviteCode || '无', verificationSummary(site, snap),
+  ];
   return `
-      <div class="row${site.recommended ? ' featured' : ''}${shut ? ' shut' : ''}" data-search="${esc(search)}" data-protocols="${esc(protocols.join(' '))}" data-paid="${site.paid ? '1' : '0'}" data-checkin="${checkin ? '1' : '0'}" data-online="${up ? '1' : '0'}">
+      <div class="row${site.recommended ? ' featured' : ''}${shut ? ' shut' : ''}" data-site-id="${esc(site.id)}" data-site-name="${esc(site.name)}" data-compare-facts="${esc(JSON.stringify(facts))}" data-search="${esc(search)}" data-protocols="${esc(protocols.join(' '))}" data-paid="${site.paid ? '1' : '0'}" data-checkin="${checkin ? '1' : '0'}" data-online="${up ? '1' : '0'}">
         <div class="status">
-          <span class="dot ${snap?.probeBlocked ? 'restricted' : up ? 'up' : 'down'}" title="${snap?.probeBlocked ? '探测受限' : up ? '在线' : '异常'}"></span>
-          <span>${esc(site.name)}${site.recommended ? ' <span class="tag">首推</span>' : ''}${site.paid ? ' <span class="tag warn">付费</span>' : ''}${shut ? ' <span class="tag warn">停注</span>' : ''}</span>
+          <div class="site-identity"><span class="dot ${snap?.probeBlocked ? 'restricted' : up ? 'up' : 'down'}" title="${snap?.probeBlocked ? '探测受限' : up ? '在线' : '异常'}"></span>
+          <span>${esc(site.name)}${site.recommended ? ' <span class="tag">首推</span>' : ''}${site.paid ? ' <span class="tag warn">付费</span>' : ''}${shut ? ' <span class="tag warn">停注</span>' : ''}</span></div>
+          <label class="compare-pick" hidden><input type="checkbox" data-compare-pick value="${esc(site.id)}" aria-label="对比 ${esc(site.name)}"> 加入对比</label>
         </div>
         <div class="meta">
           <div>${esc(site.remarks ?? site.subtitle)}</div>
@@ -84,48 +69,10 @@ ${route.note ? `          <div class="notice">${esc(route.note)}</div>` : ''}
             shut ? `打开 ${esc(site.name)} →` : `${p.unit === 'free' || p.firstDay > 0 || !unknownQuota ? '免费注册' : '注册'} →`
           }</a>
           <a class="btn btn-ghost" href="sites/${esc(site.id)}/">详情 →</a>
-${site.inviteCode ? `          <span class="invite-code">邀请码 <code>${esc(site.inviteCode)}</code></span>` : ''}
+${site.inviteCode ? `          <span class="invite-code">邀请码 <code>${esc(site.inviteCode)}</code><button class="copy inline-copy" type="button" data-copy-text="${esc(site.inviteCode)}" aria-label="复制 ${esc(site.name)} 邀请码">复制</button></span>` : ''}
           <a class="feedback-link" href="${esc(feedbackUrl(repoUrl, site))}" target="_blank" rel="noopener">反馈失效 / 纠错</a>
         </div>
       </div>`;
-}
-
-function modelsTable(sites, byId) {
-  const rows = [];
-  let fixedAny = false;
-  for (const s of sites) {
-    // 站内单位不是美元的站，价格按它自己的单位显示（credits.unit），别套 $
-    const unit = s.credits?.unit ?? 'usd';
-    const price = (v) => usd(v, false, unit);
-    for (const m of byId.get(s.id)?.models ?? []) {
-      // 按次计费的模型没有倍率，接口里的 0 不能照抄（会被读成免费），价格挪到输入列
-      const fixed = m.fixedPrice != null;
-      if (fixed) fixedAny = true;
-      rows.push(
-        `<tr><td>${esc(s.name)}</td><td><code>${esc(m.name)}</code></td><td>${fixed ? '按次' : (m.ratio ?? '—')}</td>` +
-          `<td>${fixed ? `<b>${price(m.fixedPrice)} / 次</b>` : m.inputPerMTok != null ? price(m.inputPerMTok) : '—'}</td>` +
-          `<td>${fixed ? '—' : m.outputPerMTok != null ? price(m.outputPerMTok) : '—'}</td>` +
-          `<td>${esc((m.protocols ?? []).join(' / '))}</td></tr>`,
-      );
-    }
-  }
-  if (!rows.length) return '';
-  let hint = fixedAny
-    ? '抓取自各站点公开的定价接口；标「按次」的模型按请求次数计费，与 tokens 无关，其余倍率 1 ≈ $2 / 1M tokens（非美元计价的站按站内单位显示），一切以站内实时公示为准。'
-    : '抓取自各站点公开的定价接口；倍率 1 ≈ $2 / 1M tokens（非美元计价的站按站内单位显示），一切以站内实时公示为准。';
-  const manualSites = sites.filter((s) => s.modelsSource === 'manual').map((s) => s.name);
-  if (manualSites.length) hint += ` ${manualSites.join('、')}的模型与倍率按提供的信息人工登记，以机器人内公示为准。`;
-  return `
-    <section id="models">
-      <h2>可用模型与价格</h2>
-      <p class="hint">${hint}</p>
-      <div class="table-wrap">
-      <table>
-        <thead><tr><th>站点</th><th>模型</th><th>倍率</th><th>输入 /1M</th><th>输出 /1M</th><th>协议</th></tr></thead>
-        <tbody>${rows.join('')}</tbody>
-      </table>
-      </div>
-    </section>`;
 }
 
 /** 首页只放最近几条变动做「这站还活着」的信号，完整列表在 /changelog/ */
@@ -199,7 +146,7 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
   </header>
   <section id="welfare">
     <h2>福利站总览</h2>
-    <p class="hint">可用性与公开接口数据定时探测；活动与门槛按人工核对日期查看。工具标签按已登记的公开接入地址展示，自动探测不等于赠金到账核验。</p>
+    <p class="hint">可用性与公开接口数据定时探测；活动与门槛按人工核对日期查看。工具标签按已登记的公开接入地址展示，自动探测不等于赠金到账核验。可组合筛选，勾选 2–3 个平台即可对比。</p>
     ${
       closedSites.length
         ? `<p class="hint">🟡 ${esc(
@@ -211,10 +158,10 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
     ${
       welfareSites.length > 3
         ? `<div class="filters">
-      <div class="chips" role="group" aria-label="按协议或类型筛选">
+      <div class="chips" role="group" aria-label="可组合筛选；免费与付费互斥">
         <button type="button" class="filter-chip active" data-filter="all">全部 <span class="n">${welfareSites.length}</span></button>
         <button type="button" class="filter-chip" data-filter="claude">Claude Code</button>
-        <button type="button" class="filter-chip" data-filter="openai">Codex / OpenAI</button>
+        <button type="button" class="filter-chip" data-filter="openai">OpenAI 协议</button>
         <button type="button" class="filter-chip" data-filter="free">免费</button>
         <button type="button" class="filter-chip" data-filter="paid">付费</button>
         <button type="button" class="filter-chip" data-filter="checkin">有签到</button>
@@ -230,7 +177,18 @@ export function renderHtml({ meta, sites, live, css, groups = [], history, archi
       ${welfareSites.map((s) => siteCard(s, byId.get(s.id), meta.repoUrl)).join('')}
     </div>
   </section>
-${modelsTable(welfareSites, byId)}
+  <p class="directory-links"><a href="models/">全部模型与价格 →</a><a href="compare/">用量折算对比 →</a><a href="status/">可用性历史 →</a></p>
+  <div id="compare-bar" class="compare-bar" hidden>
+    <span data-compare-count></span><div data-compare-list class="compare-list"></div>
+    <button class="btn btn-primary" type="button" data-compare-open disabled>开始对比</button>
+    <button type="button" class="compare-remove" data-compare-clear>清空</button>
+  </div>
+  <dialog id="platform-comparison" aria-labelledby="comparison-title">
+    <div class="dialog-heading"><h2 id="comparison-title">平台对比</h2><button type="button" class="compare-remove" data-compare-close>关闭</button></div>
+    <p class="hint">不同计价单位分别展示，不作混合排名。</p>
+    <div class="comparison-table table-wrap"><table></table></div>
+    <div class="comparison-cards"></div>
+  </dialog>
 ${recentSection(groups, history, new Set([...sites, ...archived].map((s) => s.id)))}
 ${archiveSection(archived)}
   <section id="faq">
@@ -238,60 +196,7 @@ ${archiveSection(archived)}
     <p class="hint">踩坑集中在这四个。</p>
     ${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n    ')}
   </section>
-<script>
-document.querySelectorAll('.copy').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var pre = btn.previousElementSibling;
-    navigator.clipboard.writeText(pre.innerText).then(function () {
-      btn.textContent = '已复制 ✓';
-      setTimeout(function () { btn.textContent = '复制配置'; }, 1800);
-    });
-  });
-});
-
-// 首页筛选：纯前端，不改数据、不加依赖；关掉 JS 时只是筛选按钮不生效，表格照样完整
-(function () {
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
-  var rows = Array.prototype.slice.call(document.querySelectorAll('#site-rows .row:not(.head)'));
-  var search = document.querySelector('.site-search');
-  var count = document.querySelector('.filter-count');
-  var empty = document.querySelector('.filter-empty');
-  if (!chips.length || !rows.length) return;
-  var active = 'all';
-
-  function match(row) {
-    var protocols = row.getAttribute('data-protocols') || '';
-    if (active === 'claude' && protocols.indexOf('anthropic') < 0) return false;
-    if (active === 'openai' && protocols.indexOf('openai') < 0) return false;
-    if (active === 'free' && row.getAttribute('data-paid') === '1') return false;
-    if (active === 'paid' && row.getAttribute('data-paid') !== '1') return false;
-    if (active === 'checkin' && row.getAttribute('data-checkin') !== '1') return false;
-    var q = (search && search.value ? search.value : '').trim().toLowerCase();
-    return !q || (row.getAttribute('data-search') || '').toLowerCase().indexOf(q) >= 0;
-  }
-
-  function apply() {
-    var shown = 0;
-    rows.forEach(function (row) {
-      var ok = match(row);
-      row.classList.toggle('hide', !ok);
-      if (ok) shown += 1;
-    });
-    if (count) count.textContent = shown + ' / ' + rows.length + ' 个站点';
-    if (empty) empty.hidden = shown > 0;
-  }
-
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      active = chip.getAttribute('data-filter');
-      chips.forEach(function (c) { c.classList.toggle('active', c === chip); });
-      apply();
-    });
-  });
-  if (search) search.addEventListener('input', apply);
-  apply();
-})();
-</script>`;
+`;
 
   // ItemList 让搜索引擎和 AI 抓取时知道这页是「福利站的清单」，每项指向各自的详情页
   const itemList = {

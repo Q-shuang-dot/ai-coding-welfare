@@ -311,11 +311,58 @@ tr.shut td { color: var(--fg-dim); }
   .site-search { flex-basis: 100%; max-width: none; }
   .filter-count { margin-left: 0; }
 }
+
+/* Directory tools stay compact; full advantages remain visible. */
+[hidden] { display: none !important; }
+.directory-links { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 14px; }
+.inline-copy { margin: 0 0 0 6px; padding: 2px 6px; }
+.compare-pick { font-size: 12px; color: var(--fg-dim); display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
+.compare-pick input { accent-color: var(--accent); }
+.compare-bar { position: fixed; left: 50%; transform: translateX(-50%); width: min(1080px, calc(100% - 32px)); bottom: 12px; z-index: 25; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; padding: 12px 16px; background: var(--card); border: 1px solid var(--accent); border-radius: 14px; box-shadow: 0 8px 32px #0f172a22; font-size: 13px; }
+.compare-bar .btn { padding: 7px 12px; cursor: pointer; border: 0; }
+.compare-bar button:disabled { opacity: .5; cursor: default; }
+.compare-list { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
+.compare-remove { background: var(--bg-soft); color: var(--fg); border: 1px solid var(--line); padding: 5px 9px; border-radius: 7px; cursor: pointer; font: inherit; font-size: 12px; }
+#platform-comparison { width: min(1050px, calc(100% - 24px)); max-height: 85vh; padding: 20px; border: 1px solid var(--line); border-radius: 16px; color: var(--fg); background: var(--card); }
+#platform-comparison::backdrop { background: #0f172a88; }
+.dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+#platform-comparison table { table-layout: fixed; min-width: 620px; }
+#platform-comparison th, #platform-comparison td { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+#platform-comparison caption { text-align: left; padding: 10px; color: var(--fg-dim); }
+.interaction-status:not(:empty) { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--fg); color: white; font-size: 13px; z-index: 100; pointer-events: none; }
+[role=tablist] { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+[role=tab] { border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; background: var(--card); color: var(--fg-dim); cursor: pointer; }
+[role=tab][aria-selected=true] { border-color: var(--accent); color: var(--accent-2); background: var(--bg-soft); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 861px) { #site-rows .compare-pick { flex-basis: 100%; margin-top: 5px; } #site-rows .actions { gap: 6px; } #site-rows .actions .btn { padding: 6px 8px; font-size: 12px; } }
+@media (max-width: 640px) { .compare-bar { bottom: 8px; padding: 10px; } #platform-comparison { padding: 12px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+.comparison-cards { display: none; }
+#platform-comparison th:first-child { width: 110px; }
+@media (max-width: 640px) {
+  .comparison-table { display: none; }
+  .comparison-cards { display: block; }
+  .comparison-cards article + article { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 12px; }
+  .comparison-cards h3 { margin: 4px 0 12px; color: var(--accent-2); }
+  .comparison-cards dl { margin: 0; font-size: 13px; }
+  .comparison-cards dt { font-weight: 600; margin-top: 12px; }
+  .comparison-cards dd { margin: 2px 0 0; color: var(--fg-dim); overflow-wrap: anywhere; }
+
+  #site-rows .compare-pick { margin-left: auto; }
+}
+
+#site-rows .status { display: block; }
+.site-identity { display: flex; align-items: center; gap: 8px; }
+.site-identity > span:last-child { min-width: 0; }
+@media (max-width: 860px) { #site-rows .status { display: flex; justify-content: space-between; gap: 8px; } }
+
+section[id] { scroll-margin-top: 110px; }
 </style>
 </head>
 <body>
 <div class="topbar-stripe"></div>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../models/">模型价格</a><a class="navlink" href="../../compare/">用量对比</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
 <div class="wrap">
   <header class="hero">
     <p class="crumb"><a href="../../">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</a> › 蚂蚁数科 MaaS</p>
@@ -342,5 +389,7 @@ tr.shut td { color: var(--fg-dim); }
     <p>数据快照时间：2026-12-30 08:37 UTC · 由 <a href="https://github.com/Q-shuang-dot/ai-coding-welfare">github.com/Q-shuang-dot/ai-coding-welfare</a> 自动生成</p>
   </footer>
 </div>
+<div id="interaction-status" class="interaction-status" role="status" aria-live="polite"></div>
+<script defer src="../../assets/app.js?v=6d1eb4a33929"></script>
 </body>
 </html>

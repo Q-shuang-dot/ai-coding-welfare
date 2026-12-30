@@ -24,7 +24,7 @@ export function summaryTags(site, lang = 'zh') {
   const protocols = publishedProtocols(site);
   return [
     ...(protocols.includes('anthropic') ? ['Claude Code'] : []),
-    ...(protocols.includes('openai') ? ['Codex / OpenAI'] : []),
+    ...(protocols.includes('openai') ? [lang === 'en' ? 'OpenAI API' : 'OpenAI 协议'] : []),
     ...(!protocols.length ? [t.dashboard] : []),
     ...((lang === 'en' ? site.register?.summaryEn : site.register?.summary)
       ? [`${t.gate}: ${lang === 'en' ? site.register.summaryEn : site.register.summary}`] : []),

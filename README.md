@@ -32,12 +32,12 @@
 
 > 以下平台以第三方中转 / 公益站为主，也收录官方平台和 AI 助手的免费额度；本仓库只做信息聚合。
 
-<p><strong><a href="https://q-shuang-dot.github.io/ai-coding-welfare/#welfare">🔎 搜索 / 筛选平台 →</a></strong> · 按 Claude Code、Codex、签到筛选，也可搜索优势与注册条件。工具标签按已登记的公开接入地址展示；自动探测不等于赠金到账核验。</p>
+<p><strong><a href="https://q-shuang-dot.github.io/ai-coding-welfare/#welfare">🔎 搜索 / 筛选平台 →</a></strong> · 按 Claude Code、OpenAI 协议、签到组合筛选，也可搜索优势与注册条件。工具标签按已登记的公开接入地址展示；自动探测不等于赠金到账核验。</p>
 
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>DoCode <sub>🟢 在线</sub></strong> · 首日福利 <strong>300 站内刀</strong> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 邮箱验证 · 填码领额</sub></p>
+<p><strong>DoCode <sub>🟢 在线</sub></strong> · 首日福利 <strong>300 站内刀</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 填码领额</sub></p>
 <p>表单要手填邀请码 1Qof，漏填只有 50 刀</p>
 <p><strong><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-docode">领取与配置</a> · 邀请码: <code>1Qof</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+DoCode&amp;site=DoCode+%28docode%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-02</sub></p>
@@ -48,7 +48,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>AgentRouter 🔥 <sub>🟢 在线</sub></strong> · 首日福利 <strong>$175</strong> · <sub>日常 $25/天</sub> · <sub>Claude Code · Codex / OpenAI · 登记门槛: GitHub / LinuxDO · 领额需重登</sub></p>
+<p><strong>AgentRouter 🔥 <sub>🟢 在线</sub></strong> · 首日福利 <strong>$175</strong> · <sub>日常 $25/天</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: GitHub / LinuxDO · 领额需重登</sub></p>
 <p>额度没到账先退出重登一次</p>
 <p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-agentrouter">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+AgentRouter&amp;site=AgentRouter+%28agentrouter%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 部分数据沿用自 2026-11-10 02:47 UTC · 人工核对 2026-11-02</sub></p>
@@ -59,7 +59,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Picode <sub>🟢 在线</sub></strong> · 首日福利 <strong>$5</strong> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 赠金需添加客服</sub></p>
+<p><strong>Picode <sub>🟢 在线</sub></strong> · 首日福利 <strong>$5</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 赠金需添加客服</sub></p>
 <p><strong>与 Claude、OpenAI 官方同步上线最新模型</strong>；模型纯血<strong>100%</strong>；注册添加客服送 <strong>$5</strong>；学生送 <strong>$15</strong>；所有人邀请返利 <strong>3%</strong>；技术博客博主来联系合作，返利 <strong>5%</strong> + <strong>$50</strong> 试用（以站方规则为准）</p>
 <p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-picode">领取与配置</a> · 邀请码: <code>4726dd7d</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Picode&amp;site=Picode+%28picode%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-12-30</sub></p>
@@ -70,7 +70,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Redapi <sub>🟢 在线</sub></strong> · 首日福利 <strong>$50</strong> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 邮箱白名单 · 进群领额</sub></p>
+<p><strong>Redapi <sub>🟢 在线</sub></strong> · 首日福利 <strong>$50</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱白名单 · 进群领额</sub></p>
 <p>进群：894796942绑定账号送50$</p>
 <p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-redapi">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Redapi&amp;site=Redapi+%28redapi%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-24</sub></p>
@@ -81,7 +81,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>ArcaBox（方舟 Ai） <sub>🟢 在线</sub></strong> · 首日福利 以站内为准 · <sub>Codex / OpenAI · 登记门槛: 邮箱条件与额度需核对</sub></p>
+<p><strong>ArcaBox（方舟 Ai） <sub>🟢 在线</sub></strong> · 首日福利 以站内为准 · <sub>OpenAI 协议 · 登记门槛: 邮箱条件与额度需核对</sub></p>
 <p>ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。</p>
 <p><strong><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-arcabox">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89&amp;site=ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89+%28arcabox%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-12-29</sub></p>
@@ -92,7 +92,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>熊猫API 💳 <sub>🟢 在线</sub></strong> · 首日福利 <strong>200 额度</strong> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 邮箱有限制 · 试用后付费</sub></p>
+<p><strong>熊猫API 💳 <sub>🟢 在线</sub></strong> · 首日福利 <strong>200 额度</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱有限制 · 试用后付费</sub></p>
 <p>付费站：200 额度≈¥0.9，无签到</p>
 <p><strong><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-api520">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E7%86%8A%E7%8C%ABAPI&amp;site=%E7%86%8A%E7%8C%ABAPI+%28api520%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-02</sub></p>
@@ -103,7 +103,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>哈吉米 API <sub>🟢 在线</sub></strong> · 首日福利 <strong>$2</strong> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 邮箱验证 · 按工具选密钥分组</sub></p>
+<p><strong>哈吉米 API <sub>🟢 在线</sub></strong> · 首日福利 <strong>$2</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 按工具选密钥分组</sub></p>
 <p><strong>充值比例 ¥1=$1</strong>；注册送 1 刀 + 进群：301531092 送 1 刀</p>
 <p><strong><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-hajimi">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%93%88%E5%90%89%E7%B1%B3+API&amp;site=%E5%93%88%E5%90%89%E7%B1%B3+API+%28hajimi%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 部分数据沿用自 2026-12-27 22:16 UTC · 人工核对 2026-12-03</sub></p>
@@ -114,7 +114,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>大汉 API <sub>🟢 在线</sub></strong> · 首日福利 站内公示 · <sub>日常 支持签到</sub> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 邮箱验证 · 每日签到</sub></p>
+<p><strong>大汉 API <sub>🟢 在线</sub></strong> · 首日福利 站内公示 · <sub>日常 支持签到</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 每日签到</sub></p>
 <p>免费额度靠每日签到，注册赠送数字未公开</p>
 <p><strong><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-dahanxingbang">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%A4%A7%E6%B1%89+API&amp;site=%E5%A4%A7%E6%B1%89+API+%28dahanxingbang%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-10</sub></p>
@@ -125,7 +125,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>肖恩AI <sub>🟢 在线</sub></strong> · 首日福利 <strong>≈14000 积分</strong> · <sub>日常 ≈2000 积分/天</sub> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 仅 QQ 邮箱 · 填码加额</sub></p>
+<p><strong>肖恩AI <sub>🟢 在线</sub></strong> · 首日福利 <strong>≈14000 积分</strong> · <sub>日常 ≈2000 积分/天</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 仅 QQ 邮箱 · 填码加额</sub></p>
 <p><strong>仅 QQ 邮箱</strong>；邀请码填 MVU8GX 多 5000</p>
 <p><strong><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-supxh">领取与配置</a> · 邀请码: <code>MVU8GX</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E8%82%96%E6%81%A9AI&amp;site=%E8%82%96%E6%81%A9AI+%28supxh%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-02</sub></p>
@@ -136,7 +136,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>api456.me <sub>🟢 在线</sub></strong> · 首日福利 <strong>$50</strong> · <sub>日常 $10/天</sub> · <sub>Codex / OpenAI · 登记门槛: 登记为 GitHub 登录，表单为准</sub></p>
+<p><strong>api456.me <sub>🟢 在线</sub></strong> · 首日福利 <strong>$50</strong> · <sub>日常 $10/天</sub> · <sub>OpenAI 协议 · 登记门槛: 登记为 GitHub 登录，表单为准</sub></p>
 <p><strong>只能 GitHub 登录</strong>；额度进后台核对</p>
 <p><strong><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-api456">领取与配置</a> · 邀请码: <code>zmza</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+api456.me&amp;site=api456.me+%28api456%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-02</sub></p>
@@ -158,7 +158,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>Long的AI <sub>🟢 在线</sub></strong> · 首日福利 免费 · <sub>Claude Code · Codex / OpenAI · 登记门槛: GitHub 账号满 120 天</sub></p>
+<p><strong>Long的AI <sub>🟢 在线</sub></strong> · 首日福利 免费 · <sub>Claude Code · OpenAI 协议 · 登记门槛: GitHub 账号满 120 天</sub></p>
 <p>GitHub 账号需满 120 天</p>
 <p><strong><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a></strong> · <a href="#site-aaawinn">领取与配置</a> · 邀请码: <code>ijFL</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Long%E7%9A%84AI&amp;site=Long%E7%9A%84AI+%28aaawinn%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 部分数据沿用自 2026-11-16 06:28 UTC · 人工核对 2026-11-02</sub></p>
@@ -169,7 +169,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>新疆幻城网安 <sub>🟢 在线</sub></strong> · 首日福利 <strong>30000 站内刀</strong> · <sub>日常 支持签到</sub> · <sub>Claude Code · Codex / OpenAI · 登记门槛: 邮箱验证 · 额度需转钱包</sub></p>
+<p><strong>新疆幻城网安 <sub>🟢 在线</sub></strong> · 首日福利 <strong>30000 站内刀</strong> · <sub>日常 支持签到</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 额度需转钱包</sub></p>
 <p>邀请额度转钱包要填 49990</p>
 <p><strong><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-hcnsec">领取与配置</a> · 邀请码: <code>3J8z</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89&amp;site=%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89+%28hcnsec%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-02</sub></p>
@@ -180,7 +180,7 @@
 <table width="100%">
 <tbody><tr>
 <td width="10000" valign="top">
-<p><strong>OmniAI <sub>🟡 探测受限</sub></strong> · 首日福利 <strong>376 站内刀</strong> · <sub>日常 288 站内刀/天</sub> · <sub>Claude Code · Codex / OpenAI · 登记门槛: TG 机器人领取必填邀请码</sub></p>
+<p><strong>OmniAI <sub>🟡 探测受限</sub></strong> · 首日福利 <strong>376 站内刀</strong> · <sub>日常 288 站内刀/天</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: TG 机器人领取必填邀请码</sub></p>
 <p><strong>注册要 TG 机器人发邀请码</strong>；签到每天 +<strong>$10</strong></p>
 <p><strong><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-omniai">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+OmniAI&amp;site=OmniAI+%28omniai%29">反馈失效 / 纠错</a></p>
 <p><sub>探测: 探测受限 · 2026-12-30 08:37 UTC · 人工核对 2026-12-25</sub></p>
@@ -278,17 +278,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "docode"
 
-[model_providers.docode]
+[model_providers."docode"]
 name = "DoCode"
 base_url = "https://docode.cc/v1"
 env_key = "DOCODE_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -419,17 +421,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "gpt-6.3-astra"
 model_provider = "agentrouter"
 
-[model_providers.agentrouter]
+[model_providers."agentrouter"]
 name = "AgentRouter"
 base_url = "https://agentrouter.org/v1"
 env_key = "AGENTROUTER_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -545,17 +549,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "picode"
 
-[model_providers.picode]
+[model_providers."picode"]
 name = "Picode"
 base_url = "https://api.picode.ai/v1"
 env_key = "PICODE_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -657,17 +663,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "redapi"
 
-[model_providers.redapi]
+[model_providers."redapi"]
 name = "Redapi"
 base_url = "https://redapi.vip/v1"
 env_key = "REDAPI_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -754,13 +762,15 @@ curl -s https://redapi.vip/v1/chat/completions \
 
 **接入配置**
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "arcabox"
 
-[model_providers.arcabox]
+[model_providers."arcabox"]
 name = "ArcaBox（方舟 Ai）"
 base_url = "https://arcabox.org/v1"
 env_key = "ARCABOX_API_KEY"
@@ -1044,17 +1054,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "gpt-6.3-astra"
 model_provider = "api520"
 
-[model_providers.api520]
+[model_providers."api520"]
 name = "熊猫API"
 base_url = "https://api520.pro/v1"
 env_key = "API520_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -1137,7 +1149,7 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 部分字段已沿用 58 小时前的旧数据，来源为 `2026-12-27 22:16 UTC`；其他字段可能已更新
+- ⚠ 部分字段已沿用 59 小时前的旧数据，来源为 `2026-12-27 22:16 UTC`；其他字段可能已更新
 - 站点名称：**哈吉米 API**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
@@ -1181,17 +1193,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "hajimi"
 
-[model_providers.hajimi]
+[model_providers."hajimi"]
 name = "哈吉米 API"
 base_url = "https://api.hajimi.men/v1"
 env_key = "HAJIMI_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -1336,17 +1350,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "gpt-6.3-astra"
 model_provider = "dahanxingbang"
 
-[model_providers.dahanxingbang]
+[model_providers."dahanxingbang"]
 name = "大汉 API"
 base_url = "https://ai.dahanxingbang.dpdns.org/v1"
 env_key = "DAHANXINGBANG_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -1463,17 +1479,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "supxh"
 
-[model_providers.supxh]
+[model_providers."supxh"]
 name = "肖恩AI"
 base_url = "https://free.supxh.xin/v1"
 env_key = "SUPXH_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -1560,17 +1578,19 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 
 **接入配置**
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "api456"
 
-[model_providers.api456]
+[model_providers."api456"]
 name = "api456.me"
 base_url = "https://api456.me/v1"
 env_key = "API456_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -1712,7 +1732,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 部分字段已沿用 1058 小时前的旧数据，来源为 `2026-11-16 06:28 UTC`；其他字段可能已更新
+- ⚠ 部分字段已沿用 1059 小时前的旧数据，来源为 `2026-11-16 06:28 UTC`；其他字段可能已更新
 - 站点名称：**Long的AI**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
@@ -1750,17 +1770,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "aaawinn"
 
-[model_providers.aaawinn]
+[model_providers."aaawinn"]
 name = "Long的AI"
 base_url = "https://aaawinn.xyz/v1"
 env_key = "AAAWINN_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -1884,17 +1906,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "hcnsec"
 
-[model_providers.hcnsec]
+[model_providers."hcnsec"]
 name = "新疆幻城网安"
 base_url = "https://api.hcnsec.cn/v1"
 env_key = "HCNSEC_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>
@@ -2019,17 +2043,19 @@ claude
 
 </details>
 
-<details><summary><b>Codex CLI</b>（OpenAI 兼容，写入 <code>~/.codex/config.toml</code>）</summary>
+<details><summary><b>Codex CLI</b>（Responses 配置模板，写入 <code>~/.codex/config.toml</code>）</summary>
+
+当前 Codex 使用 Responses API。此模板要求站点、Key 与所选模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。启动前还需设置 env_key 指定的 API Key 环境变量。
 
 ```toml
 model = "<登录后台查看可用模型名>"
 model_provider = "omniai"
 
-[model_providers.omniai]
+[model_providers."omniai"]
 name = "OmniAI"
 base_url = "https://sub.omniai.cc/v1"
 env_key = "OMNIAI_API_KEY"
-wire_api = "chat"
+wire_api = "responses"
 ```
 
 </details>

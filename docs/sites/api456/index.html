@@ -311,18 +311,66 @@ tr.shut td { color: var(--fg-dim); }
   .site-search { flex-basis: 100%; max-width: none; }
   .filter-count { margin-left: 0; }
 }
+
+/* Directory tools stay compact; full advantages remain visible. */
+[hidden] { display: none !important; }
+.directory-links { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 14px; }
+.inline-copy { margin: 0 0 0 6px; padding: 2px 6px; }
+.compare-pick { font-size: 12px; color: var(--fg-dim); display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
+.compare-pick input { accent-color: var(--accent); }
+.compare-bar { position: fixed; left: 50%; transform: translateX(-50%); width: min(1080px, calc(100% - 32px)); bottom: 12px; z-index: 25; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; padding: 12px 16px; background: var(--card); border: 1px solid var(--accent); border-radius: 14px; box-shadow: 0 8px 32px #0f172a22; font-size: 13px; }
+.compare-bar .btn { padding: 7px 12px; cursor: pointer; border: 0; }
+.compare-bar button:disabled { opacity: .5; cursor: default; }
+.compare-list { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
+.compare-remove { background: var(--bg-soft); color: var(--fg); border: 1px solid var(--line); padding: 5px 9px; border-radius: 7px; cursor: pointer; font: inherit; font-size: 12px; }
+#platform-comparison { width: min(1050px, calc(100% - 24px)); max-height: 85vh; padding: 20px; border: 1px solid var(--line); border-radius: 16px; color: var(--fg); background: var(--card); }
+#platform-comparison::backdrop { background: #0f172a88; }
+.dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+#platform-comparison table { table-layout: fixed; min-width: 620px; }
+#platform-comparison th, #platform-comparison td { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+#platform-comparison caption { text-align: left; padding: 10px; color: var(--fg-dim); }
+.interaction-status:not(:empty) { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--fg); color: white; font-size: 13px; z-index: 100; pointer-events: none; }
+[role=tablist] { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+[role=tab] { border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; background: var(--card); color: var(--fg-dim); cursor: pointer; }
+[role=tab][aria-selected=true] { border-color: var(--accent); color: var(--accent-2); background: var(--bg-soft); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 861px) { #site-rows .compare-pick { flex-basis: 100%; margin-top: 5px; } #site-rows .actions { gap: 6px; } #site-rows .actions .btn { padding: 6px 8px; font-size: 12px; } }
+@media (max-width: 640px) { .compare-bar { bottom: 8px; padding: 10px; } #platform-comparison { padding: 12px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+.comparison-cards { display: none; }
+#platform-comparison th:first-child { width: 110px; }
+@media (max-width: 640px) {
+  .comparison-table { display: none; }
+  .comparison-cards { display: block; }
+  .comparison-cards article + article { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 12px; }
+  .comparison-cards h3 { margin: 4px 0 12px; color: var(--accent-2); }
+  .comparison-cards dl { margin: 0; font-size: 13px; }
+  .comparison-cards dt { font-weight: 600; margin-top: 12px; }
+  .comparison-cards dd { margin: 2px 0 0; color: var(--fg-dim); overflow-wrap: anywhere; }
+
+  #site-rows .compare-pick { margin-left: auto; }
+}
+
+#site-rows .status { display: block; }
+.site-identity { display: flex; align-items: center; gap: 8px; }
+.site-identity > span:last-child { min-width: 0; }
+@media (max-width: 860px) { #site-rows .status { display: flex; justify-content: space-between; gap: 8px; } }
+
+section[id] { scroll-margin-top: 110px; }
 </style>
 </head>
 <body>
 <div class="topbar-stripe"></div>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../models/">模型价格</a><a class="navlink" href="../../compare/">用量对比</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
 <div class="wrap">
   <header class="hero">
     <p class="crumb"><a href="../../">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</a> › api456.me</p>
     <h1>api456.me</h1>
     <p class="sub">New API 中转站 · 注册送$20，每日签到，支持 OpenAI 协议</p>
-    <p class="tags"><span class="tag">Codex / OpenAI</span><span class="tag">登记门槛: 登记为 GitHub 登录，表单为准</span></p>
+    <p class="tags"><span class="tag">OpenAI 协议</span><span class="tag">登记门槛: 登记为 GitHub 登录，表单为准</span></p>
     <p class="verification">探测: 可达 · 2026-12-30 08:37 UTC · 人工核对 2026-11-02</p>
+<p class="invite-code">邀请码 <code>zmza</code><button class="copy inline-copy" type="button" data-copy-text="zmza">复制邀请码</button></p>
     
     <div class="pills">
       <span class="pill"><span class="dot up"></span> 在线</span>
@@ -348,17 +396,17 @@ tr.shut td { color: var(--fg-dim); }
   <section><h2>为什么值得注册</h2><ul class="hl"><li>从本页邀请链接注册即得 $20 额度，邀请码 zmza 可再得 $20，首日合计 $30</li><li>每日签到支持，长期白嫖有续命来源</li><li>OpenAI 兼容协议，Claude Code / Codex / Cursor 都能直连</li><li>定价页免登录可读（/api/pricing 公开返回）</li></ul></section>
   
   <section><h2>注册要求</h2><ul class="hl"><li>从本页邀请链接进入注册（带 ?aff=zmza），邀请额度才会发放</li><li>只能用 GitHub 授权登录</li><li>注册需要邮箱验证码并有人机校验</li></ul></section>
-  <section id="config"><h2>接入配置</h2><h3>Codex CLI（写入 <code>~/.codex/config.toml</code>）</h3>
-      <pre><code>model = &quot;&lt;登录后台查看可用模型名&gt;&quot;
+  <section id="config"><h2>接入配置</h2><h3>Codex CLI · Responses 配置模板</h3><p class="notice">当前 Codex 使用 Responses API。此模板要求站点、Key 与模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。</p><p class="hint">将以下内容合并到用户目录的 <code>.codex/config.toml</code>（Windows：<code>%USERPROFILE%\.codex\config.toml</code>；macOS / Linux：<code>~/.codex/config.toml</code>），再设置 API Key：</p><pre><code>model = &quot;&lt;登录后台查看可用模型名&gt;&quot;
 model_provider = &quot;api456&quot;
 
-[model_providers.api456]
+[model_providers.&quot;api456&quot;]
 name = &quot;api456.me&quot;
 base_url = &quot;https://api456.me/v1&quot;
 env_key = &quot;API456_API_KEY&quot;
-wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">复制配置</button>
-      <h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3>
-      <p class="hint">只需两项：Base URL = <code>https://api456.me/v1</code>，API Key = 站点后台创建的 Key。</p></section>
+wire_api = &quot;responses&quot;</code></pre><button class="copy" type="button">复制配置</button><div data-os-tabs><div role="tablist" aria-label="操作系统" hidden><button type="button" role="tab" id="codex-tab-0" aria-controls="codex-panel-0" aria-selected="true">Windows PowerShell</button><button type="button" role="tab" id="codex-tab-1" aria-controls="codex-panel-1" aria-selected="false">macOS</button><button type="button" role="tab" id="codex-tab-2" aria-controls="codex-panel-2" aria-selected="false">Linux</button></div><div role="tabpanel" id="codex-panel-0" aria-labelledby="codex-tab-0"><p class="hint">Windows PowerShell</p><pre><code>$env:API456_API_KEY = '你在站点后台创建的 Key'
+codex</code></pre><button class="copy" type="button">复制配置</button></div><div role="tabpanel" id="codex-panel-1" aria-labelledby="codex-tab-1"><p class="hint">macOS</p><pre><code>export API456_API_KEY='你在站点后台创建的 Key'
+codex</code></pre><button class="copy" type="button">复制配置</button></div><div role="tabpanel" id="codex-panel-2" aria-labelledby="codex-tab-2"><p class="hint">Linux</p><pre><code>export API456_API_KEY='你在站点后台创建的 Key'
+codex</code></pre><button class="copy" type="button">复制配置</button></div></div><h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3><p class="hint">Base URL：<code>https://api456.me/v1</code><button class="copy inline-copy" type="button" data-copy-text="https://api456.me/v1">复制 Base URL</button>；API Key 使用站点后台创建的 Key。</p></section>
   <section><h2>如何继续拿额度</h2><ul class="hl"><li>每日签到领额度（登录后台操作）</li><li>邀请他人注册，邀请双方各得 $20</li></ul></section>
   <section><h2>⚠️ 使用前必读</h2><ul class="hl"><li>额度数字站点公开接口不暴露，注册后进后台核对实际到账</li><li>站点挂在 Cloudflare 后面，匿名探测可能被 WAF 拦，属正常防护</li><li>上游为第三方中转，模型与倍率随公告调整，别当稳定生产通道用</li></ul></section>
   <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自动探测 41 次，在线 41 次（<b>100%</b>）。</p>
@@ -380,16 +428,7 @@ wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">复�
     <p class="hint">额度用完了就换一家，各站额度互不影响。</p>
     <ul class="hl"><li><a href="../docode/">DoCode</a> — New API 中转站 · 注册送 50 站内刀，注册时填邀请码 1Qof 再加 250，首日 300 刀，Claude 与 GPT 都在架上</li><li><a href="../agentrouter/">AgentRouter</a> — AI Coding 公益站 · 注册即送额度，签到每日续命</li><li><a href="../picode/">Picode</a> — 与 Claude、OpenAI 官方同步上线最新模型；模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准）；支持 Anthropic（Claude Code）与 OpenAI 协议</li><li><a href="../redapi/">Redapi</a> — Sub2API 统一 AI 网关 · 注册送 $50，OpenAI / Anthropic 双协议，Claude Code、Codex 可直接接入</li><li><a href="../arcabox/">ArcaBox（方舟 Ai）</a> — Sub2API 大模型网关 · 带有邀请参数的注册入口 · 额度、套餐与模型以站内公示为准</li><li><a href="../api520/">熊猫API</a> — New API 付费中转站 · 注册送 100 额度、本页邀请再送 100，151 个模型（Claude Opus 4.6~5 / GPT-6 / Gemini 3.x）按量按次混排</li><li><a href="../hajimi/">哈吉米 API</a> — New API 中转站 · 每日签到 + 邀请奖励双通道，Claude / GPT / 国模 分组建 Key，Claude Code 与 Codex 都能直连</li><li><a href="../dahanxingbang/">大汉 API</a> — New API 福利站 · 邮箱注册 + 每日签到续命，Anthropic / OpenAI 双协议直连；模型清单与倍率要登录后台才看得到</li><li><a href="../supxh/">肖恩AI</a> — 免费大模型API · 注册送5000额度，每日签到1000~3000，邀请双方各得2000</li><li><a href="../matrix/">Matrix</a> — 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000</li><li><a href="../aaawinn/">Long的AI</a> — New API 中转站 · 白嫖分组全部免费、费用 0 元，GitHub 账号满 120 天可注册，GPT 系模型走 Anthropic 协议</li><li><a href="../hcnsec/">新疆幻城网安</a> — New API 公益网关 · 系统名「新疆幻城网安科技公益大模型安全网关」，签到 + 任务 + 邀请都能拿额度，注册即送 30000 站内$，免费分组里有标价 0 元一次的模型</li><li><a href="../omniai/">OmniAI</a> — Sub2API 网关 · 注册 88 站内额度、每日签到连续每天 +10，注册要 TG 机器人发邀请码，Claude Code / Codex 都能直连</li></ul>
   </section>
-<script>
-document.querySelectorAll('.copy').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    navigator.clipboard.writeText(btn.previousElementSibling.innerText).then(function () {
-      btn.textContent = '已复制 ✓';
-      setTimeout(function () { btn.textContent = '复制配置'; }, 1800);
-    });
-  });
-});
-</script>
+
   <footer>
     <ul>
       <li>本页部分注册链接带有<strong>邀请参数</strong>；是否赠送额度或双方获得奖励，以各站当前规则为准。</li>
@@ -401,5 +440,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
     <p>数据快照时间：2026-12-30 08:37 UTC · 由 <a href="https://github.com/Q-shuang-dot/ai-coding-welfare">github.com/Q-shuang-dot/ai-coding-welfare</a> 自动生成</p>
   </footer>
 </div>
+<div id="interaction-status" class="interaction-status" role="status" aria-live="polite"></div>
+<script defer src="../../assets/app.js?v=6d1eb4a33929"></script>
 </body>
 </html>

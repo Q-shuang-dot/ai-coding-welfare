@@ -1,3 +1,4 @@
+import { apiKeyName, codexConfig, copyBlock, osTabs } from './setup.mjs';
 /**
  * 站点详情页 docs/sites/<id>/index.html。
  *
@@ -84,33 +85,22 @@ function configBlocks(site, snap) {
   const om = snap?.defaults?.openai ?? '<登录后台查看可用模型名>';
   const out = [];
 
+  const shell = (value) => "'" + String(value).replace(/'/g, "'\\''") + "'";
+  const powershell = (value) => "'" + String(value).replace(/'/g, "''") + "'";
   if (anth) {
-    out.push(`<h3>Claude Code（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</h3>
-      <pre><code>${esc(
-        [
-          `export ANTHROPIC_BASE_URL=${anth}`,
-          'export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key',
-          `export ANTHROPIC_MODEL=${cm}`,
-          'npm install -g @anthropic-ai/claude-code@latest && claude',
-        ].join('\n'),
-      )}</code></pre><button class="copy" type="button">复制配置</button>`);
+    const vars = { ANTHROPIC_BASE_URL: anth, ANTHROPIC_AUTH_TOKEN: '你在站点后台创建的 Key', ANTHROPIC_MODEL: cm };
+    const unix = Object.entries(vars).map(([key, value]) => 'export ' + key + '=' + shell(value)).join('\n') + '\nclaude';
+    const windows = Object.entries(vars).map(([key, value]) => '$env:' + key + ' = ' + powershell(value)).join('\n') + '\nclaude';
+    out.push('<h3>Claude Code（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</h3><p class="hint">Base URL：<code>' + esc(anth) + '</code><button class="copy inline-copy" type="button" data-copy-text="' + esc(anth) + '">复制 Anthropic Base URL</button>。先安装 Claude Code：<code>npm install -g @anthropic-ai/claude-code@latest</code>；以下配置在当前终端生效。</p>' + osTabs('claude', [['Windows PowerShell', windows], ['macOS', unix], ['Linux', unix]]));
   }
   if (oai) {
-    out.push(`<h3>Codex CLI（写入 <code>~/.codex/config.toml</code>）</h3>
-      <pre><code>${esc(
-        [
-          `model = "${om}"`,
-          `model_provider = "${site.id}"`,
-          '',
-          `[model_providers.${site.id}]`,
-          `name = "${site.name}"`,
-          `base_url = "${oai}"`,
-          `env_key = "${site.id.toUpperCase()}_API_KEY"`,
-          `wire_api = "${site.codexWireApi ?? 'chat'}"`,
-        ].join('\n'),
-      )}</code></pre><button class="copy" type="button">复制配置</button>
-      <h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3>
-      <p class="hint">只需两项：Base URL = <code>${esc(oai)}</code>，API Key = 站点后台创建的 Key。</p>`);
+    const envKey = apiKeyName(site);
+    const toml = codexConfig(site, om);
+    out.push('<h3>Codex CLI · Responses 配置模板</h3><p class="notice">当前 Codex 使用 Responses API。此模板要求站点、Key 与模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。</p><p class="hint">将以下内容合并到用户目录的 <code>.codex/config.toml</code>（Windows：<code>%USERPROFILE%\\.codex\\config.toml</code>；macOS / Linux：<code>~/.codex/config.toml</code>），再设置 API Key：</p>' + copyBlock(toml) + osTabs('codex', [
+      ['Windows PowerShell', '$env:' + envKey + " = '你在站点后台创建的 Key'\ncodex"],
+      ['macOS', 'export ' + envKey + "='你在站点后台创建的 Key'\ncodex"],
+      ['Linux', 'export ' + envKey + "='你在站点后台创建的 Key'\ncodex"],
+    ]) + '<h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3><p class="hint">Base URL：<code>' + esc(oai) + '</code><button class="copy inline-copy" type="button" data-copy-text="' + esc(oai) + '">复制 Base URL</button>；API Key 使用站点后台创建的 Key。</p>');
   }
   if (!anth && !oai) {
     const s = site.setup ?? {};
@@ -153,17 +143,6 @@ function list(title, items, cls = 'hl') {
   if (!items?.length) return '';
   return `<section><h2>${esc(title)}</h2><ul class="${cls}">${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>`;
 }
-
-const COPY_JS = `<script>
-document.querySelectorAll('.copy').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    navigator.clipboard.writeText(btn.previousElementSibling.innerText).then(function () {
-      btn.textContent = '已复制 ✓';
-      setTimeout(function () { btn.textContent = '复制配置'; }, 1800);
-    });
-  });
-});
-</script>`;
 
 /**
  * 归档页：站点已经死了，但旧链接还会被搜到、被群里转发。
@@ -239,6 +218,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
     <p class="sub">${esc(site.subtitle)}</p>
     <p class="tags">${summaryTags(site).map((tag) => `<span class="tag">${esc(tag)}</span>`).join('')}</p>
     <p class="verification">${esc(verificationSummary(site, snap))}</p>
+${site.inviteCode ? '<p class="invite-code">邀请码 <code>' + esc(site.inviteCode) + '</code><button class="copy inline-copy" type="button" data-copy-text="' + esc(site.inviteCode) + '">复制邀请码</button></p>' : ''}
     ${payment ? (site.panel === 'arcabox'
       ? '<p class="notice">💳 站点有订阅或付费入口；价格、额度和计费方式以登录后的站内公示为准。</p>'
       : '<p class="notice">💳 这是付费站：赠送 / 体验额度用完要自己充值，按站内单价计费。</p>') : ''}
@@ -303,7 +283,7 @@ export function renderSitePage({ meta, site, snap, live, css, history, events = 
       .map((s) => `<li><a href="../${esc(s.id)}/">${esc(s.name)}</a> — ${esc(s.subtitle)}</li>`)
       .join('')}</ul>
   </section>
-${COPY_JS}`;
+`;
 
   return pageShell({
     meta,

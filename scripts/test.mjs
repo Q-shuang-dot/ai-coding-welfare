@@ -13,6 +13,7 @@ import { appendSample, compact, uptime, byDay, coverage, pruneHistory, EMPTY_HIS
 import { groupByDay, renderAtom, summarize, icon } from './lib/changelog.mjs';
 import { renderSitePage } from './lib/render-site-page.mjs';
 import { renderComparePage, renderStatusPage, renderChangelogPage, estimateTurns } from './lib/render-aux-pages.mjs';
+import { renderModelsPage } from './lib/render-models-page.mjs';
 import { renderHtml } from './lib/render-html.mjs';
 import { sitesApi, statusApi } from './lib/api.mjs';
 import { renderReadme } from './lib/render-readme.mjs';
@@ -20,6 +21,7 @@ import { signupRoute, acceptsNew } from './lib/signup.mjs';
 import { activeSites, archivedSites, archivedAt, archivedReason } from './lib/archived.mjs';
 import { telegramText } from './lib/telegram.mjs';
 import { publishedProtocols, summaryTags, verificationSummary, feedbackUrl } from './lib/site-summary.mjs';
+import { apiKeyName, codexConfig } from './lib/setup.mjs';
 import { testPublishing } from './test-publish.mjs';
 import { readFileSync } from 'node:fs';
 
@@ -1092,12 +1094,14 @@ test('JSON-LD 里的 </script> 要被打断，否则脚本块提前闭合、整�
 });
 test('站点详情页给得出可复制的两套配置，Anthropic 的 Base URL 不带 /v1', () => {
   const html = renderSitePage({ meta: META, site: SITE, snap: FIXED_SNAP, live: LIVE, css: '', history: HIST, siblings: [] });
-  assert.match(html, /export ANTHROPIC_BASE_URL=https:\/\/demo\.test\n/);
-  assert.match(html, /ANTHROPIC_MODEL=claude-opus-5/);
+  assert.match(html, /export ANTHROPIC_BASE_URL='https:\/\/demo\.test'\n/);
+  assert.match(html, /ANTHROPIC_MODEL='claude-opus-5'/);
   // config.toml 是写在 HTML 里的，引号已经被转义成 &quot;，这里按渲染后的样子断言
   assert.match(html, /base_url = &quot;https:\/\/demo\.test\/v1&quot;/);
-  assert.match(html, /wire_api = &quot;chat&quot;/);
-  assert.equal(html.match(/<button class="copy"/g).length, 2);
+  assert.match(html, /wire_api = &quot;responses&quot;/);
+  assert.match(html, /仅有 OpenAI 兼容地址不代表已验证 Codex 可用/);
+  assert.match(html, /data-os-tabs/);
+  assert.match(html, /复制 Base URL/);
 });
 test('没有 API 端点的助手页不冒充 Claude Code 配置页', () => {
   const site = {
@@ -1539,7 +1543,7 @@ test('付费站带 💳 和图例，别把试用额度冒充白嫖', () => {
 test('接入标签与筛选只计有值的地址，不把空端点当兼容协议', () => {
   const site = { ...SITE, endpoints: { anthropic: null, openai: 'https://demo.test/v1' }, register: { summary: '仅 QQ 邮箱', summaryEn: 'QQ email only' } };
   assert.deepEqual(publishedProtocols(site), ['openai']);
-  assert.deepEqual(summaryTags(site), ['Codex / OpenAI', '登记门槛: 仅 QQ 邮箱']);
+  assert.deepEqual(summaryTags(site), ['OpenAI 协议', '登记门槛: 仅 QQ 邮箱']);
   assert.ok(summaryTags(site, 'en').includes('Recorded requirements: QQ email only'));
   const html = renderHtml({ meta: META, sites: [site], live: LIVE, css: '' });
   assert.match(html, /data-protocols="openai"/);
@@ -1593,6 +1597,55 @@ test('工作流仅对成功发布的一轮发通知和 Release，并清理工作
   assert.equal((workflow.match(/if: steps\.publish\.outputs\.major != '0' && steps\.publish\.outputs\.pushed == '1'/g) ?? []).length, 2);
   assert.equal((workflow.match(/working-directory:/g) ?? []).length, 2);
   assert.ok(workflow.includes('--target "$PUBLISHED_COMMIT"'));
+});
+
+test('首页分流完整价目表，独立价格页保留按次计价和币种', () => {
+  const home = renderHtml({ meta: META, sites: [SITE], live: LIVE, css: '' });
+  const models = renderModelsPage({ meta: META, sites: [SITE], live: LIVE, css: '' });
+  assert.doesNotMatch(home, /<section id="models">/);
+  assert.match(home, /href="models\/"/);
+  assert.match(models, /<section id="models">/);
+  assert.match(models, /按次/);
+  assert.match(models, /claude-opus-5/);
+  const credits = renderModelsPage({ meta: META, sites: [{...SITE, credits:{unit:'point'}}], live: LIVE, css: '' });
+  assert.match(credits, /积分/);
+  assert.match(credits, /href="..\/compare\/"/);
+});
+test('对比保留完整优势、注册要求与停注限制，并转义输入', () => {
+  const site = {...SITE, remarks:'完整优势 <img src=x> & 条件', inviteCode:'CODE42', register:{summary:'人工审核',requirements:['需要验证邮箱']}};
+  const html = renderHtml({ meta: META, sites:[site], live:{...LIVE, sites:[{...FIXED_SNAP,registerOpen:false}]}, css:'' });
+  assert.match(html, /data-compare-facts="[^"]*完整优势 &lt;img src=x&gt; &amp; 条件/);
+  assert.match(html, /需要验证邮箱/);
+  assert.match(html, /暂停注册，新用户不可领/);
+  assert.match(html, /data-copy-text="CODE42"/);
+  assert.doesNotMatch(html, /<img src=x>/);
+});
+test('README Codex 使用 Responses 模板，通用客户端仍用 Chat Completions', () => {
+  for (const lang of ['zh', 'en']) {
+    const md = renderReadme({meta:META,sites:[SITE],live:LIVE,lang});
+    assert.match(md, /wire_api = "responses"/);
+    assert.doesNotMatch(md, /wire_api = "chat"/);
+    assert.match(md, /chat.completions.create/);
+    assert.match(md, /Responses/);
+  }
+});
+
+test('配置模板正确换行并转义 TOML 字符串，环境变量名可直接使用', () => {
+  const site = {...SITE, id:'demo-api', name:'Demo "quoted"'};
+  const config = codexConfig(site, 'model-name');
+  assert.equal(apiKeyName(site), 'DEMO_API_API_KEY');
+  assert.ok(config.split('\n').length > 6);
+  assert.ok(config.includes('name = ' + JSON.stringify(site.name)));
+  assert.ok(config.includes('[model_providers."demo-api"]'));
+});
+test('每日重置额度不当作每日签到，模型价格页进入站点地图', () => {
+  const site = {...SITE, credits:{dailyQuota:50}};
+  const home = renderHtml({meta:META, sites:[site], live:{...LIVE,sites:[{...FIXED_SNAP,checkinEnabled:false}]},css:''});
+  assert.match(home, /data-checkin="0"/);
+  assert.match(home, /每日重置，不累积/);
+  const build = readFileSync(new URL('./build.mjs', import.meta.url),'utf8');
+  assert.ok(build.includes('models/index.html'));
+  assert.ok(build.includes('base}models/'));
 });
 
 testPublishing(test);

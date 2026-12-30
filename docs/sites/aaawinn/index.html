@@ -311,18 +311,66 @@ tr.shut td { color: var(--fg-dim); }
   .site-search { flex-basis: 100%; max-width: none; }
   .filter-count { margin-left: 0; }
 }
+
+/* Directory tools stay compact; full advantages remain visible. */
+[hidden] { display: none !important; }
+.directory-links { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 14px; }
+.inline-copy { margin: 0 0 0 6px; padding: 2px 6px; }
+.compare-pick { font-size: 12px; color: var(--fg-dim); display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
+.compare-pick input { accent-color: var(--accent); }
+.compare-bar { position: fixed; left: 50%; transform: translateX(-50%); width: min(1080px, calc(100% - 32px)); bottom: 12px; z-index: 25; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; padding: 12px 16px; background: var(--card); border: 1px solid var(--accent); border-radius: 14px; box-shadow: 0 8px 32px #0f172a22; font-size: 13px; }
+.compare-bar .btn { padding: 7px 12px; cursor: pointer; border: 0; }
+.compare-bar button:disabled { opacity: .5; cursor: default; }
+.compare-list { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
+.compare-remove { background: var(--bg-soft); color: var(--fg); border: 1px solid var(--line); padding: 5px 9px; border-radius: 7px; cursor: pointer; font: inherit; font-size: 12px; }
+#platform-comparison { width: min(1050px, calc(100% - 24px)); max-height: 85vh; padding: 20px; border: 1px solid var(--line); border-radius: 16px; color: var(--fg); background: var(--card); }
+#platform-comparison::backdrop { background: #0f172a88; }
+.dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+#platform-comparison table { table-layout: fixed; min-width: 620px; }
+#platform-comparison th, #platform-comparison td { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+#platform-comparison caption { text-align: left; padding: 10px; color: var(--fg-dim); }
+.interaction-status:not(:empty) { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--fg); color: white; font-size: 13px; z-index: 100; pointer-events: none; }
+[role=tablist] { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+[role=tab] { border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; background: var(--card); color: var(--fg-dim); cursor: pointer; }
+[role=tab][aria-selected=true] { border-color: var(--accent); color: var(--accent-2); background: var(--bg-soft); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 861px) { #site-rows .compare-pick { flex-basis: 100%; margin-top: 5px; } #site-rows .actions { gap: 6px; } #site-rows .actions .btn { padding: 6px 8px; font-size: 12px; } }
+@media (max-width: 640px) { .compare-bar { bottom: 8px; padding: 10px; } #platform-comparison { padding: 12px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+.comparison-cards { display: none; }
+#platform-comparison th:first-child { width: 110px; }
+@media (max-width: 640px) {
+  .comparison-table { display: none; }
+  .comparison-cards { display: block; }
+  .comparison-cards article + article { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 12px; }
+  .comparison-cards h3 { margin: 4px 0 12px; color: var(--accent-2); }
+  .comparison-cards dl { margin: 0; font-size: 13px; }
+  .comparison-cards dt { font-weight: 600; margin-top: 12px; }
+  .comparison-cards dd { margin: 2px 0 0; color: var(--fg-dim); overflow-wrap: anywhere; }
+
+  #site-rows .compare-pick { margin-left: auto; }
+}
+
+#site-rows .status { display: block; }
+.site-identity { display: flex; align-items: center; gap: 8px; }
+.site-identity > span:last-child { min-width: 0; }
+@media (max-width: 860px) { #site-rows .status { display: flex; justify-content: space-between; gap: 8px; } }
+
+section[id] { scroll-margin-top: 110px; }
 </style>
 </head>
 <body>
 <div class="topbar-stripe"></div>
-<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
+<nav class="nav"><div class="wrap navrow"><a class="navlink active" href="../../">站点总览</a><a class="navlink" href="../../models/">模型价格</a><a class="navlink" href="../../compare/">用量对比</a><a class="navlink" href="../../status/">可用性</a><a class="navlink" href="../../changelog/">变动日志</a><span class="navspace"></span><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues" target="_blank" rel="noopener">Issue 区</a><a class="navlink" href="https://github.com/Q-shuang-dot/ai-coding-welfare" target="_blank" rel="noopener">GitHub 仓库</a></div></nav>
 <div class="wrap">
   <header class="hero">
     <p class="crumb"><a href="../../">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</a> › Long的AI</p>
     <h1>Long的AI</h1>
     <p class="sub">New API 中转站 · 白嫖分组全部免费、费用 0 元，GitHub 账号满 120 天可注册，GPT 系模型走 Anthropic 协议</p>
-    <p class="tags"><span class="tag">Claude Code</span><span class="tag">Codex / OpenAI</span><span class="tag">登记门槛: GitHub 账号满 120 天</span></p>
+    <p class="tags"><span class="tag">Claude Code</span><span class="tag">OpenAI 协议</span><span class="tag">登记门槛: GitHub 账号满 120 天</span></p>
     <p class="verification">探测: 可达 · 2026-12-30 08:37 UTC · 部分数据沿用自 2026-11-16 06:28 UTC · 人工核对 2026-11-02</p>
+<p class="invite-code">邀请码 <code>ijFL</code><button class="copy inline-copy" type="button" data-copy-text="ijFL">复制邀请码</button></p>
     
     <div class="pills">
       <span class="pill"><span class="dot up"></span> 在线</span>
@@ -337,7 +385,7 @@ tr.shut td { color: var(--fg-dim); }
       <a class="feedback-link" href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Long%E7%9A%84AI&amp;site=Long%E7%9A%84AI+%28aaawinn%29" target="_blank" rel="noopener">反馈失效 / 纠错</a>
     </div>
     <p class="notice">站点关掉了邮箱密码注册，得用 GitHub 登录建号（防批量注册的常规做法）。</p>
-    <p class="hint">⚠ 部分字段已沿用 1058 小时前的旧数据，来源为 2026-11-16 06:28 UTC；其他字段可能已更新。</p>
+    <p class="hint">⚠ 部分字段已沿用 1059 小时前的旧数据，来源为 2026-11-16 06:28 UTC；其他字段可能已更新。</p>
   </header>
 
   <section><h2>能拿多少额度</h2>
@@ -348,22 +396,27 @@ tr.shut td { color: var(--fg-dim); }
   <section><h2>为什么值得注册</h2><ul class="hl"><li>白嫖分组站方公告写明「永久免费」，费用 0 元，2026-09-17 刚更新了 deepseek-v4 相关版本与 4.1，公告说后续 kimi3 会下架</li><li>注册只用 GitHub 授权，不用记密码，但要求 GitHub 账号注册时间满 120 天（站方防脚本刷号）</li><li>三种协议都活着：/v1/chat/completions、/v1/messages、/v1/responses 匿名请求返回 401 而不是 404（2026-09-17 实测）</li><li>白嫖分组的模型来源贴在公开池页面，站方称站点收入全部投进白嫖分组</li></ul></section>
   
   <section><h2>注册要求</h2><ul class="hl"><li>务必从本页邀请链接进入注册（带 ?aff=ijFL），站方公告称带站内邀请码注册可白嫖站内 5 的额度（单位未写明）</li><li>新账号必须使用注册时间至少满 120 天的 GitHub 账号，注册时需同意用户协议与隐私政策</li><li>站点没有邮箱注册入口，也没有每日签到；OAuth 只有 GitHub 一条路</li></ul></section>
-  <section id="config"><h2>接入配置</h2><h3>Claude Code（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</h3>
-      <pre><code>export ANTHROPIC_BASE_URL=https://aaawinn.xyz
-export ANTHROPIC_AUTH_TOKEN=你在站点后台创建的 Key
-export ANTHROPIC_MODEL=&lt;登录后台查看可用模型名&gt;
-npm install -g @anthropic-ai/claude-code@latest &amp;&amp; claude</code></pre><button class="copy" type="button">复制配置</button>
-<h3>Codex CLI（写入 <code>~/.codex/config.toml</code>）</h3>
-      <pre><code>model = &quot;&lt;登录后台查看可用模型名&gt;&quot;
+  <section id="config"><h2>接入配置</h2><h3>Claude Code（Anthropic 兼容，Base URL 不带 <code>/v1</code>）</h3><p class="hint">Base URL：<code>https://aaawinn.xyz</code><button class="copy inline-copy" type="button" data-copy-text="https://aaawinn.xyz">复制 Anthropic Base URL</button>。先安装 Claude Code：<code>npm install -g @anthropic-ai/claude-code@latest</code>；以下配置在当前终端生效。</p><div data-os-tabs><div role="tablist" aria-label="操作系统" hidden><button type="button" role="tab" id="claude-tab-0" aria-controls="claude-panel-0" aria-selected="true">Windows PowerShell</button><button type="button" role="tab" id="claude-tab-1" aria-controls="claude-panel-1" aria-selected="false">macOS</button><button type="button" role="tab" id="claude-tab-2" aria-controls="claude-panel-2" aria-selected="false">Linux</button></div><div role="tabpanel" id="claude-panel-0" aria-labelledby="claude-tab-0"><p class="hint">Windows PowerShell</p><pre><code>$env:ANTHROPIC_BASE_URL = 'https://aaawinn.xyz'
+$env:ANTHROPIC_AUTH_TOKEN = '你在站点后台创建的 Key'
+$env:ANTHROPIC_MODEL = '&lt;登录后台查看可用模型名&gt;'
+claude</code></pre><button class="copy" type="button">复制配置</button></div><div role="tabpanel" id="claude-panel-1" aria-labelledby="claude-tab-1"><p class="hint">macOS</p><pre><code>export ANTHROPIC_BASE_URL='https://aaawinn.xyz'
+export ANTHROPIC_AUTH_TOKEN='你在站点后台创建的 Key'
+export ANTHROPIC_MODEL='&lt;登录后台查看可用模型名&gt;'
+claude</code></pre><button class="copy" type="button">复制配置</button></div><div role="tabpanel" id="claude-panel-2" aria-labelledby="claude-tab-2"><p class="hint">Linux</p><pre><code>export ANTHROPIC_BASE_URL='https://aaawinn.xyz'
+export ANTHROPIC_AUTH_TOKEN='你在站点后台创建的 Key'
+export ANTHROPIC_MODEL='&lt;登录后台查看可用模型名&gt;'
+claude</code></pre><button class="copy" type="button">复制配置</button></div></div>
+<h3>Codex CLI · Responses 配置模板</h3><p class="notice">当前 Codex 使用 Responses API。此模板要求站点、Key 与模型支持 Responses；仅有 OpenAI 兼容地址不代表已验证 Codex 可用。</p><p class="hint">将以下内容合并到用户目录的 <code>.codex/config.toml</code>（Windows：<code>%USERPROFILE%\.codex\config.toml</code>；macOS / Linux：<code>~/.codex/config.toml</code>），再设置 API Key：</p><pre><code>model = &quot;&lt;登录后台查看可用模型名&gt;&quot;
 model_provider = &quot;aaawinn&quot;
 
-[model_providers.aaawinn]
+[model_providers.&quot;aaawinn&quot;]
 name = &quot;Long的AI&quot;
 base_url = &quot;https://aaawinn.xyz/v1&quot;
 env_key = &quot;AAAWINN_API_KEY&quot;
-wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">复制配置</button>
-      <h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3>
-      <p class="hint">只需两项：Base URL = <code>https://aaawinn.xyz/v1</code>，API Key = 站点后台创建的 Key。</p></section>
+wire_api = &quot;responses&quot;</code></pre><button class="copy" type="button">复制配置</button><div data-os-tabs><div role="tablist" aria-label="操作系统" hidden><button type="button" role="tab" id="codex-tab-0" aria-controls="codex-panel-0" aria-selected="true">Windows PowerShell</button><button type="button" role="tab" id="codex-tab-1" aria-controls="codex-panel-1" aria-selected="false">macOS</button><button type="button" role="tab" id="codex-tab-2" aria-controls="codex-panel-2" aria-selected="false">Linux</button></div><div role="tabpanel" id="codex-panel-0" aria-labelledby="codex-tab-0"><p class="hint">Windows PowerShell</p><pre><code>$env:AAAWINN_API_KEY = '你在站点后台创建的 Key'
+codex</code></pre><button class="copy" type="button">复制配置</button></div><div role="tabpanel" id="codex-panel-1" aria-labelledby="codex-tab-1"><p class="hint">macOS</p><pre><code>export AAAWINN_API_KEY='你在站点后台创建的 Key'
+codex</code></pre><button class="copy" type="button">复制配置</button></div><div role="tabpanel" id="codex-panel-2" aria-labelledby="codex-tab-2"><p class="hint">Linux</p><pre><code>export AAAWINN_API_KEY='你在站点后台创建的 Key'
+codex</code></pre><button class="copy" type="button">复制配置</button></div></div><h3>通用客户端（Cherry Studio / Cursor / OpenAI SDK）</h3><p class="hint">Base URL：<code>https://aaawinn.xyz/v1</code><button class="copy inline-copy" type="button" data-copy-text="https://aaawinn.xyz/v1">复制 Base URL</button>；API Key 使用站点后台创建的 Key。</p></section>
   <section><h2>如何继续拿额度</h2><ul class="hl"><li>白嫖分组本身就是长期免费的主力，公告原话是「白嫖的相关模型永久免费」</li><li>拉新时如果邀请额度没到账，可以联系站长（微信 SuperLong1129）手动下发——站方说是脚本刷号太多导致的</li><li>需要更强的模型时可以走付费分组：国模挪到了 0.2 倍率分组，站方称来源是 WorkBuddy</li></ul></section>
   <section><h2>⚠️ 使用前必读</h2><ul class="hl"><li>白嫖分组站方自己讲得很实在：「后续 kimi3 会下架」「白嫖分组模型不怎么维护」——能白嫖的模型会随公告变动，别指望长期跟进新模型</li><li>白嫖分组的 GPT 系模型只支持 Anthropic 协议对接（公告原话：OpenAI 协议有兼容问题），所以下面接入配置要按 Claude Code 的填法走 Anthropic 端点，用 OpenAI 端点接 GPT 会失败</li><li>面板 price=7（¥7 ≈ 站内 $1），但站方又公告「0.2 元等于平台 1 美元」，两处口径对不上；站内「美元」当站内刀看就行，本页不做美元折算</li><li>注册门槛是满 120 天的 GitHub 账号，新号直接被拦；站方一直在公告里抱怨脚本刷号，风控可能继续加码</li><li>站点很新（面板 start_time 是 2026-09-11），规则与稳定性都还在变，自己评估风险</li></ul></section>
   <section><h2>最近 7 天可用性</h2><p class="hint">最近 7 天自动探测 41 次，在线 41 次（<b>100%</b>）。</p>
@@ -385,16 +438,7 @@ wire_api = &quot;chat&quot;</code></pre><button class="copy" type="button">复�
     <p class="hint">额度用完了就换一家，各站额度互不影响。</p>
     <ul class="hl"><li><a href="../docode/">DoCode</a> — New API 中转站 · 注册送 50 站内刀，注册时填邀请码 1Qof 再加 250，首日 300 刀，Claude 与 GPT 都在架上</li><li><a href="../agentrouter/">AgentRouter</a> — AI Coding 公益站 · 注册即送额度，签到每日续命</li><li><a href="../picode/">Picode</a> — 与 Claude、OpenAI 官方同步上线最新模型；模型纯血100%；注册添加客服送 $5；学生送 $15；所有人邀请返利 3%；技术博客博主来联系合作，返利 5% + $50 试用（以站方规则为准）；支持 Anthropic（Claude Code）与 OpenAI 协议</li><li><a href="../redapi/">Redapi</a> — Sub2API 统一 AI 网关 · 注册送 $50，OpenAI / Anthropic 双协议，Claude Code、Codex 可直接接入</li><li><a href="../arcabox/">ArcaBox（方舟 Ai）</a> — Sub2API 大模型网关 · 带有邀请参数的注册入口 · 额度、套餐与模型以站内公示为准</li><li><a href="../api520/">熊猫API</a> — New API 付费中转站 · 注册送 100 额度、本页邀请再送 100，151 个模型（Claude Opus 4.6~5 / GPT-6 / Gemini 3.x）按量按次混排</li><li><a href="../hajimi/">哈吉米 API</a> — New API 中转站 · 每日签到 + 邀请奖励双通道，Claude / GPT / 国模 分组建 Key，Claude Code 与 Codex 都能直连</li><li><a href="../dahanxingbang/">大汉 API</a> — New API 福利站 · 邮箱注册 + 每日签到续命，Anthropic / OpenAI 双协议直连；模型清单与倍率要登录后台才看得到</li><li><a href="../supxh/">肖恩AI</a> — 免费大模型API · 注册送5000额度，每日签到1000~3000，邀请双方各得2000</li><li><a href="../api456/">api456.me</a> — New API 中转站 · 注册送$20，每日签到，支持 OpenAI 协议</li><li><a href="../matrix/">Matrix</a> — 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000</li><li><a href="../hcnsec/">新疆幻城网安</a> — New API 公益网关 · 系统名「新疆幻城网安科技公益大模型安全网关」，签到 + 任务 + 邀请都能拿额度，注册即送 30000 站内$，免费分组里有标价 0 元一次的模型</li><li><a href="../omniai/">OmniAI</a> — Sub2API 网关 · 注册 88 站内额度、每日签到连续每天 +10，注册要 TG 机器人发邀请码，Claude Code / Codex 都能直连</li></ul>
   </section>
-<script>
-document.querySelectorAll('.copy').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    navigator.clipboard.writeText(btn.previousElementSibling.innerText).then(function () {
-      btn.textContent = '已复制 ✓';
-      setTimeout(function () { btn.textContent = '复制配置'; }, 1800);
-    });
-  });
-});
-</script>
+
   <footer>
     <ul>
       <li>本页部分注册链接带有<strong>邀请参数</strong>；是否赠送额度或双方获得奖励，以各站当前规则为准。</li>
@@ -406,5 +450,7 @@ document.querySelectorAll('.copy').forEach(function (btn) {
     <p>数据快照时间：2026-12-30 08:37 UTC · 由 <a href="https://github.com/Q-shuang-dot/ai-coding-welfare">github.com/Q-shuang-dot/ai-coding-welfare</a> 自动生成</p>
   </footer>
 </div>
+<div id="interaction-status" class="interaction-status" role="status" aria-live="polite"></div>
+<script defer src="../../assets/app.js?v=6d1eb4a33929"></script>
 </body>
 </html>

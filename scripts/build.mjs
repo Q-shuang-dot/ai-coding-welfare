@@ -13,11 +13,13 @@
  *   README.md                  中文（主版本）
  *   README.en.md               英文（模板全翻，站点文案取 sites.json 的 en 块）
  */
+import { browserSource } from './lib/browser.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { renderReadme } from './lib/render-readme.mjs';
 import { LANGS, readmeFile } from './lib/i18n.mjs';
+import { renderModelsPage } from './lib/render-models-page.mjs';
 import { renderHtml } from './lib/render-html.mjs';
 import { renderSitePage } from './lib/render-site-page.mjs';
 import { renderComparePage, renderStatusPage, renderChangelogPage } from './lib/render-aux-pages.mjs';
@@ -120,6 +122,8 @@ for (const site of [...sites, ...archived]) {
   );
 }
 
+await write('assets/app.js', browserSource);
+await write('models/index.html', renderModelsPage({ meta, sites, live, css }));
 await write('compare/index.html', renderComparePage({ meta, sites, live, css }));
 await write('status/index.html', renderStatusPage({ meta, sites, live, css, history }));
 await write('changelog/index.html', renderChangelogPage({ meta, sites: allSites, groups, live, css }));
@@ -135,6 +139,7 @@ const base = siteBase;
 const day = (live.generatedAt ?? new Date().toISOString()).slice(0, 10);
 const urls = [
   { loc: base, freq: 'daily', pri: '1.0' },
+  { loc: `${base}models/`, freq: 'daily', pri: '0.8' },
   { loc: `${base}compare/`, freq: 'weekly', pri: '0.8' },
   { loc: `${base}status/`, freq: 'daily', pri: '0.7' },
   { loc: `${base}changelog/`, freq: 'daily', pri: '0.7' },

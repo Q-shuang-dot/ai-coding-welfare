@@ -6,6 +6,8 @@
  * 单文件转发到社群不掉样式，也省掉一次请求。
  */
 
+import { browserAsset } from './browser.mjs';
+
 export const esc = (s) =>
   String(s ?? '')
     .replace(/&/g, '&amp;')
@@ -24,6 +26,10 @@ export function fmt(iso) {
 /** 站内导航：新页面只有被链接到才有 SEO 价值，六个页面互相链上 */
 export const NAV = [
   { href: '', label: '站点总览' },
+  { href: 'models/', label: '模型价格' },
+  { href: 'compare/', label: '用量对比' },
+  { href: 'status/', label: '可用性' },
+  { href: 'changelog/', label: '变动日志' },
 ];
 
 function navBar(base, current, repoUrl) {
@@ -103,6 +109,8 @@ ${body}
     )}</a> 自动生成</p>
   </footer>
 </div>
+<div id="interaction-status" class="interaction-status" role="status" aria-live="polite"></div>
+<script defer src="${esc(base + browserAsset)}"></script>
 </body>
 </html>
 `;
