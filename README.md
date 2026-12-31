@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue" alt="收录福利站">
   <img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen" alt="在线">
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--31%2006.20%20UTC-informational" alt="数据更新">
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--31%2019.50%20UTC-informational" alt="数据更新">
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 <p><strong>1. DoCode <sub>🟢 在线</sub></strong> · 首日福利 <strong>300 站内刀</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 填码领额</sub></p>
 <p>表单要手填邀请码 1Qof，漏填只有 50 刀</p>
 <p><strong><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-docode">领取与配置</a> · 邀请码: <code>1Qof</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+DoCode&amp;site=DoCode+%28docode%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -51,7 +51,7 @@
 <p><strong>2. ArcaBox（方舟 Ai） <sub>🟢 在线</sub></strong> · 首日福利 以站内为准 · <sub>OpenAI 协议 · 登记门槛: 邮箱条件与额度需核对</sub></p>
 <p>ArcaBox（方舟 Ai）额度以站内为准，未公开，注册前先核对。</p>
 <p><strong><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-arcabox">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89&amp;site=ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89+%28arcabox%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-12-29</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-12-29</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -62,7 +62,7 @@
 <p><strong>3. AgentRouter 🔥 <sub>🟢 在线</sub></strong> · 首日福利 <strong>$175</strong> · <sub>日常 $25/天</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: GitHub / LinuxDO · 领额需重登</sub></p>
 <p>额度没到账先退出重登一次</p>
 <p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-agentrouter">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+AgentRouter&amp;site=AgentRouter+%28agentrouter%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 部分数据沿用自 2026-11-10 02:47 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 部分数据沿用自 2026-11-10 02:47 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -73,7 +73,7 @@
 <p><strong>4. Picode <sub>🟢 在线</sub></strong> · 首日福利 <strong>$5</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 赠金需添加客服</sub></p>
 <p><strong>与 Claude、OpenAI 官方同步上线最新模型</strong>；模型纯血<strong>100%</strong>；注册添加客服送 <strong>$5</strong>；学生送 <strong>$15</strong>；所有人邀请返利 <strong>3%</strong>；技术博客博主来联系合作，返利 <strong>5%</strong> + <strong>$50</strong> 试用（以站方规则为准）</p>
 <p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-picode">领取与配置</a> · 邀请码: <code>4726dd7d</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Picode&amp;site=Picode+%28picode%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-12-30</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-12-30</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -84,7 +84,7 @@
 <p><strong>5. Redapi <sub>🟢 在线</sub></strong> · 首日福利 <strong>$50</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱白名单 · 进群领额</sub></p>
 <p>进群：894796942绑定账号送50$</p>
 <p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-redapi">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Redapi&amp;site=Redapi+%28redapi%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-24</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-24</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -95,7 +95,7 @@
 <p><strong>6. 熊猫API 💳 <sub>🟢 在线</sub></strong> · 首日福利 <strong>200 额度</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱有限制 · 试用后付费</sub></p>
 <p>付费站：200 额度≈¥0.9，无签到</p>
 <p><strong><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-api520">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E7%86%8A%E7%8C%ABAPI&amp;site=%E7%86%8A%E7%8C%ABAPI+%28api520%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -106,7 +106,7 @@
 <p><strong>7. 哈吉米 API <sub>🟢 在线</sub></strong> · 首日福利 <strong>$2</strong> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 按工具选密钥分组</sub></p>
 <p><strong>充值比例 ¥1=$1</strong>；注册送 1 刀 + 进群：301531092 送 1 刀</p>
 <p><strong><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-hajimi">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%93%88%E5%90%89%E7%B1%B3+API&amp;site=%E5%93%88%E5%90%89%E7%B1%B3+API+%28hajimi%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 部分数据沿用自 2026-12-27 22:16 UTC · 人工核对 2026-12-03</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-12-03</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -117,7 +117,7 @@
 <p><strong>8. 大汉 API <sub>🟢 在线</sub></strong> · 首日福利 站内公示 · <sub>日常 支持签到</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 每日签到</sub></p>
 <p>免费额度靠每日签到，注册赠送数字未公开</p>
 <p><strong><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-dahanxingbang">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%A4%A7%E6%B1%89+API&amp;site=%E5%A4%A7%E6%B1%89+API+%28dahanxingbang%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-10</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-10</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -128,7 +128,7 @@
 <p><strong>9. 肖恩AI <sub>🟢 在线</sub></strong> · 首日福利 <strong>≈14000 积分</strong> · <sub>日常 ≈2000 积分/天</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 仅 QQ 邮箱 · 填码加额</sub></p>
 <p><strong>仅 QQ 邮箱</strong>；邀请码填 MVU8GX 多 5000</p>
 <p><strong><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-supxh">领取与配置</a> · 邀请码: <code>MVU8GX</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E8%82%96%E6%81%A9AI&amp;site=%E8%82%96%E6%81%A9AI+%28supxh%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -139,7 +139,7 @@
 <p><strong>10. api456.me <sub>🟢 在线</sub></strong> · 首日福利 <strong>$50</strong> · <sub>日常 $10/天</sub> · <sub>OpenAI 协议 · 登记门槛: 登记为 GitHub 登录，表单为准</sub></p>
 <p><strong>只能 GitHub 登录</strong>；额度进后台核对</p>
 <p><strong><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-api456">领取与配置</a> · 邀请码: <code>zmza</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+api456.me&amp;site=api456.me+%28api456%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -150,7 +150,7 @@
 <p><strong>11. Matrix <sub>🟢 在线</sub></strong> · 首日福利 <strong>2600 积分</strong> · <sub>后台查看接入 · 登记门槛: 邀请奖励仅限首次注册</sub></p>
 <p>无 Anthropic 协议，Claude Code 不能直连</p>
 <p><strong><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-matrix">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Matrix&amp;site=Matrix+%28matrix%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -161,7 +161,7 @@
 <p><strong>12. Long的AI <sub>🟢 在线</sub></strong> · 首日福利 免费 · <sub>Claude Code · OpenAI 协议 · 登记门槛: GitHub 账号满 120 天</sub></p>
 <p>GitHub 账号需满 120 天</p>
 <p><strong><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub 注册 →</a></strong> · <a href="#site-aaawinn">领取与配置</a> · 邀请码: <code>ijFL</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Long%E7%9A%84AI&amp;site=Long%E7%9A%84AI+%28aaawinn%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 部分数据沿用自 2026-11-16 06:28 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 部分数据沿用自 2026-11-16 06:28 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -172,7 +172,7 @@
 <p><strong>13. 新疆幻城网安 <sub>🟢 在线</sub></strong> · 首日福利 <strong>30000 站内刀</strong> · <sub>日常 支持签到</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: 邮箱验证 · 额度需转钱包</sub></p>
 <p>邀请额度转钱包要填 49990</p>
 <p><strong><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-hcnsec">领取与配置</a> · 邀请码: <code>3J8z</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89&amp;site=%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89+%28hcnsec%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 可达 · 2026-12-31 06:20 UTC · 人工核对 2026-11-02</sub></p>
+<p><sub>探测: 可达 · 2026-12-31 19:50 UTC · 人工核对 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -183,17 +183,17 @@
 <p><strong>14. OmniAI <sub>🟡 探测受限</sub></strong> · 首日福利 <strong>376 站内刀</strong> · <sub>日常 288 站内刀/天</sub> · <sub>Claude Code · OpenAI 协议 · 登记门槛: TG 机器人领取必填邀请码</sub></p>
 <p><strong>注册要 TG 机器人发邀请码</strong>；签到每天 +<strong>$10</strong></p>
 <p><strong><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">注册领取 →</a></strong> · <a href="#site-omniai">领取与配置</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+OmniAI&amp;site=OmniAI+%28omniai%29">反馈失效 / 纠错</a></p>
-<p><sub>探测: 探测受限 · 2026-12-31 06:20 UTC · 人工核对 2026-12-25</sub></p>
+<p><sub>探测: 探测受限 · 2026-12-31 19:50 UTC · 人工核对 2026-12-25</sub></p>
 </td>
 </tr></tbody>
 </table>
 
 💳 = 付费站：有明确赠送 / 体验额度，但用完要自己充值、按站内单价计费，别把这里当长期白嫖。
-> 🟡 有 3 个站点的部分字段沿用了超过 48 小时的旧数据。每张卡片分别列出探测状态、旧数据来源时间和人工核对日期。
+> 🟡 有 2 个站点的部分字段沿用了超过 48 小时的旧数据。每张卡片分别列出探测状态、旧数据来源时间和人工核对日期。
 
 <details><summary>额度计算与数据说明</summary>
 
-> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-31 06:20 UTC`。
+> 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-31 19:50 UTC`。
 >
 > 卡片标注了邀请码的站（DoCode `1Qof`、Picode `4726dd7d`、肖恩AI `MVU8GX`、api456.me `zmza`、Long的AI `ijFL`、新疆幻城网安 `3J8z`），要在注册时或注册后站内时限内**自己填 / 补录**，漏填通常只拿得到注册基础额度、过期补不上；其余站的邀请额度由链接自带，不用手打。
 >
@@ -240,7 +240,7 @@
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：3055 ms
+- 接口延迟：1339 ms
 
 **镜像 / 备用入口**
 
@@ -367,7 +367,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - 面板版本：`0.2.30`
 - 开放注册：✅
 - 登录方式：账号密码 / GitHub / LinuxDO
-- 接口延迟：1651 ms
+- 接口延迟：1832 ms
 
 > 公开模型接口需要 API Key（匿名请求返回 401）；注册页与公开设置不提供模型清单、价格或倍率。注册后在控制台「模型广场」「定价」查看自己权限范围内的模型与协议，不猜默认模型。
 
@@ -468,12 +468,12 @@ curl -s https://arcabox.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 部分字段已沿用 1228 小时前的旧数据，来源为 `2026-11-10 02:47 UTC`；其他字段可能已更新
+- ⚠ 部分字段已沿用 1241 小时前的旧数据，来源为 `2026-11-10 02:47 UTC`；其他字段可能已更新
 - 站点名称：**Agent Router**
 - 面板版本：`init-20261216-54e56f1d`
 - 邀请他人可得：**$50**
 - 登录方式：GitHub / LinuxDO
-- 接口延迟：311 ms
+- 接口延迟：306 ms
 
 **镜像 / 备用入口**
 
@@ -616,7 +616,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：78 ms
+- 接口延迟：74 ms
 
 > 公开模型列表接口在未登录且不带 Key 时返回 401 用户验证未通过；本页不列出模型、上下文长度、倍率和余额。具体可用模型及调用权限以站方控制台为准。
 
@@ -727,7 +727,7 @@ curl -s https://api.picode.ai/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1210 ms
+- 接口延迟：1137 ms
 
 > 模型清单要登录后才拿得到：公开的 /api/v1/model-plaza 返回 404（面板 model_plaza_enabled = false），/v1/models 匿名请求只回 401。首页自报接入 OpenAI、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 八个家族，具体模型名、倍率与分组价以登录后的控制台为准。
 
@@ -857,7 +857,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1057 ms
+- 接口延迟：1162 ms
 
 **当前可用模型**
 
@@ -1154,13 +1154,12 @@ curl -s https://api520.pro/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 部分字段已沿用 80 小时前的旧数据，来源为 `2026-12-27 22:16 UTC`；其他字段可能已更新
 - 站点名称：**哈吉米 API**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1952 ms
+- 接口延迟：2291 ms
 
 **镜像 / 备用入口**
 
@@ -1299,7 +1298,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：765 ms
+- 接口延迟：854 ms
 
 **镜像 / 备用入口**
 
@@ -1311,6 +1310,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 | :-- | :--: | :--: | :--: | :--: |
 | `claude-haiku-5-5` | 按次 | **$0.001 / 次** | — | openai |
 | `claude-opus-5:free` | 按次 | **$0.001 / 次** | — | openai |
+| `deepseek-v4.1-flash-1017:free` | 按次 | **$0.005 / 次** | — | openai |
 | `deepseek-v4.1-flash-1214` | 0.5 | $1 | $4 | openai |
 | `deepseek-v4.1-flash-1214:free` | 按次 | **$0.008 / 次** | — | openai |
 | `deepseek-v4.1-flash:free` | 按次 | **$0.005 / 次** | — | openai |
@@ -1453,7 +1453,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1134 ms
+- 接口延迟：1248 ms
 
 > 2026-09-20 公开定价页返回 191 个模型，含 stepfun、deepseek-v4.1-flash、gpt-5.5、gemini-2.5-flash、claude-sonnet-4-6、kimi-k2.5 等。注意返回里同时混有大量免费与付费条目，模型可用性与倍率以控制台为准。
 
@@ -1572,7 +1572,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：账号密码
-- 接口延迟：1095 ms
+- 接口延迟：1201 ms
 
 > 模型清单与价格需登录后在控制台查看（/api/pricing 匿名请求需登录），本页不列模型表。
 
@@ -1670,7 +1670,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- 接口延迟：1224 ms
+- 接口延迟：1516 ms
 
 > 模型清单与价格需登录后在控制台「模型列表」查看（按每百万 Tokens 计价，可按厂商 / 上下文窗口筛选），站点没有公开的模型与定价接口，本页不做承诺。
 
@@ -1738,13 +1738,13 @@ curl -s https://api456.me/v1/chat/completions \
 
 **实时数据**（自动抓取站点公开接口）
 
-- ⚠ 部分字段已沿用 1080 小时前的旧数据，来源为 `2026-11-16 06:28 UTC`；其他字段可能已更新
+- ⚠ 部分字段已沿用 1093 小时前的旧数据，来源为 `2026-11-16 06:28 UTC`；其他字段可能已更新
 - 站点名称：**Long的AI**
 - 面板版本：`v0.0.0`
 - 每日签到：❌
 - 开放注册：✅（站点关掉了邮箱密码注册，得用 GitHub 登录建号（防批量注册的常规做法）。）
 - 登录方式：GitHub
-- 接口延迟：1204 ms
+- 接口延迟：1024 ms
 
 > 站点的模型价格接口不公开（/api/pricing 匿名请求返回 401，要登录管理页才看得到），白嫖分组的模型来源公示在 https://aaawinn.xyz/public-pool；站方公告提到白嫖分组的 GPT 系模型只支持 Anthropic 协议对接，OpenAI 协议有兼容问题。
 
@@ -1880,7 +1880,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - 每日签到：✅
 - 开放注册：✅
 - 登录方式：Passkey / 账号密码
-- 接口延迟：1653 ms
+- 接口延迟：1597 ms
 
 > 模型价格页需要登录（/api/pricing 匿名请求返回 401），不过站内公告里的名字可以直接抄：Qwen3.8-Flash-Next（0 元一次）、DeepSeek-V4.1-Flash 系（付费分组约 2 元一次，vision-exp 版本免费用户可用）、longcat-2.0（一次 1 元）、glm-5.3-flash、qwen3.8-27b、step 系、spark-x2.5、Qwen3.6-35B-A3B，站方还开源了 SparkMuse-4B 与 Qing-Sec-20B，均可在 ModelScope 搜到（hcnote/SparkMuse-4B）。
 
@@ -2015,7 +2015,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 **实时数据**（自动抓取站点公开接口）
 
 - ℹ️ 本次自动探测受限，不能据此确认站点下线；在线状态可能沿用最近记录。旧字段来源时间：`未知`
-- 接口延迟：932 ms
+- 接口延迟：1083 ms
 
 > 模型清单要登录后在控制台看：公开配置里模型广场关了（model_plaza_enabled=false），也没有 /api/pricing（404），/v1/models 匿名只回 401，本页不列模型表。投稿人点名「满血 GPT-6.3」，实际在架的模型、分组与倍率以登录后的控制台为准。
 
@@ -2156,18 +2156,18 @@ powershell -ExecutionPolicy Bypass -File scripts/quickstart.ps1
 
 ## 🔔 额度变了，这里会通知你
 
-CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 158 个样本、覆盖约 94.4 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
+CI 每 6 小时抓一次各站接口，与上一次快照逐字段比对，目前已攒下 158 个样本、覆盖约 94.9 天。额度调整、掉线与恢复、模型上下线、价格变动都会自动记一条：
 
 - 点仓库右上角 **Watch → Custom → Releases**：有重要变动时 GitHub 直接发邮件
 
 最近几条：
 
+- `2026-12-31` ➕ 大汉 API 上线模型：deepseek-v4.1-flash-1017:free
 - `2026-12-31` ➕ 大汉 API 上线模型：deepseek-v4.1-flash:free
 - `2026-12-30` ➕ 熊猫API 上线模型：ais-8-gemini-helium-抗截断、熊猫-ais-10-gemini-4-hydrogen-抗截断、熊猫-ais-9-gemini-3.8-flash-抗截断、熊猫-反重力-8-gemini-4-hydrogen-抗截断 等 5 个
 - `2026-12-30` ➕ 熊猫API 上线模型：熊猫-反重力-8-gemini-4-hydrogen、熊猫-反重力-8-gemini-helium
 - `2026-12-30` ➕ 大汉 API 上线模型：gpt-image-2-5
 - `2026-12-29` ➖ 熊猫API 下线模型：熊猫-9-gemini-3.8-flash-反重力联调、熊猫-9-gemini-4-hydrogen-反重力联调
-- `2026-12-29` 🗑️ 移入历史区 蚂蚁数科 MaaS：用户反馈新用户不再赠送积分，已从在架列表下掉
 
 完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
