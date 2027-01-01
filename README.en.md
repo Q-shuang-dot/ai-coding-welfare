@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Tracked%20services-14-blue" alt="Tracked services">
   <img src="https://img.shields.io/badge/Online-14%2F14-brightgreen" alt="Online">
-  <img src="https://img.shields.io/badge/Data%20updated-2026--12--31%2019.50%20UTC-informational" alt="Data updated">
+  <img src="https://img.shields.io/badge/Data%20updated-2027--01--01%2006.54%20UTC-informational" alt="Data updated">
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 <p><strong>1. DoCode <sub>🟢 Online</sub></strong> · First-day credits: <strong>300 site-USD</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · code for bonus</sub></p>
 <p><strong>New API relay</strong>; 50 site-dollars on signup, 250 more with invite code 1Qof, 300 on day one — both Claude and GPT on the shelf</p>
 <p><strong><a href="https://docode.cc/register?aff=1Qof" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-docode">Claim &amp; configure</a> · Invite code: <code>1Qof</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+DoCode&amp;site=DoCode+%28docode%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -51,7 +51,7 @@
 <p><strong>2. ArcaBox <sub>🟢 Online</sub></strong> · First-day credits: Check the dashboard · <sub>OpenAI API · Recorded requirements: Check email eligibility and quota</sub></p>
 <p><strong>ArcaBox quota is not publicly disclosed</strong>; confirm it on the provider’s site before registering.</p>
 <p><strong><a href="https://arcabox.org/register?aff=X4XF2GT45H5K" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-arcabox">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89&amp;site=ArcaBox%EF%BC%88%E6%96%B9%E8%88%9F+Ai%EF%BC%89+%28arcabox%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-12-29</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-12-29</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -62,7 +62,7 @@
 <p><strong>3. AgentRouter 🔥 <sub>🟢 Online</sub></strong> · First-day credits: <strong>$175</strong> · <sub>Daily: $25/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: GitHub / LinuxDO · sign in again for credits</sub></p>
 <p><strong>AI coding community service</strong>; credit on signup, daily check-in keeps it alive</p>
 <p><strong><a href="https://agentrouter.org/register?aff=aibw" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-agentrouter">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+AgentRouter&amp;site=AgentRouter+%28agentrouter%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Some data carried over from 2026-11-10 02:47 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Some data carried over from 2026-11-10 02:47 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -73,7 +73,7 @@
 <p><strong>4. Picode <sub>🟢 Online</sub></strong> · First-day credits: <strong>$5</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Contact support to claim bonus</sub></p>
 <p><strong>Latest models available in sync with official Claude and OpenAI releases</strong>; Pure models, <strong>100%</strong>; Registration + adding support: <strong>$5</strong>; Students: <strong>$15</strong>; Invite rebate <strong>3%</strong>; Technical blogger cooperation: <strong>5%</strong> + <strong>$50</strong> trial (verify terms)</p>
 <p><strong><a href="https://picode.ai/login?invite_code=4726dd7d&mode=register" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-picode">Claim &amp; configure</a> · Invite code: <code>4726dd7d</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Picode&amp;site=Picode+%28picode%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-12-30</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-12-30</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -84,7 +84,7 @@
 <p><strong>5. Redapi <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email allowlist · group bonus</sub></p>
 <p>Join QQ group 894796942 and bind your account for <strong>$50</strong></p>
 <p><strong><a href="https://redapi.vip/register?aff=BJVQ43D9DSFT" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-redapi">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Redapi&amp;site=Redapi+%28redapi%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-24</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-24</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -95,7 +95,7 @@
 <p><strong>6. Panda API 💳 <sub>🟢 Online</sub></strong> · First-day credits: <strong>200 credit</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email restrictions · paid after trial</sub></p>
 <p><strong>New API paid relay</strong>; 100 credit on signup and 100 more through this page's invite, with 151 models (Claude Opus 4.6–5 / GPT-6 / Gemini 3.x) mixing per-token and per-call billing</p>
 <p><strong><a href="https://api520.pro/register?aff=3pox" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-api520">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E7%86%8A%E7%8C%ABAPI&amp;site=%E7%86%8A%E7%8C%ABAPI+%28api520%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -106,7 +106,7 @@
 <p><strong>7. 哈吉米 API <sub>🟢 Online</sub></strong> · First-day credits: <strong>$2</strong> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · tool-specific key group</sub></p>
 <p><strong>Top-up rate ¥1=$1</strong>; <strong>$1</strong> on signup + <strong>$1</strong> for joining QQ group 301531092</p>
 <p><strong><a href="https://hajimi.men/sign-up?aff=Jyx9" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-hajimi">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%93%88%E5%90%89%E7%B1%B3+API&amp;site=%E5%93%88%E5%90%89%E7%B1%B3+API+%28hajimi%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-12-03</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-12-03</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -117,7 +117,7 @@
 <p><strong>8. 大汉 API <sub>🟢 Online</sub></strong> · First-day credits: Posted on site · <sub>Daily: Daily check-in</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · daily check-in</sub></p>
 <p><strong>New API community service</strong>; email signup plus a daily check-in to keep credit flowing, with both Anthropic and OpenAI routes mounted; the model list only appears after you log in</p>
 <p><strong><a href="https://ai.dahanxingbang.dpdns.org/sign-up?aff=ql9j" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-dahanxingbang">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E5%A4%A7%E6%B1%89+API&amp;site=%E5%A4%A7%E6%B1%89+API+%28dahanxingbang%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-10</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-10</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -128,7 +128,7 @@
 <p><strong>9. ShawnAI <sub>🟢 Online</sub></strong> · First-day credits: <strong>≈14000 pts</strong> · <sub>Daily: ≈2000 pts/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: QQ email only · code for bonus</sub></p>
 <p><strong>Free LLM API</strong>; 5000 credit on signup, 1000–3000 per daily check-in, 2000 each for inviter and invitee</p>
 <p><strong><a href="https://free.supxh.xin/register?code=MVU8GX" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-supxh">Claim &amp; configure</a> · Invite code: <code>MVU8GX</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E8%82%96%E6%81%A9AI&amp;site=%E8%82%96%E6%81%A9AI+%28supxh%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -139,7 +139,7 @@
 <p><strong>10. api456.me <sub>🟢 Online</sub></strong> · First-day credits: <strong>$50</strong> · <sub>Daily: $10/day</sub> · <sub>OpenAI API · Recorded requirements: Recorded GitHub login; check current form</sub></p>
 <p><strong>New API relay</strong>; <strong>$20</strong> on signup, daily check-in, OpenAI protocol support</p>
 <p><strong><a href="https://api456.me/register?aff=zmza" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-api456">Claim &amp; configure</a> · Invite code: <code>zmza</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+api456.me&amp;site=api456.me+%28api456%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -150,7 +150,7 @@
 <p><strong>11. Matrix <sub>🟢 Online</sub></strong> · First-day credits: <strong>2600 pts</strong> · <sub>Access via dashboard · Recorded requirements: Referral bonus for first registration only</sub></p>
 <p><strong>Unified API gateway + open-source app store</strong>; 600 credit on invite signup, 2000 more for ID verification</p>
 <p><strong><a href="https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMX3CDVGATLJW" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-matrix">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Matrix&amp;site=Matrix+%28matrix%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -161,7 +161,7 @@
 <p><strong>12. Long's AI <sub>🟢 Online</sub></strong> · First-day credits: Free · <sub>Claude Code · OpenAI API · Recorded requirements: GitHub account age ≥120 days</sub></p>
 <p><strong>New API relay</strong>; the free-tier group costs nothing, GitHub accounts must be 120 days old, and GPT models go over the Anthropic protocol</p>
 <p><strong><a href="https://aaawinn.xyz/sign-up?aff=ijFL" target="_blank" rel="noopener">GitHub sign up →</a></strong> · <a href="#site-aaawinn">Claim &amp; configure</a> · Invite code: <code>ijFL</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+Long%E7%9A%84AI&amp;site=Long%E7%9A%84AI+%28aaawinn%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Some data carried over from 2026-11-16 06:28 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Some data carried over from 2026-11-16 06:28 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -172,7 +172,7 @@
 <p><strong>13. Xinjiang Huancheng Security <sub>🟢 Online</sub></strong> · First-day credits: <strong>30000 site-USD</strong> · <sub>Daily: Daily check-in</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Email verification · transfer credits to wallet</sub></p>
 <p><strong>New API community gateway</strong>; system name &quot;Xinjiang Huancheng Network Security Technology Community LLM Security Gateway&quot;; check-in + tasks + invites all earn credit, 30000 site-dollars on signup, and the free group has models priced at zero per call</p>
 <p><strong><a href="https://api.hcnsec.cn/sign-up?aff=3J8z" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-hcnsec">Claim &amp; configure</a> · Invite code: <code>3J8z</code> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89&amp;site=%E6%96%B0%E7%96%86%E5%B9%BB%E5%9F%8E%E7%BD%91%E5%AE%89+%28hcnsec%29">Report an issue</a></p>
-<p><sub>Probe: Reachable · 2026-12-31 19:50 UTC · Manual review 2026-11-02</sub></p>
+<p><sub>Probe: Reachable · 2027-01-01 06:54 UTC · Manual review 2026-11-02</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -183,7 +183,7 @@
 <p><strong>14. OmniAI <sub>🟡 Probe restricted</sub></strong> · First-day credits: <strong>376 site-USD</strong> · <sub>Daily: 288 site-USD/day</sub> · <sub>Claude Code · OpenAI API · Recorded requirements: Required invite code from Telegram bot</sub></p>
 <p><strong>Invite code from a Telegram bot</strong>; check-in pays <strong>$10</strong> more each consecutive day</p>
 <p><strong><a href="https://sub.omniai.cc/register?aff=077c57ad5a28" target="_blank" rel="noopener">Sign up →</a></strong> · <a href="#site-omniai">Claim &amp; configure</a> · <a href="https://github.com/Q-shuang-dot/ai-coding-welfare/issues/new?template=site-feedback.yml&amp;title=%5B%E7%BA%A0%E9%94%99%5D+OmniAI&amp;site=OmniAI+%28omniai%29">Report an issue</a></p>
-<p><sub>Probe: Probe restricted · 2026-12-31 19:50 UTC · Manual review 2026-12-25</sub></p>
+<p><sub>Probe: Probe restricted · 2027-01-01 06:54 UTC · Manual review 2026-12-25</sub></p>
 </td>
 </tr></tbody>
 </table>
@@ -193,7 +193,7 @@
 
 <details><summary>Credit calculation & data notes</summary>
 
-> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2026-12-31 19:50 UTC`.
+> "First day" = signup bonus + invite bonus from this page + whatever check-in pays out on day one (services with a daily reset pool count a single day's pool). Models, prices and status are scraped from each service's public API. Last update: `2027-01-01 06:54 UTC`.
 >
 > Services with an invite code shown in the overview (DoCode `1Qof`, Picode `4726dd7d`, ShawnAI `MVU8GX`, api456.me `zmza`, Long's AI `ijFL`, Xinjiang Huancheng Security `3J8z`) require **entering the code yourself** at signup or within the site's post-signup window. Miss it and you only get the base signup bonus — the bonus cannot be added once that window closes. Other services carry their invite bonus inside the link and need no typing.
 >
@@ -238,7 +238,7 @@ Expand a service for claiming steps, signup requirements and client configuratio
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1339 ms
+- API latency: 1444 ms
 
 **Mirrors / alternate entry points**
 
@@ -356,7 +356,7 @@ curl -s https://docode.cc/v1/chat/completions \
 - Panel version: `0.2.30`
 - Open signups: ✅
 - Login methods: Email + password / GitHub / LinuxDO
-- API latency: 1832 ms
+- API latency: 1887 ms
 
 > The public model endpoint requires an API key (anonymous requests return 401). Neither the registration page nor public settings expose a model list, prices or ratios. After signing up, check the model catalog and pricing for the models and protocols available to your account.
 
@@ -453,12 +453,12 @@ curl -s https://arcabox.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- ⚠ Some fields have been carried over for 1241 hours, from `2026-11-10 02:47 UTC`; other fields may be newer
+- ⚠ Some fields have been carried over for 1252 hours, from `2026-11-10 02:47 UTC`; other fields may be newer
 - Panel name: **Agent Router**
 - Panel version: `init-20261216-54e56f1d`
 - Referral bonus: **$50**
 - Login methods: GitHub / LinuxDO
-- API latency: 306 ms
+- API latency: 301 ms
 
 **Mirrors / alternate entry points**
 
@@ -593,7 +593,7 @@ curl -s https://agentrouter.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 74 ms
+- API latency: 72 ms
 
 > This service does not publish a model list; sign in to see available models and their pricing.
 
@@ -703,7 +703,7 @@ curl -s https://api.picode.ai/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1137 ms
+- API latency: 1178 ms
 
 > The model list needs a login: the public /api/v1/model-plaza returns 404 (model_plaza_enabled = false) and /v1/models returns 401 anonymously. The homepage claims eight model families — OpenAI, Claude, Gemini, Grok, DeepSeek, GLM, Kimi and MiniMax — so check the console for exact model names, ratios and group pricing.
 
@@ -826,7 +826,7 @@ curl -s https://redapi.vip/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1162 ms
+- API latency: 1257 ms
 
 **Available models**
 
@@ -1127,7 +1127,7 @@ curl -s https://api520.pro/v1/chat/completions \
 - Daily check-in: ❌
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 2291 ms
+- API latency: 2019 ms
 
 **Mirrors / alternate entry points**
 
@@ -1256,7 +1256,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 854 ms
+- API latency: 993 ms
 
 **Mirrors / alternate entry points**
 
@@ -1267,7 +1267,6 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 | Model | Ratio | Input / 1M tokens | Output / 1M tokens | Protocols |
 | :-- | :--: | :--: | :--: | :--: |
 | `claude-haiku-5-5` | per call | **$0.001 / call** | — | openai |
-| `claude-opus-5:free` | per call | **$0.001 / call** | — | openai |
 | `deepseek-v4.1-flash-1017:free` | per call | **$0.005 / call** | — | openai |
 | `deepseek-v4.1-flash-1214` | 0.5 | $1 | $4 | openai |
 | `deepseek-v4.1-flash-1214:free` | per call | **$0.008 / call** | — | openai |
@@ -1279,7 +1278,7 @@ curl -s https://api.hajimi.men/v1/chat/completions \
 | `gpt-6.2-astra` | 4 | $8 | $40 | openai |
 | `gpt-6.2-sol` | 1 | $2 | $10 | openai |
 | `gpt-6.3-astra` | 4 | $8 | $40 | openai |
-| `gpt-image-2-5` | per call | **$0.005 / call** | — | openai |
+| `gpt-image-2-5` | per call | **$0.05 / call** | — | openai |
 | `hy4.1-flash:free` | per call | **$0.008 / call** | — | openai |
 | `kimi-k3.2-flash:free` | per call | **$0.008 / call** | — | openai |
 
@@ -1403,7 +1402,7 @@ curl -s https://ai.dahanxingbang.dpdns.org/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1248 ms
+- API latency: 1631 ms
 
 > On 2026-09-20 the public pricing page returned 191 models including stepfun, deepseek-v4.1-flash, gpt-5.5, gemini-2.5-flash, claude-sonnet-4-6 and kimi-k2.5. Note that the response mixes many free and paid entries; availability and ratios defer to the console.
 
@@ -1519,7 +1518,7 @@ curl -s https://free.supxh.xin/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Email + password
-- API latency: 1201 ms
+- API latency: 819 ms
 
 > The model list and prices are only visible in the console after login (/api/pricing requires login anonymously), so this page does not list a model table.
 
@@ -1608,7 +1607,7 @@ curl -s https://api456.me/v1/chat/completions \
 
 **Live data** (scraped from public APIs)
 
-- API latency: 1516 ms
+- API latency: 1932 ms
 
 > The model list and prices are visible in the console's "Model list" after login (priced per million tokens, filterable by vendor / context window). The site has no public model or pricing API, so this page makes no claims.
 
@@ -1674,12 +1673,12 @@ Entry: <https://matrix.mzsjai.com/app/apikey>
 
 **Live data** (scraped from public APIs)
 
-- ⚠ Some fields have been carried over for 1093 hours, from `2026-11-16 06:28 UTC`; other fields may be newer
+- ⚠ Some fields have been carried over for 1104 hours, from `2026-11-16 06:28 UTC`; other fields may be newer
 - Panel version: `v0.0.0`
 - Daily check-in: ❌
 - Open signups: ✅ (The service turned off email/password signup, so you have to create the account with GitHub (a common anti-abuse measure).)
 - Login methods: GitHub
-- API latency: 1024 ms
+- API latency: 1613 ms
 
 > The site's model pricing API is not public (/api/pricing returns 401 anonymously; you would need to log into the admin page), and the free-tier group's model sources are published at https://aaawinn.xyz/public-pool. Announcements note that the free-tier group's GPT models only support the Anthropic protocol — the OpenAI protocol has compatibility issues.
 
@@ -1804,7 +1803,7 @@ curl -s https://aaawinn.xyz/v1/chat/completions \
 - Daily check-in: ✅
 - Open signups: ✅
 - Login methods: Passkey / Email + password
-- API latency: 1597 ms
+- API latency: 1138 ms
 
 > The model pricing page requires login (/api/pricing returns 401 anonymously), but the names in the announcements can be copied directly: Qwen3.8-Flash-Next (zero per call), the DeepSeek-V4.1-Flash family (about 2 CNY per call in paid groups; the vision-exp version is open to free users), longcat-2.0 (1 CNY per call), glm-5.3-flash, qwen3.8-27b, the step family, spark-x2.5 and Qwen3.6-35B-A3B. The site also open-sourced SparkMuse-4B and Qing-Sec-20B, both searchable on ModelScope (hcnote/SparkMuse-4B).
 
@@ -1931,7 +1930,7 @@ curl -s https://api.hcnsec.cn/v1/chat/completions \
 **Live data** (scraped from public APIs)
 
 - ℹ️ This probe was restricted; it does not confirm an outage. Availability may use a recent record. Source date for carried-over fields: `unknown`
-- API latency: 1083 ms
+- API latency: 1196 ms
 
 > The model list needs a login: the public config has model_plaza_enabled=false, there is no /api/pricing (404), and /v1/models returns 401 anonymously, so this page lists no models. The submitter names "full GPT-6.3"; check the console after signing up for the actual models, groups and ratios.
 
@@ -2072,7 +2071,7 @@ These services are confirmed down or withdrawn. The names and reasons stay on re
 
 ## 🔔 Credit changes get announced here
 
-CI probes every service every 6 hours and diffs each field against the previous snapshot; 158 samples covering about 94.9 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
+CI probes every service every 6 hours and diffs each field against the previous snapshot; 158 samples covering about 95.4 days so far. Credit adjustments, outages and recoveries, models added or removed, and price changes are all recorded automatically:
 
 - Click **Watch → Custom → Releases** at the top of the repo and GitHub emails you when something important changes
 

@@ -6,6 +6,11 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2027-01-01
+
+- ➖ 大汉 API 下线模型：claude-opus-5:free <sub>06:54 UTC</sub>
+- 🏷️ 大汉 API gpt-image-2-5 价格 $0.005 / 次 → $0.05 / 次 <sub>06:54 UTC</sub>
+
 ## 2026-12-31
 
 - ➕ 大汉 API 上线模型：deepseek-v4.1-flash-1017:free <sub>19:50 UTC</sub>
@@ -388,9 +393,5 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 - ➕ 启源星 上线模型：claude-haiku-4.5、claude-sonnet-4.5、dots-3-note、gpt-flash 等 5 个 <sub>15:56 UTC</sub>
 - ➖ 启源星 下线模型：Grok-4.5、Grok-4.6 <sub>15:56 UTC</sub>
 - ➕ 启源星 上线模型：Hunyuan3、step-3.7-flash <sub>10:59 UTC</sub>
-
-## 2026-10-22
-
-- 📢 DoCode 发了公告：Gemini Ultra分组上架，仅Gemini 4 Argon <sub>11:52 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
