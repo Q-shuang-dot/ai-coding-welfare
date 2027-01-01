@@ -8,6 +8,7 @@ AI 福利站 · Claude Code / Codex 免费额度白嫖导航的自动变动记�
 
 ## 2027-01-01
 
+- ➕ 熊猫API 上线模型：熊猫-ep正-99-gemini-4-argon、熊猫-ep正-99-gemini-4-carbon <sub>19:51 UTC</sub>
 - ➖ 大汉 API 下线模型：claude-opus-5:free <sub>06:54 UTC</sub>
 - 🏷️ 大汉 API gpt-image-2-5 价格 $0.005 / 次 → $0.05 / 次 <sub>06:54 UTC</sub>
 
